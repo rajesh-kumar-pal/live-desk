@@ -1,7 +1,949 @@
 {
- "updatedAt": 1795939130845,
- "newest": 1795938671000,
+ "updatedAt": 1795972326665,
+ "newest": 1795971413000,
  "items": [
+  {
+   "slug": "ahmedabad-news",
+   "url": "https://www.patrika.com/ahmedabad-news/ahmedabad-news-21103401",
+   "title": "गुजरात को देश के टॉप-3 मेडिकल टूरिज्म केंद्रों में शामिल करने की कोशिश: सीएम",
+   "t": 1795971413000
+  },
+  {
+   "slug": "father-last-wish-sons-serve-food-hospital-attendants",
+   "url": "https://www.patrika.com/guna-news/father-last-wish-sons-serve-food-hospital-attendants-21103416",
+   "title": "Guna Father Last Wish: ‘मेरी तेरहवीं मत करना, अस्पताल में मरीजों के परिजनों को खाना खिलाना’, बेटों ने पूरी की इच्छा",
+   "t": 1795971295000
+  },
+  {
+   "slug": "major-reshuffle-in-neemuch-police-new-postings-for-46-police-personnel",
+   "url": "https://www.patrika.com/ratlam-news/major-reshuffle-in-neemuch-police-new-postings-for-46-police-personnel-21103309",
+   "title": "नीमच पुलिस में बड़ा फेरबदल, 46 पुलिसकर्मियों की नई पदस्थापना",
+   "t": 1795970688000
+  },
+  {
+   "slug": "varetha-gandhinagar-capital-memu-train-extended-to-vatva",
+   "url": "https://www.patrika.com/ahmedabad-news/varetha-gandhinagar-capital-memu-train-extended-to-vatva-21103395",
+   "title": "वरेठा-गांधीनगर कैपिटल मेमू ट्रेन वटवा से दौड़ी, उत्तर गुजरात के लोगों को मिलेगा लाभ",
+   "t": 1795970515000
+  },
+  {
+   "slug": "accused-injured-in-retaliatory-fire-in-attempt-to-escape-by-firing-at-police-team",
+   "url": "https://www.patrika.com/ahmedabad-news/accused-injured-in-retaliatory-fire-in-attempt-to-escape-by-firing-at-police-team-21103383",
+   "title": "पुलिस टीम पर फायरिंग कर भागने की कोशिश, जवाबी कार्रवाई में आरोपी जख्मी",
+   "t": 1795970093000
+  },
+  {
+   "slug": "special-attention-will-be-paid-to-checkposts-established-on-the-borders",
+   "url": "https://www.patrika.com/seoni-news/special-attention-will-be-paid-to-checkposts-established-on-the-borders-21103337",
+   "title": "Dhan uparjan seoni: धान उपार्जन कार्यों की निगरानी करेंगे नोडल अधिकारी, सीमाओं पर स्थापित चेकपोस्टों पर होगी विशेष निगाह",
+   "t": 1795969470000
+  },
+  {
+   "slug": "girlfriend-murder-marriage-fixed-elsewhere-boyfriend-nephew-arrested",
+   "url": "https://www.patrika.com/bhind-news/girlfriend-murder-marriage-fixed-elsewhere-boyfriend-nephew-arrested-21103334",
+   "title": "Bhind Crime: गर्लफ्रेंड की शादी दूसरी जगह तय हुई तो दुष्कर्म कर की हत्या, 8 किमी दूर ले जाकर फेंका शव",
+   "t": 1795969348000
+  },
+  {
+   "slug": "andhra-pradesh-lawyers-strike-against-evening-courts",
+   "url": "https://www.patrika.com/national-news/andhra-pradesh-lawyers-strike-against-evening-courts-21103300",
+   "title": "आंध्र प्रदेश में नाइट कोर्ट पर बवाल, वकीलों ने 4 दिसंबर तक काम बंद करने का किया ऐलान",
+   "t": 1795969308000
+  },
+  {
+   "slug": "rajasthan-senior-citizen-pilgrimage-scheme-december-trains-registration",
+   "url": "https://www.patrika.com/jaipur-news/rajasthan-senior-citizen-pilgrimage-scheme-december-trains-registration-21103308",
+   "title": "राजस्थान वरिष्ठ नागरिक तीर्थ यात्रा योजना : बुजुर्गों को प्रमुख तीर्थों के दर्शन की सौगात, दिसंबर में चलेंगी 5 विशेष ट्रेनें",
+   "t": 1795969275000
+  },
+  {
+   "slug": "sri-ganganagar-horse-fair-bizarre-incident-horse-kick-mobile-phone-exploded",
+   "url": "https://www.patrika.com/sri-ganganagar-news/sri-ganganagar-horse-fair-bizarre-incident-horse-kick-mobile-phone-exploded-21103310",
+   "title": "Sri Ganganagar : अश्व मेले में अजीबोगरीब हादसा, घोड़े की लात से जेब में रखे मोबाइल फोन में हुआ धमाका, घटना का वीडियो देखें",
+   "t": 1795969178000
+  },
+  {
+   "slug": "collector-got-angry-after-seeing-the-slow-pace-of-construction-work-of-mrf-plant",
+   "url": "https://www.patrika.com/seoni-news/collector-got-angry-after-seeing-the-slow-pace-of-construction-work-of-mrf-plant-21103307",
+   "title": "Mrf plant seoni: एमआरएफ प्लांट के निर्माण कार्य की धीमी गति देख कलेक्टर हुई नाराज",
+   "t": 1795969066000
+  },
+  {
+   "slug": "daughter-kills-father-by-striking-him-on-the-head-with-a-brick",
+   "url": "https://www.patrika.com/ahmedabad-news/daughter-kills-father-by-striking-him-on-the-head-with-a-brick-21103317",
+   "title": "सिर पर ईंट मारकर पुत्री ने की पिता की हत्या",
+   "t": 1795969053000
+  },
+  {
+   "slug": "a-bypass-of-about-16-km-will-originate-from-three-places",
+   "url": "https://www.patrika.com/seoni-news/a-bypass-of-about-16-km-will-originate-from-three-places-21103290",
+   "title": "Balaghat Seoni four lane: सिवनी-बालाघाट तक फोरलेन सडक़ की प्रक्रिया तेज, तीन जगहों से निकलेगा करीब 16 किमी का बायपास",
+   "t": 1795968467000
+  },
+  {
+   "slug": "10-accused-get-triple-life-imprisonment",
+   "url": "https://www.patrika.com/ratlam-news/10-accused-get-triple-life-imprisonment-21103258",
+   "title": "ट्रिपल हत्याकांड : 10 आरोपियों को ट्रिपल आजीवन कारावास, अर्थदंड भी",
+   "t": 1795968005000
+  },
+  {
+   "slug": "cold-northern-winds-intensified-chill-rajasthan-know-jodhpur-weather-update",
+   "url": "https://www.patrika.com/jodhpur-news/cold-northern-winds-intensified-chill-rajasthan-know-jodhpur-weather-update-21103265",
+   "title": "Jodhpur Weather Update : राजस्थान में उत्तरी ठंडी हवा ने बढ़ाई सर्दी, जानें मौसम का नया अपडेट",
+   "t": 1795967605000
+  },
+  {
+   "slug": "jmm-basant-soren-conditions-delimitation-bill-congress-setback",
+   "url": "https://www.patrika.com/national-news/jmm-basant-soren-conditions-delimitation-bill-congress-setback-21103236",
+   "title": "Delimitation Bill: परिसीमन बिल पर एक और बड़ा अपडेट! JMM ने समर्थन के लिए रख दी शर्त",
+   "t": 1795967262000
+  },
+  {
+   "slug": "tanzanian-woman-hostage-passport-visa-seized-two-foreigners-arrested",
+   "url": "https://www.patrika.com/bhopal-news/tanzanian-woman-hostage-passport-visa-seized-two-foreigners-arrested-21103263",
+   "title": "Bhopal Crime: विदेशी युवती से दुष्कर्म, पास-पोर्ट वीजा छीनकर 4 दिन तक बंधक बनाया",
+   "t": 1795967071000
+  },
+  {
+   "slug": "aus-vs-eng-4th-t20-jamie-overton-high-voltage-drama-in-last-over-mitchell-marsh",
+   "url": "https://www.patrika.com/cricket-news/aus-vs-eng-4th-t20-jamie-overton-high-voltage-drama-in-last-over-mitchell-marsh-21103226",
+   "title": "AUS vs ENG: पहले अंपायर से भिड़े, फिर मिचेल मार्श से हुई तकरार, आखिरी ओवर जेमी ओवरटन ने मचाया बवाल",
+   "t": 1795966698000
+  },
+  {
+   "slug": "bihar-patna-bjp-office-stone-pelting-12-arrested",
+   "url": "https://www.patrika.com/national-news/bihar-patna-bjp-office-stone-pelting-12-arrested-21103252",
+   "title": "Bihar News: पटना में BJP प्रदेश कार्यालय पर पथराव, 12 गिरफ्तार, आयोजक की तलाश में छापेमारी तेज",
+   "t": 1795966556000
+  },
+  {
+   "slug": "drinking-water-crisis-in-ramgarh-despite-its-proximity-to-the-canal",
+   "url": "https://www.patrika.com/jaisalmer-news/drinking-water-crisis-in-ramgarh-despite-its-proximity-to-the-canal-21103250",
+   "title": "jaisalmer: नहर किनारे बसे रामगढ़ में पेयजल संकट, ग्रामीणों को खरीदना पड़ रहा पानी",
+   "t": 1795966352000
+  },
+  {
+   "slug": "baran-dada-panchayat-father-son-sarpanch-himanshu-chaudhary",
+   "url": "https://www.patrika.com/baran-news/baran-dada-panchayat-father-son-sarpanch-himanshu-chaudhary-21103214",
+   "title": "राजस्थान का ऐसा गांव.. 26 साल पिता रहे सरपंच, अब ग्रामीणों ने बेटे को सौंपी जिम्मेदारी",
+   "t": 1795965906000
+  },
+  {
+   "slug": "parvati-suthaliya-project-displaced-farmers-protest-four-times-compensation",
+   "url": "https://www.patrika.com/rajgarh-news/parvati-suthaliya-project-displaced-farmers-protest-four-times-compensation-21103229",
+   "title": "पार्वती-सुठालिया बांध पर फिर भड़का विरोध, डूब प्रभावितों ने दी अनिश्चितकालीन आंदोलन की चेतावनी",
+   "t": 1795965863000
+  },
+  {
+   "slug": "two-killed-seven-injured-in-two-separate-road-accidents-in-jaisalmer",
+   "url": "https://www.patrika.com/jaisalmer-news/two-killed-seven-injured-in-two-separate-road-accidents-in-jaisalmer-21103230",
+   "title": "जैसलमेर: दो अलग- अलग सडक़ हादसों में 2 की मौत, 7 घायल",
+   "t": 1795965847000
+  },
+  {
+   "slug": "delimitation-womens-reservation-bills-to-pass-in-3-days-karandlaje",
+   "url": "https://www.patrika.com/national-news/delimitation-womens-reservation-bills-to-pass-in-3-days-karandlaje-21103224",
+   "title": "स्टालिन के समर्थन से कांग्रेस को झटका? शोभा करंदलाजे बोलीं- परिसीमन- महिला आरक्षण बिल 3 दिन में होंगे पास",
+   "t": 1795965730000
+  },
+  {
+   "slug": "ample-water-pumping-from-canal-inefficient-distribution-system-leaves-jaisalmer-thirsty-for-every-drop",
+   "url": "https://www.patrika.com/jaisalmer-news/ample-water-pumping-from-canal-inefficient-distribution-system-leaves-jaisalmer-thirsty-for-every-drop-21103220",
+   "title": "नहर से पंपिंग भरपूर, वितरण तंत्र बेदम, बूंद-बूंद को तरसा जैसलमेर",
+   "t": 1795965437000
+  },
+  {
+   "slug": "baran-mandi-suddenly-garlic-price-fell-drastically",
+   "url": "https://www.patrika.com/baran-news/baran-mandi-suddenly-garlic-price-fell-drastically-21103205",
+   "title": "Baran Mandi : अचानक लहसुन का भाव औंधे मुंह गिरा, 8 हजार रुपए प्रति क्विंटल की आई मंदी",
+   "t": 1795964870000
+  },
+  {
+   "slug": "132-k-v-high-tension-power-lines-passing-through-residential-areas",
+   "url": "https://www.patrika.com/jaisalmer-news/132-k-v-high-tension-power-lines-passing-through-residential-areas-21103202",
+   "title": "jaisalmer: बस्ती से निकल रही 132 केवी की हाइटेंशन तारें… हादसे की सता रही आशंका",
+   "t": 1795964838000
+  },
+  {
+   "slug": "health-department-action-in-jaisalmer-four-labs-and-two-clinics-under-scrutiny",
+   "url": "https://www.patrika.com/jaisalmer-news/health-department-action-in-jaisalmer-four-labs-and-two-clinics-under-scrutiny-21103186",
+   "title": "जैसलमेर में स्वास्थ्य विभाग की कार्रवाई, चार लैब और दो क्लीनिक जांच के दायरे में",
+   "t": 1795964134000
+  },
+  {
+   "slug": "gujarat-ats-brings-jaish-suspect-to-dahod-for-scene-recreation",
+   "url": "https://www.patrika.com/national-news/gujarat-ats-brings-jaish-suspect-to-dahod-for-scene-recreation-21103183",
+   "title": "वडोदरा से गिरफ्तारी के बाद दाहोद पहुंचा जैश का संदिग्ध आतंकी, ATS ने खरोड गांव और हाईवे पर कराया सीन रीक्रिएट",
+   "t": 1795963977000
+  },
+  {
+   "slug": "chhattisgarh-cm-sai-said-on-delimitation-bill-that-number-of-seats-will-increase-and-which-will-benefit-country",
+   "url": "https://www.patrika.com/raipur-news/chhattisgarh-cm-sai-said-on-delimitation-bill-that-number-of-seats-will-increase-and-which-will-benefit-country-21103173",
+   "title": "Delimitation Bill: सीएम साय परिसीमन बिल पर बोले- सीटों की संख्या बढ़ेगी, देश को लाभ होगा",
+   "t": 1795963414000
+  },
+  {
+   "slug": "pramod-bhaiya-from-guna-becomes-muni-yashodatt-sagar-jain-diksha",
+   "url": "https://www.patrika.com/guna-news/pramod-bhaiya-from-guna-becomes-muni-yashodatt-sagar-jain-diksha-21103157",
+   "title": "गुना में जैन समाज के लिए गौरव का क्षण, प्रमोद भैया ने ग्रहण की दीक्षा, कहलाएंगे मुनि 108 यशोदत्त सागर",
+   "t": 1795963303000
+  },
+  {
+   "slug": "baran-hemant-suman-para-commando-mother-struggle-story",
+   "url": "https://www.patrika.com/baran-news/baran-hemant-suman-para-commando-mother-struggle-story-21103153",
+   "title": "Emotional Story: जिस बेटे के सिर से बचपन में उठा पिता का साया, मां ने बर्तन धोकर पाला, पैरा कमांडो बन लौटा गांव तो छलक पड़े आंसू",
+   "t": 1795963013000
+  },
+  {
+   "slug": "dmk-stand-with-delimitation-bill-mk-stalin-confirmed-support-india-allliance-meeting",
+   "url": "https://www.patrika.com/national-news/dmk-stand-with-delimitation-bill-mk-stalin-confirmed-support-india-allliance-meeting-21103124",
+   "title": "डीएमके नहीं झुकी: इंडिया गठबंधन की मनुहार बेअसर, स्टालिन बोले- तमिलनाडु के हित में परिसीमन विधेयक का समर्थन जरूरी",
+   "t": 1795962920000
+  },
+  {
+   "slug": "isis-india-youth-radicalisation-case-nia-court-verdict",
+   "url": "https://www.patrika.com/national-news/isis-india-youth-radicalisation-case-nia-court-verdict-21103014",
+   "title": "ISIS के लिए युवाओं को भड़काने वाले आरोपी को मिली सजा, NIA की जांच में सामने आया नेटवर्क",
+   "t": 1795962147000
+  },
+  {
+   "slug": "police-inspect-1154-massage-parlours-and-spa-centres-in-bengaluru",
+   "url": "https://www.patrika.com/national-news/police-inspect-1154-massage-parlours-and-spa-centres-in-bengaluru-21103106",
+   "title": "बेंगलुरु में 1154 मसाज पार्लर और स्पा सेंटर पर पुलिस की जांच, 11 उल्लंघन पकड़े, 91 को नोटिस",
+   "t": 1795961999000
+  },
+  {
+   "slug": "mitchell-marsh-century-t20i-records-australia-vs-england-4th-match",
+   "url": "https://www.patrika.com/cricket-news/mitchell-marsh-century-t20i-records-australia-vs-england-4th-match-21103090",
+   "title": "AUS vs ENG: मिचेल मार्श का टी20I में तूफानी शतक, जोश इंग्लिस और आरोन फिंच की बराबरी की, बनाए कई रिकॉर्ड",
+   "t": 1795961890000
+  },
+  {
+   "slug": "soumyas-creations",
+   "url": "https://www.patrika.com/opinion/soumyas-creations-21103109",
+   "title": "PATRIKA PODCAST : सौम्या का सृजन",
+   "t": 1795961686000
+  },
+  {
+   "slug": "narsinghgarh-leopard-sighting-behind-surajpol-fort-creates-panic",
+   "url": "https://www.patrika.com/rajgarh-news/narsinghgarh-leopard-sighting-behind-surajpol-fort-creates-panic-21103101",
+   "title": "नरसिंहगढ में तेंदुए की दस्तक से दहशत, किले के पीछे पहाड़ी पर दिखा तेंदुआ",
+   "t": 1795961546000
+  },
+  {
+   "slug": "pulses-price-hike-arhar-urad-chana-19-percent-supply-shortage",
+   "url": "https://www.patrika.com/national-news/pulses-price-hike-arhar-urad-chana-19-percent-supply-shortage-21103089",
+   "title": "थाली से दूर होती दाल? सरकारी आंकड़ों में अरहर, उड़द और चना की कीमतों में 19% तक का उछाल",
+   "t": 1795961429000
+  },
+  {
+   "slug": "rssb-cet-exam-will-be-held-from-1-to-3-dec-know-restrictions-dress-code",
+   "url": "https://www.patrika.com/baran-news/rssb-cet-exam-will-be-held-from-1-to-3-dec-know-restrictions-dress-code-21103088",
+   "title": "RSSB : सीईटी परीक्षा 1 से 3 दिसंबर को होगी, ड्रेस कोड से लेकर पाबंदियों तक, जानें सभी जरूरी नियम",
+   "t": 1795961429000
+  },
+  {
+   "slug": "pak-a-vs-sl-1-score-update-rising-stars-asia-cup-2026-final-pakistan-set-217-runs-target",
+   "url": "https://www.patrika.com/cricket-news/pak-a-vs-sl-1-score-update-rising-stars-asia-cup-2026-final-pakistan-set-217-runs-target-21103072",
+   "title": "PAK A vs SL A: फाइनल में तहस-नहस हुई पाकिस्तान की बल्लेबाजी, 6 बैटर्स से पार नहीं हुआ दहाई का भी आंकड़ा",
+   "t": 1795961085000
+  },
+  {
+   "slug": "chetanya-kashyap-indore-visit-plast-pack-exhibition-msme-industrial-development",
+   "url": "https://www.patrika.com/indore-news/chetanya-kashyap-indore-visit-plast-pack-exhibition-msme-industrial-development-21103065",
+   "title": "इंदौर के औद्योगिक विकास को मिलेगी नई रफ्तार, क्रिएटिव इंडस्ट्रियल कॉम्प्लेक्स डेवलप करने की तैयारी",
+   "t": 1795960905000
+  },
+  {
+   "slug": "mauganj-devalha-waterfall-girl-death-four-accused-pushed-couple-into-gorge",
+   "url": "https://www.patrika.com/rewa-news/mauganj-devalha-waterfall-girl-death-four-accused-pushed-couple-into-gorge-21103069",
+   "title": "Mauganj Crime: सच निकली विकास की बात, उसने नहीं बदमाशों ने दिया था युवती को खाई में धक्का",
+   "t": 1795960801000
+  },
+  {
+   "slug": "rahul-gandhi-india-alliance-stalin-meeting-delimitation-bill",
+   "url": "https://www.patrika.com/national-news/rahul-gandhi-india-alliance-stalin-meeting-delimitation-bill-21103034",
+   "title": "MK स्टालिन से मुलाकात के बाद राहुल गांधी की ब्रीफिंग, परिसीमन बिल को लेकर बड़ा बयान",
+   "t": 1795959697000
+  },
+  {
+   "slug": "australia-vs-england-4th-t20i-mitchell-marsh-century-most-run-losing-side",
+   "url": "https://www.patrika.com/cricket-news/australia-vs-england-4th-t20i-mitchell-marsh-century-most-run-losing-side-21103001",
+   "title": "AUS vs ENG: इंग्लैंड से चौथा टी20I हारे, लेकिन शतक जड़कर मिचेल मार्श ने बना डाला रिकॉर्ड",
+   "t": 1795959426000
+  },
+  {
+   "slug": "bharatpur-rudawal-mining-mafia-gang-chased-down-beat-forest-personne",
+   "url": "https://www.patrika.com/bharatpur-news/bharatpur-rudawal-mining-mafia-gang-chased-down-beat-forest-personne-21103012",
+   "title": "Bharatpur : खनन माफिया गिरोह ने वन कर्मियों को दौड़ा-दौड़ा कर पीटा, रेंजर व वनकर्मी घायल",
+   "t": 1795959094000
+  },
+  {
+   "slug": "selfie-in-amritdhara-and-ramdaha-waterfall",
+   "url": "https://www.patrika.com/koria-news/selfie-in-amritdhara-and-ramdaha-waterfall-21102995",
+   "title": "Waterfall Selfie: अमृतधारा और रमदहा वाटरफॉल में पिकनिक मनाने पहुंच रहे पर्यटक खतरनाक तरीके से ले रहे सेल्फी, हो सकता है हादसा",
+   "t": 1795958398000
+  },
+  {
+   "slug": "cm-vishnu-deo-sai-statement-ballot-paper-evm-congress",
+   "url": "https://www.patrika.com/raipur-news/cm-vishnu-deo-sai-statement-ballot-paper-evm-congress-21102984",
+   "title": "CM Sai Statement: बैलेट पेपर से भी हार चुकी कांग्रेस, EVM को लेकर मुख्यमंत्री विष्णुदेव साय का तंज",
+   "t": 1795958282000
+  },
+  {
+   "slug": "rohit-pawar-urges-supriya-sule-to-oppose-delimitation-bill",
+   "url": "https://www.patrika.com/national-news/rohit-pawar-urges-supriya-sule-to-oppose-delimitation-bill-21102996",
+   "title": "Delimitation Bill: परिसीमन बिल को लेकर NCP शरद पवार में दो फूट, रोहित पवार ने सुप्रिया सुले को लिखी चिट्ठी",
+   "t": 1795958216000
+  },
+  {
+   "slug": "jawad-jewellery-shop-woman-gold-ornament-theft-caught-in-cctv",
+   "url": "https://www.patrika.com/neemuch-news/jawad-jewellery-shop-woman-gold-ornament-theft-caught-in-cctv-21102967",
+   "title": "जावद की ज्वेलरी शॉप पर महिला ने दिखाई हाथ की सफाई, फिर भी पकड़ी गई, वारदात CCTV में कैद",
+   "t": 1795957826000
+  },
+  {
+   "slug": "wildlife-population-grows-in-dktr",
+   "url": "https://www.patrika.com/dholpur-news/wildlife-population-grows-in-dktr-21102941",
+   "title": "Dholpur: डीकेटीआर में वन्यजीवों का कुनबा बढ़ा, टेरेटरी में संघर्ष का खतरा",
+   "t": 1795957244000
+  },
+  {
+   "slug": "5-bike-theft-from-shop-3-arrested",
+   "url": "https://www.patrika.com/surajpur-news/5-bike-theft-from-shop-3-arrested-21102962",
+   "title": "Surajpur Crime: दुकान का ताला तोडक़र ले उड़े 5 बाइक, फिर 50 हजार में कर दिया सौदा, नाबालिग समेत 3 आरोपी गिरफ्तार",
+   "t": 1795957189000
+  },
+  {
+   "slug": "udaipur-dhamdhar-panther-search-operation-villages-alert",
+   "url": "https://www.patrika.com/udaipur-news/udaipur-dhamdhar-panther-search-operation-villages-alert-21102915",
+   "title": "उदयपुर : खतरा अभी टला नहीं… पैंथर पर जमीन और आसमान से नजर, अलर्ट जारी",
+   "t": 1795956510000
+  },
+  {
+   "slug": "jhunjhunu-live-in-partner-woman-kidnapping-family-attack",
+   "url": "https://www.patrika.com/jhunjhunu-news/jhunjhunu-live-in-partner-woman-kidnapping-family-attack-21102896",
+   "title": "Rajasthan: लिव-इन पार्टनर के साथ रह रही युवती का दिनदहाड़े अपहरण, सरपंच के साथ 35-40 लोग आए और गाड़ी में डालकर ले गए",
+   "t": 1795956478000
+  },
+  {
+   "slug": "pune-cyber-fraud-elderly-man-share-trading-scam-92-lakh",
+   "url": "https://www.patrika.com/mumbai-news/pune-cyber-fraud-elderly-man-share-trading-scam-92-lakh-21102839",
+   "title": "पुणे: मनी लॉन्ड्रिंग केस का डर दिखाकर 84 साल के बुजुर्ग से 45.20 लाख की ठगी; शेयर ट्रेडिंग के नाम पर 47.20 लाख ऐंठे",
+   "t": 1795956407000
+  },
+  {
+   "slug": "barrage-drowning-father-dead-son-uncle-missing",
+   "url": "https://www.patrika.com/datia-news/barrage-drowning-father-dead-son-uncle-missing-21102918",
+   "title": "Datia Crime: बेटी की विदाई के दो दिन बाद दुखद घटना, डूबने से पिता की मौत, बेटा-मामा लापता",
+   "t": 1795956366000
+  },
+  {
+   "slug": "gwalior-cyber-fraud-fake-software-update-80000-bank-accounts",
+   "url": "https://www.patrika.com/gwalior-news/gwalior-cyber-fraud-fake-software-update-80000-bank-accounts-21102912",
+   "title": "सावधान! फोन में अचानक सॉफ्टवेयर अपडेट और स्क्रीन ब्लैंक होना साइबर ठगी का संकेत, दो खातों से 80 हजार पार",
+   "t": 1795956224000
+  },
+  {
+   "slug": "aus-vs-eng-4th-t20-highlights-harry-brook-plan-works-in-final-over-mitchell-marsh-wicket",
+   "url": "https://www.patrika.com/cricket-news/aus-vs-eng-4th-t20-highlights-harry-brook-plan-works-in-final-over-mitchell-marsh-wicket-21102890",
+   "title": "AUS vs ENG: आखिरी ओवर से पहले इंग्लैंड ने बनाया ऐसा प्लान, मिचेल मार्श के होते हुए भी ऑस्ट्रेलिया से नहीं बने 12 रन",
+   "t": 1795956057000
+  },
+  {
+   "slug": "rajgarh-kundaliya-irrigation-pipeline-damage-14-farmers-fir",
+   "url": "https://www.patrika.com/rajgarh-news/rajgarh-kundaliya-irrigation-pipeline-damage-14-farmers-fir-21102893",
+   "title": "कुंडालिया सिंचाई परियोजना में सेंध, खेत तक पानी नहीं पहुंचा तो तोड़ दी सरकारी पाइपलाइन, किसानों पर FIR",
+   "t": 1795955877000
+  },
+  {
+   "slug": "salman-khan-notice-rajshree-pan-masala-ad-rajasthan-high-court-hearing",
+   "url": "https://www.patrika.com/entertainment-news/salman-khan-notice-rajshree-pan-masala-ad-rajasthan-high-court-hearing-21102875",
+   "title": "SRK-अजय देवगन के बाद अब सलमान खान कानूनी पचड़े में फंसे, भ्रामक प्रचार के आरोप में एक्टर को नोटिस जारी",
+   "t": 1795955829000
+  },
+  {
+   "slug": "houthi-warn-attack-saudi-red-sea-ports-jeddah-ras-isa",
+   "url": "https://www.patrika.com/world-news/houthi-warn-attack-saudi-red-sea-ports-jeddah-ras-isa-21102891",
+   "title": "लाल सागर में बढ़ा खतरा: रास ईसा हमले के बाद हूतियों का सऊदी बंदरगाहों को खुला अल्टीमेटम",
+   "t": 1795955825000
+  },
+  {
+   "slug": "more-than-half-dozen-black-spots-in-mcb-district",
+   "url": "https://www.patrika.com/koria-news/more-than-half-dozen-black-spots-in-mcb-district-21102866",
+   "title": "Black Spots: एमसीबी में आधा दर्जन से ज्यादा ब्लैक स्पॉट, जानें कहां-कहां, 20 दिन में 7 लोगों की हो चुकी है मौत",
+   "t": 1795955764000
+  },
+  {
+   "slug": "uday-samant-says-more-shiv-sena-ubt-mps-may-switch-sides",
+   "url": "https://www.patrika.com/national-news/uday-samant-says-more-shiv-sena-ubt-mps-may-switch-sides-21102878",
+   "title": "डिलिमिटेशन विधेयक पर महाराष्ट्र में सियासी हलचल तेज, उदय सामंत बोले- उद्धव ठाकरे गुट के बचे हुए सांसद भी टूटेंगे",
+   "t": 1795955760000
+  },
+  {
+   "slug": "gwalior-house-theft-60-thousand-cash-jewellery-kanch-mill-burglary",
+   "url": "https://www.patrika.com/gwalior-news/gwalior-house-theft-60-thousand-cash-jewellery-kanch-mill-burglary-21102870",
+   "title": "ग्वालियर में चोरों का आतंक: कहीं सूने मकान से 60 हजार नकद और जेवर चोरी, कहीं छतों पर चढ़ रहे बदमाश; रातभर पहरा दे रहे लोग",
+   "t": 1795955649000
+  },
+  {
+   "slug": "the-fascinating-world-of-autobiographies",
+   "url": "https://www.patrika.com/opinion/the-fascinating-world-of-autobiographies-21102426",
+   "title": "बेहद रोचक संसार है आत्मकथाओं का",
+   "t": 1795954967000
+  },
+  {
+   "slug": "cigarettes-and-tobacco-are-increasing-the-risk-1526-tb-patients-identified-in-the-district",
+   "url": "https://www.patrika.com/datia-news/cigarettes-and-tobacco-are-increasing-the-risk-1526-tb-patients-identified-in-the-district-21102790",
+   "title": "25 की उम्र में ही फूलने लगी यंगस्टर्स की सांसें, दतिया में मिले टीबी के 1526 मरीज",
+   "t": 1795954868000
+  },
+  {
+   "slug": "uddhav-thackeray-sharad-pawar-delimitation-bill",
+   "url": "https://www.patrika.com/national-news/uddhav-thackeray-sharad-pawar-delimitation-bill-21102821",
+   "title": "Delimitation Bill: शरद पवार के ‘धोखे’ से उखड़े उद्धव ठाकरे, कहा- आप दो नावों पर सवार नहीं हो सकते",
+   "t": 1795954245000
+  },
+  {
+   "slug": "major-relief-for-kidney-patient",
+   "url": "https://www.patrika.com/gwalior-news/major-relief-for-kidney-patient-21102800",
+   "title": "किडनी मरीजों को बड़ी राहत…जीआरएमसी में शुरू हुई एचएलए लैब, अब 4 से 6 घंटे में मिलेगी जांच रिपोर्ट",
+   "t": 1795954179000
+  },
+  {
+   "slug": "bsc-nursing-admission-stray-round-10-percentile-eligible-vacant-seats",
+   "url": "https://www.patrika.com/bhilai-news/bsc-nursing-admission-stray-round-10-percentile-eligible-vacant-seats-21102655",
+   "title": "नर्सिंग में प्रवेश का दुर्ग के विद्यार्थियों को फिर मौका, 10 परसेंटाइल वाले भी पात्र, 2994 सीटें खाली",
+   "t": 1795953865000
+  },
+  {
+   "slug": "aus-vs-eng-mitchell-marsh-smashed-hundred-but-england-beat-australia-know-story",
+   "url": "https://www.patrika.com/cricket-news/aus-vs-eng-mitchell-marsh-smashed-hundred-but-england-beat-australia-know-story-21102801",
+   "title": "AUS vs ENG: 19.3 ओवर तक जीत रहा था ऑस्ट्रेलिया, दो गेंद में इंग्लैंड ने पलट दिया मैच, मार्श का तूफानी शतक भी बेकार",
+   "t": 1795953838000
+  },
+  {
+   "slug": "veteran-actor-deepak-parashar-collapsed-and-lost-consciousness-at-the-cintaa-office",
+   "url": "https://www.patrika.com/bollywood-news/veteran-actor-deepak-parashar-collapsed-and-lost-consciousness-at-the-cintaa-office-21102788",
+   "title": "‘निकाह’ फेम अभिनेता दीपक पाराशर की बिगड़ी तबीयत, वीडियो में चिल्लाने की आई आवाजें, फैंस हुए चिंतित",
+   "t": 1795953824000
+  },
+  {
+   "slug": "mohammed-shami-meets-bjp-president-nitin-nabin-political-entry-speculation",
+   "url": "https://www.patrika.com/cricket-news/mohammed-shami-meets-bjp-president-nitin-nabin-political-entry-speculation-21102768",
+   "title": "क्या क्रिकेट छोड़ BJP में शामिल होंगे मोहम्मद शमी? दिग्गज गेंदबाज ने भाजपा अध्यक्ष नितिन नबीन से की मुलाकात",
+   "t": 1795953610000
+  },
+  {
+   "slug": "sonia-rahul-kharge-meet-mk-stalin-chennai-delimitation-bill",
+   "url": "https://www.patrika.com/national-news/sonia-rahul-kharge-meet-mk-stalin-chennai-delimitation-bill-21102739",
+   "title": "MK स्टालिन को देखते ही गले मिले राहुल गांधी, लेकिन नहीं निकला नतीजा, स्टालिन अपने फैसले पर अड़े",
+   "t": 1795952861000
+  },
+  {
+   "slug": "19-year-old-girl-death-mother-alleges-police-inaction",
+   "url": "https://www.patrika.com/sidhi-news/19-year-old-girl-death-mother-alleges-police-inaction-21102744",
+   "title": "Sidhi Crime: उस रात बाथरूम में जो हुआ उससे टूट गई थी बेटी, मां बोली-पुलिस एक्शन लेती तो बच सकती थी जान",
+   "t": 1795952545000
+  },
+  {
+   "slug": "sachin-pilot-wearing-army-uniform-took-part-in-drills-and-firing-practice",
+   "url": "https://www.patrika.com/jaipur-news/sachin-pilot-wearing-army-uniform-took-part-in-drills-and-firing-practice-21102716",
+   "title": "Sachin Pilot : सचिन पायलट ने मशीनगन से साधे निशाने, पहनी आर्मी की वर्दी, जंप और पुश अप्स भी लगाई",
+   "t": 1795952492000
+  },
+  {
+   "slug": "political-parties-to-keep-watch-on-voter-lists-blas-to-be-deployed-at-1450-booths",
+   "url": "https://www.patrika.com/vidisha-news/political-parties-to-keep-watch-on-voter-lists-blas-to-be-deployed-at-1450-booths-21102678",
+   "title": "विदिशा में भाजपा-कांग्रेस ने कसी कमर, वोटर लिस्ट की पहरेदारी करेंगे दल, 1450 बूथों पर तैनात होंगे बीएलए",
+   "t": 1795952135000
+  },
+  {
+   "slug": "24-year-old-lover-arrested-for-murdering-38-year-old-woman-in-surat",
+   "url": "https://www.patrika.com/national-news/24-year-old-lover-arrested-for-murdering-38-year-old-woman-in-surat-21102686",
+   "title": "Surat Murder: तीन बच्चों की मां को मिलने के बहाने सुनसान जगह ले गया प्रेमी, हत्या कर यूपी भागा, पुलिस ने दबोचा",
+   "t": 1795952020000
+  },
+  {
+   "slug": "kota-delhi-mumbai-expressway-car-accident-three-killed",
+   "url": "https://www.patrika.com/kota-news/kota-delhi-mumbai-expressway-car-accident-three-killed-21102703",
+   "title": "Kota Accident: दिल्ली-मुंबई एक्सप्रेसवे पर भीषण सड़क हादसा, तीन बार पलटी खाकर नीचे गिरी कार, एक ही परिवार के 3 लोगों की मौत",
+   "t": 1795952006000
+  },
+  {
+   "slug": "hemant-soren-jmm-stand-on-delimitation-bill-congress-opposition",
+   "url": "https://www.patrika.com/national-news/hemant-soren-jmm-stand-on-delimitation-bill-congress-opposition-21102663",
+   "title": "कांग्रेस को लग सकता है एक और बड़ा झटका, परिसीमन बिल का समर्थन करने की तैयारी में हेमंत सोरेन की पार्टी JMM",
+   "t": 1795951895000
+  },
+  {
+   "slug": "raigad-girl-fakes-kidnapping-mobile-phone-demand-police-probe",
+   "url": "https://www.patrika.com/mumbai-news/raigad-girl-fakes-kidnapping-mobile-phone-demand-police-probe-21102662",
+   "title": "मोबाइल की जिद में 15 वर्षीय किशोरी घर की अलमारी में छिपी, पुलिस ने दर्ज किया अपहरण का केस, फिर बड़ा खुलासा",
+   "t": 1795951678000
+  },
+  {
+   "slug": "pm-residence-meeting-modi-amit-shah-nitin-nabin-delimitation-bill",
+   "url": "https://www.patrika.com/national-news/pm-residence-meeting-modi-amit-shah-nitin-nabin-delimitation-bill-21102682",
+   "title": "परिसीमन विधेयक का काउंटडाउन : पीएम आवास पर मोदी-शाह-नवीन की मैराथन बैठक",
+   "t": 1795951663000
+  },
+  {
+   "slug": "ipl-2027-ms-dhoni-not-going-to-become-first-time-team-mentor-know-details",
+   "url": "https://www.patrika.com/cricket-news/ipl-2027-ms-dhoni-not-going-to-become-first-time-team-mentor-know-details-21102645",
+   "title": "IPL 2027: पहली बार मेंटर का रोल नहीं निभाने जा रहे एमएस धोनी, 5 साल पहले दे चुके हैं भारतीय फैंस को झटका",
+   "t": 1795951165000
+  },
+  {
+   "slug": "bhuvan-bam-viral-video-controversy-ncw-gujarat-police-university-show",
+   "url": "https://www.patrika.com/entertainment-news/bhuvan-bam-viral-video-controversy-ncw-gujarat-police-university-show-21102606",
+   "title": "‘ये बिल्कुल बर्दाश्त नहीं किया जा सकता’, भुवन बाम के वायरल वीडियो पर भड़के यूजर्स, NCW से लगाई कार्रवाई की गुहार!",
+   "t": 1795950866000
+  },
+  {
+   "slug": "actor-naman-shaw-dig-arishfa-khan-said-so-irritating-contestant-in-bigg-boss-20",
+   "url": "https://www.patrika.com/ott-news/actor-naman-shaw-dig-arishfa-khan-said-so-irritating-contestant-in-bigg-boss-20-21102529",
+   "title": "‘दिमाग की कच्ची…’, अरिश्फा को लेकर अभिनेता नमन शॉ ने दिया रिएक्शन, बोले- मैं खुद को गुल्लू में देखता हूं",
+   "t": 1795950813000
+  },
+  {
+   "slug": "deputy-cm-brijesh-pathak-attacks-on-akhilesh-yadav",
+   "url": "https://www.patrika.com/unnao-news/deputy-cm-brijesh-pathak-attacks-on-akhilesh-yadav-21102595",
+   "title": "उन्नाव में डिप्टी सीएम बृजेश पाठक बोले- सपा-इंडी गठबंधन महिलाओं के खिलाफ, रामलला के सामने कान पकड़कर माफी मांगे",
+   "t": 1795950601000
+  },
+  {
+   "slug": "bemetara-fourth-assembly-seat-delimitation-chhattisgarh",
+   "url": "https://www.patrika.com/bemetara-news/bemetara-fourth-assembly-seat-delimitation-chhattisgarh-21102242",
+   "title": "तीन नहीं, चार विधानसभा सीटों वाला जिला बन सकता है बेमेतरा! परिसीमन से बदलेगा चुनावी नक्शा? जानें कैसे",
+   "t": 1795950567000
+  },
+  {
+   "slug": "neena-gupta-mathematician-interview-time100-next-2026",
+   "url": "https://www.patrika.com/national-news/neena-gupta-mathematician-interview-time100-next-2026-21102634",
+   "title": "‘मुझे पता नहीं था, गणित में रिसर्चर का करियर भी होता है’, गणितज्ञ नीना गुप्ता से खास बातचीत, नई जनरेशन को दी अहम सलाह",
+   "t": 1795950515000
+  },
+  {
+   "slug": "gonda-nano-dap-wheat-farming-iffco-training",
+   "url": "https://www.patrika.com/gonda-news/gonda-nano-dap-wheat-farming-iffco-training-21102461",
+   "title": "Wheat Crop Management: गेहूं की पैदावार बढ़ाने के लिए अपनाएं यह तरीका, कृषि वैज्ञानिकों ने किसानों को दी खास सलाह",
+   "t": 1795950413000
+  },
+  {
+   "slug": "delimitation-bill-2026-50-percent-seat-increase-lok-sabha-will-be-824-seats",
+   "url": "https://www.patrika.com/national-news/delimitation-bill-2026-50-percent-seat-increase-lok-sabha-will-be-824-seats-21102325",
+   "title": "Delimitation Bill: परिसीमन में तमिलनाडु की 7 और केरल की 5 सीटें घटने का खतरा टलेगा, सामने आया पूरा गणित",
+   "t": 1795950089000
+  },
+  {
+   "slug": "gariaband-congress-leader-fir",
+   "url": "https://www.patrika.com/gariaband-news/gariaband-congress-leader-fir-21102568",
+   "title": "Gariaband Crime: 30 से ज्यादा शिकायतें और फिर सेटलमेंट! सरपंच-सचिवों से वसूली के आरोप में कांग्रेस नेता पर FIR",
+   "t": 1795949999000
+  },
+  {
+   "slug": "obedullaganj-nayara-petrol-pump-diesel-fraud-by-scorpio",
+   "url": "https://www.patrika.com/raisen-news/obedullaganj-nayara-petrol-pump-diesel-fraud-by-scorpio-21102569",
+   "title": "काली स्कॉर्पियो पर लिखा था ARMY, औबेदुल्लागंज के पेट्रोल पंप से भरवाया 5 हजार का डीजल और फरार",
+   "t": 1795949883000
+  },
+  {
+   "slug": "lok-sabha-850-seats-constituent-assembly-debate-1949",
+   "url": "https://www.patrika.com/national-news/lok-sabha-850-seats-constituent-assembly-debate-1949-21102507",
+   "title": "लोकसभा में 500 सीटों की सीमा क्यों तय हुई थी? 1949 में संविधान सभा में हुई थी तीखी बहस, जानिए किसने किया था विरोध",
+   "t": 1795949086000
+  },
+  {
+   "slug": "interstate-bike-thief-arrested-20-stolen-bikes-recovered",
+   "url": "https://www.patrika.com/ashoknagar-news/interstate-bike-thief-arrested-20-stolen-bikes-recovered-21102512",
+   "title": "अशोकनगर-गुना-शिवपुरी से राजस्थान तक फैला था नेटवर्क, 20 बाइकें जब्त",
+   "t": 1795949059000
+  },
+  {
+   "slug": "cg-land-record-1929-1945-old-land-records-download",
+   "url": "https://www.patrika.com/raipur-news/cg-land-record-1929-1945-old-land-records-download-21102476",
+   "title": "CG Land Record: अब मोबाइल से निकालें 1929 से 1945 तक के जमीन के रिकॉर्ड, तहसील के चक्कर होंगे खत्म",
+   "t": 1795948803000
+  },
+  {
+   "slug": "congress-mp-praniti-shinde-on-delimitation-bill-sharad-pawar-ncp-dmk-appeal",
+   "url": "https://www.patrika.com/mumbai-news/congress-mp-praniti-shinde-on-delimitation-bill-sharad-pawar-ncp-dmk-appeal-21102393",
+   "title": "‘पता नहीं कौन सी मजबूरी है…’: परिसीमन पर प्रणिती शिंदे का BJP पर निशाना, शरद पवार की NCP को दी नसीहत",
+   "t": 1795948608000
+  },
+  {
+   "slug": "mother-fights-wild-animal-to-save-son-sawai-madhopur",
+   "url": "https://www.patrika.com/sawai-madhopur-news/mother-fights-wild-animal-to-save-son-sawai-madhopur-21102449",
+   "title": "Rajasthan: ढाई साल के बेटे के लिए पैंथर से भिड़ी मां, दोनों को अस्पताल में कराया गया भर्ती",
+   "t": 1795948388000
+  },
+  {
+   "slug": "wedding-cost-10-million-now-the-in-laws-are-demanding-a-petrol-pump",
+   "url": "https://www.patrika.com/gwalior-news/wedding-cost-10-million-now-the-in-laws-are-demanding-a-petrol-pump-21102456",
+   "title": "ग्वालियर में 1 करोड़ की शादी, नहीं भरा ससुराल वालों का पेट, बोले- ‘स्कॉर्पियो और पेट्रोल पंप चाहिए…’,",
+   "t": 1795948232000
+  },
+  {
+   "slug": "sanjay-shirsat-says-sharad-pawar-will-continue-to-support-nda",
+   "url": "https://www.patrika.com/national-news/sanjay-shirsat-says-sharad-pawar-will-continue-to-support-nda-21102403",
+   "title": "शरद पवार को मनाने पहुंचेगी कांग्रेस की शीर्ष लीडरशिप, शिरसाट बोले- राहुल और सोनिया गांधी की कोशिश नहीं आएगी काम",
+   "t": 1795947955000
+  },
+  {
+   "slug": "cm-programme-in-gida",
+   "url": "https://www.patrika.com/gorakhpur-news/cm-programme-in-gida-21101806",
+   "title": "‘गीडा में उद्योग नहीं, सपा खोलना चाहती थी बूचड़खाना’, योगी ने पुराने संघर्ष को किया याद",
+   "t": 1795947859000
+  },
+  {
+   "slug": "deepak-qazir-kejriwal-controversy-cintaa-upasana-singh-slams-actor-fir",
+   "url": "https://www.patrika.com/entertainment-news/deepak-qazir-kejriwal-controversy-cintaa-upasana-singh-slams-actor-fir-21102241",
+   "title": "दीपक काजिर की पिटाई वाले दावे पर भड़कीं उपासना सिंह, एक्टर पर लगाए महिलाओं से बदसलूकी और गाली देने के आरोप",
+   "t": 1795947784000
+  },
+  {
+   "slug": "rajasthan-meritorious-daughters-good-news-their-accounts-credited-money",
+   "url": "https://www.patrika.com/barmer-news/rajasthan-meritorious-daughters-good-news-their-accounts-credited-money-21102384",
+   "title": "Rajasthan : राजस्थान की मेधावी बेटियों के लिए अच्छी खबर, खाते में आएंगे हजारों रुपए",
+   "t": 1795947780000
+  },
+  {
+   "slug": "jo-bachay-hain-sang-samet-lo-fawad-mahira-netflix-advisory-controversy",
+   "url": "https://www.patrika.com/entertainment-news/jo-bachay-hain-sang-samet-lo-fawad-mahira-netflix-advisory-controversy-21102320",
+   "title": "भारत में नहीं दिखेगी पाकिस्तानी सीरीज फवाद-माहिरा की ‘जो बच्चे हैं संग समेट लो’, सरकार की एडवाइजरी के बाद नेटफ्लिक्स का बड़ा फैसला",
+   "t": 1795947724000
+  },
+  {
+   "slug": "pawan-singh-post-cut-ties-with-his-family-natizens-reaction-and-support-power-star",
+   "url": "https://www.patrika.com/bhojpuri-cinema-news/pawan-singh-post-cut-ties-with-his-family-natizens-reaction-and-support-power-star-21102349",
+   "title": "पवन सिंह ने तोड़ा परिवार से रिश्ता! सपोर्ट में उतरे फैंस, किसी ने कहा- देरी से लिया सही फैसला, तो किसी ने पूछा कारण",
+   "t": 1795947441000
+  },
+  {
+   "slug": "rising-stars-asia-cup-2026-final-sri-lanka-a-vs-pakistan-a-abdul-samad-pavan-rathnayake-know-playing-11",
+   "url": "https://www.patrika.com/cricket-news/rising-stars-asia-cup-2026-final-sri-lanka-a-vs-pakistan-a-abdul-samad-pavan-rathnayake-know-playing-11-21102387",
+   "title": "PAK A vs SL A: जिस प्लेइंग 11 के साथ श्रीलंका ने भारत को दी थी शिकस्त, उसी को फाइनल में पाकिस्तान के खिलाफ उतारा",
+   "t": 1795947392000
+  },
+  {
+   "slug": "pipariya-mal-two-families-clash-aerial-firing-stone-pelting",
+   "url": "https://www.patrika.com/damoh-news/pipariya-mal-two-families-clash-aerial-firing-stone-pelting-21102381",
+   "title": "एक महीने पुरानी रंजिश ने पकड़ा तूल, दमोह के गांव में दो पक्षों के बीच फायरिंग और पथराव",
+   "t": 1795947117000
+  },
+  {
+   "slug": "delimitation-bill-saurav-das-cjp-bjp-vote-out-warning",
+   "url": "https://www.patrika.com/new-delhi-news/delimitation-bill-saurav-das-cjp-bjp-vote-out-warning-21102348",
+   "title": "परिसीमन बिल पास हुआ तो BJP को वोट से हटाना मुश्किल होगा, CJP के सौरव दास ने किया आगाह",
+   "t": 1795946867000
+  },
+  {
+   "slug": "sam-curran-half-century-england-set-182-run-target-for-australia-4th-t20i",
+   "url": "https://www.patrika.com/cricket-news/sam-curran-half-century-england-set-182-run-target-for-australia-4th-t20i-21102318",
+   "title": "AUS vs ENG 4th T20I: 76 रन पर इंग्लैंड की आधी टीम हो गई ढेर, फिर सैम करन का आया तूफान, जड़ा ताबड़तोड़ अर्धशतक",
+   "t": 1795946462000
+  },
+  {
+   "slug": "kalyan-banerjee-ritabrata-banerjee-kalna-police-station-video-affidavit-row",
+   "url": "https://www.patrika.com/national-news/kalyan-banerjee-ritabrata-banerjee-kalna-police-station-video-affidavit-row-21102316",
+   "title": "ऋतब्रत बनर्जी पर गिरफ्तारी की तलवार! कल्याण बनर्जी का आरोप- BJP के इशारे पर काम कर रही पुलिस",
+   "t": 1795946430000
+  },
+  {
+   "slug": "sonia-rahul-kharge-chennai-stalin-delimitation-bill-dmk-support",
+   "url": "https://www.patrika.com/national-news/sonia-rahul-kharge-chennai-stalin-delimitation-bill-dmk-support-21102310",
+   "title": "DMK को मनाने चेन्नई पहुंचा कांग्रेस का ‘पूरा कुनबा’, परिसीमन विधेयक को हराने के लिए मांगा समर्थन",
+   "t": 1795946013000
+  },
+  {
+   "slug": "teachers-were-explaining-fees-say-students-in-jaisalmer-mass-cheating-case-93-answer-sheets-sealed",
+   "url": "https://www.patrika.com/jodhpur-news/teachers-were-explaining-fees-say-students-in-jaisalmer-mass-cheating-case-93-answer-sheets-sealed-21102317",
+   "title": "‘फीस बता रहे थे गुरुजी’, जैसलमेर के कॉलेज में नकल के आरोपों पर छात्रों का तर्क, 93 उत्तर पुस्तिकाएं सील",
+   "t": 1795945888000
+  },
+  {
+   "slug": "when-im-experiencing-things-i-dont-think-in-english",
+   "url": "https://www.patrika.com/opinion/when-im-experiencing-things-i-dont-think-in-english-21102255",
+   "title": "जब मैं चीजों को महसूस कर रहा होता हूँ, तो मैं अंग्रेजी में नहीं सोचता",
+   "t": 1795945854000
+  },
+  {
+   "slug": "anant-singh-not-vacated-the-government-redidence",
+   "url": "https://www.patrika.com/national-news/anant-singh-not-vacated-the-government-redidence-21102221",
+   "title": "अनंत सिंह ने कहा- सरकारी बंगला खाली कर दिया, लेकिन आवास में अब भी बंधे हैं घोड़े और गाय",
+   "t": 1795945453000
+  },
+  {
+   "slug": "dausa-up-pradhan-election-water-tanker-supplier-babulal-defeats-bjp-mamta-by-9-votes",
+   "url": "https://www.patrika.com/dausa-news/dausa-up-pradhan-election-water-tanker-supplier-babulal-defeats-bjp-mamta-by-9-votes-21102208",
+   "title": "Dausa Up Pradhan Election: टैंकर से पानी आपूर्ति करने वाले बाबूलाल बने उप प्रधान, BJP की ममता को 9 वोट से हराया",
+   "t": 1795945353000
+  },
+  {
+   "slug": "akshara-singh-slams-reporter-chhath-puja-controversy-shraddha-kapoor-eetha",
+   "url": "https://www.patrika.com/entertainment-news/akshara-singh-slams-reporter-chhath-puja-controversy-shraddha-kapoor-eetha-21102237",
+   "title": "छठ पूजा विवाद पर श्रद्धा कपूर से सवाल करने वाले पत्रकार पर भड़कीं अक्षरा सिंह, बोलीं- हर किसी को टारगेट करना सही नहीं",
+   "t": 1795945329000
+  },
+  {
+   "slug": "suryakumar-yadav-team-india-exit-pain-batting-questions-response",
+   "url": "https://www.patrika.com/cricket-news/suryakumar-yadav-team-india-exit-pain-batting-questions-response-21102218",
+   "title": "टीम इंडिया से बाहर होने पर सूर्यकुमार यादव का छलका दर्द, अपनी बैटिंग पर उठे सवाल का दिया जवाब",
+   "t": 1795945017000
+  },
+  {
+   "slug": "vijay-wadettiwar-sharad-pawar-apology-delimitation-bill",
+   "url": "https://www.patrika.com/mumbai-news/vijay-wadettiwar-sharad-pawar-apology-delimitation-bill-21102204",
+   "title": "‘परिसीमन बिल का विरोध किया तो चरणों में सिर रखकर मांगूंगा माफी’, शरद पवार को लेकर फिर बोले कांग्रेस नेता वडेट्टीवार",
+   "t": 1795944985000
+  },
+  {
+   "slug": "amit-hablani-had-been-planning-to-flee-since-may",
+   "url": "https://www.patrika.com/gwalior-news/amit-hablani-had-been-planning-to-flee-since-may-21102216",
+   "title": "मई से ही भागने की फिराक में था 5 करोड़ लेकर फरार हुआ अमित हबलानी, बंद कर दिया जीपीएस सिस्टम",
+   "t": 1795944949000
+  },
+  {
+   "slug": "k-sudhakaran-dubai-hospital-discharge-delay-delimitation-bill",
+   "url": "https://www.patrika.com/national-news/k-sudhakaran-dubai-hospital-discharge-delay-delimitation-bill-21102087",
+   "title": "सांसद सुधाकरन के डिस्चार्ज में देरी? परिसीमन बिल से पहले परिवार ने दुबई के अस्पताल पर उठाए सवाल",
+   "t": 1795944789000
+  },
+  {
+   "slug": "cm-participated-in-surguja-olympic-end-program-in-ambikapur",
+   "url": "https://www.patrika.com/ambikapur-news/cm-participated-in-surguja-olympic-end-program-in-ambikapur-21102174",
+   "title": "CM in Surguja Olympic: पीएम के मन की बात सुनी, फिर सरगुजा ओलंपिक के समापन समारोह में शामिल हुए CM, झारखंड में 13 लोगों की मौत पर जताया दुख",
+   "t": 1795944788000
+  },
+  {
+   "slug": "cold-weather-temperature-drop-bonfire-viral-fever",
+   "url": "https://www.patrika.com/korba-news/cold-weather-temperature-drop-bonfire-viral-fever-21102069",
+   "title": "कोरबा में ठंड ने पकड़ी रफ्तार, 12 डिग्री पहुंचा पारा, निगम की अलाव व्यवस्था अब तक नदारद",
+   "t": 1795944481000
+  },
+  {
+   "slug": "neena-gupta-on-panchayat-season-5-and-says-wearing-spaghetti-straps-does-not-change-karol-bagh-roots",
+   "url": "https://www.patrika.com/bollywood-news/neena-gupta-on-panchayat-season-5-and-says-wearing-spaghetti-straps-does-not-change-karol-bagh-roots-21102165",
+   "title": "“स्पेगेटी स्ट्रैप पहनने से कोई अंदर से नहीं बदलता…’, नीना गुप्ता ने दिया बेबाक बयान, पंचायत पर भी की बात",
+   "t": 1795944468000
+  },
+  {
+   "slug": "pezeshkian-iran-economic-war-regulatory-relief-businesses",
+   "url": "https://www.patrika.com/world-news/pezeshkian-iran-economic-war-regulatory-relief-businesses-21102209",
+   "title": "गोलियां नहीं, अब अर्थव्यवस्था है निशाना! पेजेशकियान ने कारोबारियों के लिए किया आपातकालीन उपायों का ऐलान",
+   "t": 1795944365000
+  },
+  {
+   "slug": "p-chidambaram-tvk-dmk-delimitation-bill-congress",
+   "url": "https://www.patrika.com/national-news/p-chidambaram-tvk-dmk-delimitation-bill-congress-21102181",
+   "title": "क्या विजय के लिए DMK से दूरी बनाकर पछता रही कांग्रेस? परिसीमन बिल पेश होने से पहले आ गया बड़ा बयान",
+   "t": 1795944359000
+  },
+  {
+   "slug": "government-schools-ai-student-attendance-system",
+   "url": "https://www.patrika.com/raipur-news/government-schools-ai-student-attendance-system-21102161",
+   "title": "छत्तीसगढ़ के सरकारी स्कूलों में बड़ा बदलाव! अब AI से तैयार होगा 50 लाख से अधिक बच्चों का रिकॉर्ड",
+   "t": 1795944153000
+  },
+  {
+   "slug": "alwar-news-cjp-leader-deepak-balyan-statement-on-social-media-and-rajasthan-politics",
+   "url": "https://www.patrika.com/alwar-news/alwar-news-cjp-leader-deepak-balyan-statement-on-social-media-and-rajasthan-politics-21102172",
+   "title": "Alwar News: अलवर में CJP नेता दीपक बाल्यान का बयान, बोले- नेता कपड़ों की तरह बदलते हैं पार्टी, सोशल मीडिया की आवाज दबाना बेवकूफी",
+   "t": 1795944096000
+  },
+  {
+   "slug": "pawan-singh-breaks-ties-with-famil",
+   "url": "https://www.patrika.com/ballia-news/pawan-singh-breaks-ties-with-famil-21102185",
+   "title": "पवन सिंह ने परिवार और खानदान से तोड़ा रिश्ता, मां और बड़े भाई को लेकर कही ये बात; जानिए ज्योति सिंह से तलाक का पूरा मामला",
+   "t": 1795943988000
+  },
+  {
+   "slug": "dhruv-jurel-statement-on-tailenders-after-ind-vs-nz-2nd-test-day-3",
+   "url": "https://www.patrika.com/cricket-news/dhruv-jurel-statement-on-tailenders-after-ind-vs-nz-2nd-test-day-3-21102177",
+   "title": "‘मैं उन्हें कोई लक्ष्य नहीं देता’, पुछल्लों संग भारत के लिए संकटमोचक की भूमिका निभाने के बाद ध्रुव जुरेल का दिल जीतने वाला बयान",
+   "t": 1795943825000
+  },
+  {
+   "slug": "junagadh-bjp-mla-sanjay-kordiya-receives-threat-call-demanding-rs-3-lakh",
+   "url": "https://www.patrika.com/national-news/junagadh-bjp-mla-sanjay-kordiya-receives-threat-call-demanding-rs-3-lakh-21102149",
+   "title": "Gujarat Crime: भाजपा विधायक से 3 लाख रुपए की रंगदारी मांगी, रुपए नहीं देने पर परिवार को जान से मारने की धमकी",
+   "t": 1795943608000
+  },
+  {
+   "slug": "pm-modi-message-women-reservation-bill-parliament-special-session",
+   "url": "https://www.patrika.com/national-news/pm-modi-message-women-reservation-bill-parliament-special-session-21102152",
+   "title": "‘नारी शक्ति को कोई नहीं रोक सकता’: महिला आरक्षण बिल से पहले पीएम मोदी का विपक्ष पर निशाना",
+   "t": 1795943488000
+  },
+  {
+   "slug": "up-jal-jeevan-mission-scada-automation-13700-water-supply-schemes",
+   "url": "https://www.patrika.com/lucknow-news/up-jal-jeevan-mission-scada-automation-13700-water-supply-schemes-21101784",
+   "title": "यूपी में पानी की सप्लाई पर अब डिजिटल पहरा, SCADA से 13,700 योजनाओं की निगरानी",
+   "t": 1795943132000
+  },
+  {
+   "slug": "pawan-singh-breaks-ties-with-family-ranu-singh-emotional-post",
+   "url": "https://www.patrika.com/national-news/pawan-singh-breaks-ties-with-family-ranu-singh-emotional-post-21102111",
+   "title": "‘आज से कोई रिश्ता नहीं’, पवन सिंह ने परिवार और खानदान से तोड़ा नाता, मां और बड़े भाई को रखा अलग",
+   "t": 1795943026000
+  },
+  {
+   "slug": "rajasthan-bharatpur-road-accident-paudhavan-dham-mahant-baba-anil-das-death",
+   "url": "https://www.patrika.com/bharatpur-news/rajasthan-bharatpur-road-accident-paudhavan-dham-mahant-baba-anil-das-death-21102118",
+   "title": "राजस्थान में पौधावन धाम के महंत की सड़क हादसे में मौत, सामने आई 2 साल पुराने जमीन विवाद की बात; चालक फरार",
+   "t": 1795943006000
+  },
+  {
+   "slug": "jaipur-chinese-manja-cuts-7-year-old-boy-throat-leaving-him-with-17-stitches",
+   "url": "https://www.patrika.com/jaipur-news/jaipur-chinese-manja-cuts-7-year-old-boy-throat-leaving-him-with-17-stitches-21102097",
+   "title": "जयपुर में चाइनीज मांझे से 7 साल के बच्चे का गला कटा, खून से लथपथ बेटे को लेकर दौड़े पिता, लगे 17 टांके",
+   "t": 1795942998000
+  },
+  {
+   "slug": "milk-prices-will-increase-by-4-rupees-per-litre-starting-1st-december",
+   "url": "https://www.patrika.com/gwalior-news/milk-prices-will-increase-by-4-rupees-per-litre-starting-1st-december-21102119",
+   "title": "ग्वालियर में 1 दिसंबर से बढ़ेंगे दूध के दाम, कुछ डेयरियों की 5 रुपए तक बढ़ाने की तैयारी",
+   "t": 1795942930000
+  },
+  {
+   "slug": "siddharth-anand-king-daddy-cool-full-song-big-screen-runtime-details",
+   "url": "https://www.patrika.com/entertainment-news/siddharth-anand-king-daddy-cool-full-song-big-screen-runtime-details-21102075",
+   "title": "King में ‘डैडी कूल’ गाने पर क्यों लगाया गया कट? सिद्धार्थ आनंद ने अनकट वर्जन पर गाने को लेकर किया बड़ा खुलासा",
+   "t": 1795942593000
+  },
+  {
+   "slug": "tijara-panchayat-samiti-pradhan-tarachand-gurjar-politics-news",
+   "url": "https://www.patrika.com/alwar-news/tijara-panchayat-samiti-pradhan-tarachand-gurjar-politics-news-21102095",
+   "title": "Politics News: जिस पंचायत समिति में 30 साल की नौकरी, उसी के प्रधान बने ताराचंद गुर्जर; महज 4 सीटों के बाद भी जीता चुनाव",
+   "t": 1795942578000
+  },
+  {
+   "slug": "high-court-collector-permission-land-sale-decision",
+   "url": "https://www.patrika.com/bilaspur-news/high-court-collector-permission-land-sale-decision-21102077",
+   "title": "जमीन बेचने के लिए कलेक्टर की अनुमति पर हाईकोर्ट का बड़ा फैसला, जानें किन लोगों को मिलेगी राहत",
+   "t": 1795942356000
+  },
+  {
+   "slug": "delimitation-bill-uddhav-thackeray-whip-shinde-shiv-sena-mps",
+   "url": "https://www.patrika.com/mumbai-news/delimitation-bill-uddhav-thackeray-whip-shinde-shiv-sena-mps-21102035",
+   "title": "परिसीमन पर उद्धव ने खेला बड़ा दांव, शिंदे गुट के 6 सांसदों को भी जारी किया व्हिप; शिवसेना का समर्थन का ऐलान",
+   "t": 1795941981000
+  },
+  {
+   "slug": "ravi-bhavan-mobile-market-business-hub",
+   "url": "https://www.patrika.com/raipur-news/ravi-bhavan-mobile-market-business-hub-21101876",
+   "title": "रायपुर के रवि भवन में ऐसा क्या है खास? पड़ोसी राज्यों तक फैला मोबाइल का कारोबार, जानिए इसकी पूरी कहानी",
+   "t": 1795941572000
+  },
+  {
+   "slug": "umang-singhar-attack-mohan-yadav-government-vijay-shah-sofia-qureshi-case",
+   "url": "https://www.patrika.com/bhopal-news/umang-singhar-attack-mohan-yadav-government-vijay-shah-sofia-qureshi-case-21102042",
+   "title": "कर्नल सोफिया कुरैशी पर टिप्पणी का मामला फिर गरमाया, उमंग सिंघार ने उठाए सवाल",
+   "t": 1795941452000
+  },
+  {
+   "slug": "aaj-ka-rashifal-30-november-2026",
+   "url": "https://www.patrika.com/horoscope-rashifal/aaj-ka-rashifal-30-november-2026-21102047",
+   "title": "Aaj Ka Rashifal : सिंह वालों को मिल सकते हैं लाभदायक अवसर, जानिए आपके लिए क्या ला रहा सोमवार",
+   "t": 1795941452000
+  },
+  {
+   "slug": "ind-vs-nz-2nd-test-new-zealand-dominates-india-comeback-christchurch-test",
+   "url": "https://www.patrika.com/cricket-news/ind-vs-nz-2nd-test-new-zealand-dominates-india-comeback-christchurch-test-21101886",
+   "title": "IND vs NZ 2nd Test: 243 रन की बढ़त के साथ मजबूत स्थिति में न्यूजीलैंड, जीत के लिए भारत को अब करने होंगे ये काम",
+   "t": 1795941248000
+  },
+  {
+   "slug": "kyle-jamieson-statement-on-dhruv-jurel-innings-in-ind-vs-nz-2nd-test",
+   "url": "https://www.patrika.com/cricket-news/kyle-jamieson-statement-on-dhruv-jurel-innings-in-ind-vs-nz-2nd-test-21102034",
+   "title": "‘ध्रुव जुरेल ने अपनी किस्मत खुद लिखी’, क्राइस्‍टचर्च में 4 विकेट हॉल लेने वाले काइल जैमीसन हुए भारतीय बल्‍लेबाज के मुरीद",
+   "t": 1795941154000
+  },
+  {
+   "slug": "bhuvan-bam-faces-backlash-over-alleged-obscene-act-at-vadodara-show",
+   "url": "https://www.patrika.com/national-news/bhuvan-bam-faces-backlash-over-alleged-obscene-act-at-vadodara-show-21102000",
+   "title": "भुवन बाम की कथित अश्लील हरकत से मचा बवाल, एक्सट्रेस संजीदा शेख हंसती रहीं, काजल हिंदुस्तानी ने की शो बंद कराने की मांग",
+   "t": 1795941086000
+  },
+  {
+   "slug": "cyber-alert-mule-account-bank-fraud",
+   "url": "https://www.patrika.com/raipur-news/cyber-alert-mule-account-bank-fraud-21101973",
+   "title": "घर बैठे कमाई का ऑफर या साइबर ठगी का जाल? बैंक खाता देने से पहले पढ़ लें पुलिस की चेतावनी",
+   "t": 1795940871000
+  },
+  {
+   "slug": "prayagraj-arvind-pasi-murder-witness-case",
+   "url": "https://www.patrika.com/prayagraj/prayagraj-arvind-pasi-murder-witness-case-21101857",
+   "title": "दोस्त को इंसाफ दिलाने की कीमत जान देकर चुकाई!, पति की हत्या के बाद पत्नी का दर्द छलका, बोली- घर में कमाने वाला कोई नहीं बचा",
+   "t": 1795940791000
+  },
+  {
+   "slug": "chhattisgarh-politics-amarjeet-bhagat-delimitation-bill",
+   "url": "https://www.patrika.com/raipur-news/chhattisgarh-politics-amarjeet-bhagat-delimitation-bill-21101957",
+   "title": "Chhattisgarh Politics: अमरजीत भगत का BJP पर हमला, बोले- परिसीमन के पीछे मकसद कुछ और है",
+   "t": 1795940664000
+  },
+  {
+   "slug": "mohan-bhagwat-rss-follow-society-shakha-statement",
+   "url": "https://www.patrika.com/national-news/mohan-bhagwat-rss-follow-society-shakha-statement-21101972",
+   "title": "‘हम चाहते हैं पूरा समाज RSS का अनुसरण करे,लेकिन…’, मोहन भागवत ने समाज की सामूहिक शक्ति पर क्यों कही जोर देने की बात?",
+   "t": 1795940609000
+  },
+  {
+   "slug": "acharpura-plastic-factory-massive-fire",
+   "url": "https://www.patrika.com/bhopal-news/acharpura-plastic-factory-massive-fire-21101974",
+   "title": "भोपाल की प्लास्टिक फैक्ट्री में लगी भीषण आग, कई किलोमीटर दूर से दिख रहा धुएं का गुबार",
+   "t": 1795940305000
+  },
+  {
+   "slug": "chhindwara-news",
+   "url": "https://www.patrika.com/chhindwara-news/chhindwara-news-21101927",
+   "title": "छिंदवाड़ा के दमुआ थाने के सामने प्रधान आरक्षक ले रहा था 50 हजार की रिश्वत, लोकायुक्त ने दबोचा, थाने में मचा हड़कंप",
+   "t": 1795940238000
+  },
+  {
+   "slug": "abhishek-banerjee-letter-om-birla-tmc-20-mps-voting-delimitation-bill",
+   "url": "https://www.patrika.com/national-news/abhishek-banerjee-letter-om-birla-tmc-20-mps-voting-delimitation-bill-21101788",
+   "title": "विशेष सत्र से पहले TMC के 20 बागी सांसदों की वोटिंग पर रोक की मांग, अभिषेक बनर्जी ने स्पीकर ओम बिरला को लिखा पत्र",
+   "t": 1795940210000
+  },
+  {
+   "slug": "businessman-amit-hablani-used-to-wear-two-thick-gold-chains",
+   "url": "https://www.patrika.com/gwalior-news/businessman-amit-hablani-used-to-wear-two-thick-gold-chains-21101944",
+   "title": "सोने की 2 मोटी चैन पहनता था बिजनेस मेन अमित हबलानी, यूं ही उड़ा देता था लाखों रुपए",
+   "t": 1795940155000
+  },
+  {
+   "slug": "gerrymandering-delimitation-bjp-opposition-dmk-parliament-session-543-lok-sabha-seats",
+   "url": "https://www.patrika.com/national-news/gerrymandering-delimitation-bjp-opposition-dmk-parliament-session-543-lok-sabha-seats-21101901",
+   "title": "परिसीमन पर सियासी घमासान के बीच चर्चा में ‘जेरीमैंडरिंग’, जानिए क्या है इसका मतलब",
+   "t": 1795940128000
+  },
+  {
+   "slug": "rajasthan-up-pradhan-election-congress-members-elected-on-bjp-ticket-in-bayana-and-bhinder",
+   "url": "https://www.patrika.com/jaipur-news/rajasthan-up-pradhan-election-congress-members-elected-on-bjp-ticket-in-bayana-and-bhinder-21101912",
+   "title": "राजस्थान में 2 जगह रोचक सियासी समीकरण, कांग्रेस के टिकट पर जीती चुनाव, BJP से बनी उप प्रधान; खूब हो रही चर्चा",
+   "t": 1795939962000
+  },
+  {
+   "slug": "aishwarya-sharma-deletes-husband-neil-bhatt-pictures-and-video-amid-divorce-rumors",
+   "url": "https://www.patrika.com/tv-news/aishwarya-sharma-deletes-husband-neil-bhatt-pictures-and-video-amid-divorce-rumors-21101836",
+   "title": "ऐश्वर्या और नील भट्ट के तलाक की पहले भी उड़ चुकी है अफवाह, शादी टूटने का क्या है सच? अब इंस्टाग्राम देख चौंके फैंस",
+   "t": 1795939890000
+  },
+  {
+   "slug": "cg-crime-news-raipur-5-girls-missing",
+   "url": "https://www.patrika.com/raipur-news/cg-crime-news-raipur-5-girls-missing-21101900",
+   "title": "CG Crime News: रायपुर में एक रात में 5 लड़कियां गायब, CCTV और मोबाइल लोकेशन खंगाल रही पुलिस",
+   "t": 1795939612000
+  },
+  {
+   "slug": "punjab-aap-mla-charanjit-singh-joins-shiromani-akali-dal",
+   "url": "https://www.patrika.com/national-news/punjab-aap-mla-charanjit-singh-joins-shiromani-akali-dal-21101879",
+   "title": "पंजाब चुनाव से पहले केजरीवाल को बड़ा झटका, पूर्व CM चन्नी को हराने वाले विधायक ने AAP छोड़ थामा अकाली दल का दामन",
+   "t": 1795939153000
+  },
   {
    "slug": "sharad-pawar-ncp-delimitation-bill-support-leaders-resignation",
    "url": "https://www.patrika.com/mumbai-news/sharad-pawar-ncp-delimitation-bill-support-leaders-resignation-21101642",
@@ -355,306 +1297,6 @@
    "url": "https://www.patrika.com/jaipur-news/jaipur-jda-begins-kartarpura-drain-demarcation-relief-in-sight-for-local-areas-21101321",
    "title": "जयपुर में करतारपुरा नाला होगा पक्का, JDA ने शुरू किया सीमांकन; इन कॉलोनियों को मिलेगी बड़ी राहत",
    "t": 1795929568000
-  },
-  {
-   "slug": "old-excise-law-to-be-amended-in-mp-preparations-underway-to-tighten-the-noose-on-the-liquor-mafia",
-   "url": "https://www.patrika.com/bhopal-news/old-excise-law-to-be-amended-in-mp-preparations-underway-to-tighten-the-noose-on-the-liquor-mafia-21101281",
-   "title": "MP में आ रहा नया आबकारी कानून, सार्वजनिक स्थलों पर शराब पीने से छूट मिलेगी या नहीं, जानिए !",
-   "t": 1795929110000
-  },
-  {
-   "slug": "history-sheeter-and-hardcore-criminal-ramswaroop-nimbadiya-beaten-to-death-in-rajasthan-bikaner",
-   "url": "https://www.patrika.com/bikaner-news/history-sheeter-and-hardcore-criminal-ramswaroop-nimbadiya-beaten-to-death-in-rajasthan-bikaner-21101290",
-   "title": "Rajasthan History Sheeter Murder: राजस्थान में कुख्यात हिस्ट्रीशीटर की हत्या, पिता की हत्या का बदला लेने की आशंका",
-   "t": 1795929092000
-  },
-  {
-   "slug": "amit-shah-ramayana-review-namit-malhotra-reveals-home-minister-watched-film-after-granddaughter-insisted",
-   "url": "https://www.patrika.com/bollywood-news/amit-shah-ramayana-review-namit-malhotra-reveals-home-minister-watched-film-after-granddaughter-insisted-21101247",
-   "title": "‘रामायण’ देखना नहीं चाहते थे अमित शाह? फिर किसके कहने पर गए थिएटर, नमित मल्होत्रा ने किया खुलासा",
-   "t": 1795928615000
-  },
-  {
-   "slug": "municipal-corporation-20-villages-expansion-census-decision",
-   "url": "https://www.patrika.com/raipur-news/municipal-corporation-20-villages-expansion-census-decision-21101218",
-   "title": "रायपुर नगर निगम में शामिल हो सकते हैं ये 20 गांव, जनगणना के बाद होगा फैसला, जानिए नाम",
-   "t": 1795928579000
-  },
-  {
-   "slug": "sms-trauma-centre-issues-death-certificate-to-man-who-came-in-with-finger-injury",
-   "url": "https://www.patrika.com/jaipur-news/sms-trauma-centre-issues-death-certificate-to-man-who-came-in-with-finger-injury-21101253",
-   "title": "जयपुर में अंगुली की चोट दिखाने गया दिनेश, SMS ट्रॉमा सेंटर ने थमाया ‘डेथ सर्टिफिकेट’, खुद को जिंदा साबित करने के लिए 24 दिन से भटक रहा",
-   "t": 1795928221000
-  },
-  {
-   "slug": "rpsc-ras-prelims-exam-20206",
-   "url": "https://www.patrika.com/ajmer-news/rpsc-ras-prelims-exam-20206-21101214",
-   "title": "आरपीएससी की आरएएस-2026 प्रारंभिक परीक्षा होगी 6 दिसम्बर को",
-   "t": 1795928150000
-  },
-  {
-   "slug": "21-year-old-woman-arrested-in-jaipur-connection-with-md-drug-trafficking-case",
-   "url": "https://www.patrika.com/sikar-news/21-year-old-woman-arrested-in-jaipur-connection-with-md-drug-trafficking-case-21101236",
-   "title": "राजस्थान में MD ड्रग्स तस्करी में 21 साल की युवती गिरफ्तार, दोस्त की गर्लफ्रेंड की सहेली के घर छिपी थी",
-   "t": 1795927839000
-  },
-  {
-   "slug": "cjp-saurav-das-storm-warning-gyanesh-kumar-protest-passport-controversy",
-   "url": "https://www.patrika.com/new-delhi-news/cjp-saurav-das-storm-warning-gyanesh-kumar-protest-passport-controversy-21101232",
-   "title": "‘यह तूफान आने से पहले की शांति है’, CJP की नई चेतावनी, बोली- बहुत जल्द डूबने वाली है सरकार",
-   "t": 1795927696000
-  },
-  {
-   "slug": "elon-musk-angered-starlink-use-iran-us-military-starshield",
-   "url": "https://www.patrika.com/world-news/elon-musk-angered-starlink-use-iran-us-military-starshield-21101194",
-   "title": "Starlink Iran Attack: ईरान ही नहीं, अमेरिकी सेना पर भी भड़के एलन मस्क! स्टारलिंक के इस्तेमाल पर विवाद",
-   "t": 1795927481000
-  },
-  {
-   "slug": "kharge-meeting-mk-stalin-sharad-pawar-delimitation",
-   "url": "https://www.patrika.com/national-news/kharge-meeting-mk-stalin-sharad-pawar-delimitation-21101211",
-   "title": "परिसीमन बिल पर विपक्ष की रणनीति बनाने में जुटे खरगे, समर्थन के ऐलान के बाद आज स्टालिन और शरद पवार से करेंगे मुलाकात",
-   "t": 1795927252000
-  },
-  {
-   "slug": "delimitation-commission-gyanesh-kumar-controversy-rahul-gandhi-opposition",
-   "url": "https://www.patrika.com/national-news/delimitation-commission-gyanesh-kumar-controversy-rahul-gandhi-opposition-21101202",
-   "title": "पहले SIR पर संग्राम, अब परिसीमन पर घमासान… क्यों राहुल गांधी के निशाने पर CEC ज्ञानेश कुमार?",
-   "t": 1795927184000
-  },
-  {
-   "slug": "bilaspur-ai-blackmailing-case-deepak-tandon-kamal-chaubey-arrest",
-   "url": "https://www.patrika.com/raipur-news/bilaspur-ai-blackmailing-case-deepak-tandon-kamal-chaubey-arrest-21101209",
-   "title": "पहले दीपक टंडन, अब साला गिरफ्तार! AI से अश्लील फोटो बनाकर वसूली के मामले में बड़ा खुलासा",
-   "t": 1795926827000
-  },
-  {
-   "slug": "wife-murders-husband-in-mundara-pali",
-   "url": "https://www.patrika.com/pali-news/wife-murders-husband-in-mundara-pali-21101149",
-   "title": "Rajasthan Crime: राजस्थान में पत्नी ने की पति की हत्या, फिर बेटी को साथ लेकर चली गई; रातभर पिता के शव के पास बैठे रहे 4 मासूम",
-   "t": 1795926361000
-  },
-  {
-   "slug": "deepak-qazir-attack-at-mumbai-cintaa-office-members-assault-allegations-left-injured",
-   "url": "https://www.patrika.com/entertainment-news/deepak-qazir-attack-at-mumbai-cintaa-office-members-assault-allegations-left-injured-21101150",
-   "title": "‘लात-घूंसों से बुरी तरह पीटा’, ‘कहानी घर घर की’ फेम दीपक काजिर के साथ हुई मारपीट, CINTAA मेंबर्स पर लगाए गंभीर आरोप",
-   "t": 1795925950000
-  },
-  {
-   "slug": "ind-vs-nz-2nd-test-longest-drought-between-two-test-wickets-for-jasprit-bumrah",
-   "url": "https://www.patrika.com/cricket-news/ind-vs-nz-2nd-test-longest-drought-between-two-test-wickets-for-jasprit-bumrah-21101155",
-   "title": "जसप्रीत बुमराह के 8 साल टेस्‍ट करियर पहली बार हुआ ऐसा, जब विकेट के लिए करीब 50 ओवर तक तरसे",
-   "t": 1795925883000
-  },
-  {
-   "slug": "chhattisgarh-teacher-recruitment-6-marks-cutoff-mistake",
-   "url": "https://www.patrika.com/raipur-news/chhattisgarh-teacher-recruitment-6-marks-cutoff-mistake-21101146",
-   "title": "शिक्षक बनने के लिए 33% अंक भी जरूरी नहीं! छत्तीसगढ़ भर्ती परीक्षा में सामने आई बड़ी चूक",
-   "t": 1795925727000
-  },
-  {
-   "slug": "chandrashekhar-azad-bsp-akash-anand-dalit-vote-bank",
-   "url": "https://www.patrika.com/lucknow-news/chandrashekhar-azad-bsp-akash-anand-dalit-vote-bank-21101144",
-   "title": "मायावती के बाद कौन संभालेगा बसपा का वोट बैंक?, चंद्रशेखर आजाद की बढ़ती ताकत से बढ़ी चुनौती",
-   "t": 1795925429000
-  },
-  {
-   "slug": "delimitation-bill-2026-bjp-dmk-sharad-pawar-support",
-   "url": "https://www.patrika.com/national-news/delimitation-bill-2026-bjp-dmk-sharad-pawar-support-21101097",
-   "title": "विधानसभा चुनाव के नतीजों के बाद बदली तमिलनाडु की राजनीति, परिसीमन पर क्यों साथ आई DMK, जानें अंदर की बात",
-   "t": 1795925115000
-  },
-  {
-   "slug": "bihar-police-encounter-khagaria-stf-arrested-wanted-mithilesh-mahto",
-   "url": "https://www.patrika.com/national-news/bihar-police-encounter-khagaria-stf-arrested-wanted-mithilesh-mahto-21101094",
-   "title": "दिल्ली से खगड़िया तक 7 कत्ल, अब 10 साल की बच्ची को मारने की थी साजिश; STF से मुठभेड़ के बाद पकड़ा गया वांटेड मिथिलेश महतो",
-   "t": 1795924793000
-  },
-  {
-   "slug": "faridabad-du-student-murder-lover-vipin-arrested-ameethi",
-   "url": "https://www.patrika.com/new-delhi-news/faridabad-du-student-murder-lover-vipin-arrested-ameethi-21101132",
-   "title": "Delhi: शादी को राजी नहीं थे घरवाले, प्रेमी संग खाई चूहे मारने की दवा; गिलास फेंककर प्रेमिका को कमरे में बंद कर हुआ फरार",
-   "t": 1795924646000
-  },
-  {
-   "slug": "chhattisgarh-cold-wave-8-degree-alert-next-5-days",
-   "url": "https://www.patrika.com/raipur-news/chhattisgarh-cold-wave-8-degree-alert-next-5-days-21101092",
-   "title": "छत्तीसगढ़ में ठंड ने पकड़ी रफ्तार, कहीं 8 डिग्री तो कहीं कोहरे की चादर, अगले 5 दिन का अलर्ट",
-   "t": 1795923936000
-  },
-  {
-   "slug": "future-of-bhopal-mlas-at-stake-due-to-women-reservation",
-   "url": "https://www.patrika.com/bhopal-news/future-of-bhopal-mlas-at-stake-due-to-women-reservation-21101076",
-   "title": "Bhopal Politics : महिला आरक्षण से कई दिग्गज विधायकों का भविष्य दांव पर, तलाशनी पड़ेंगी नई सीटें",
-   "t": 1795923584000
-  },
-  {
-   "slug": "ayushmann-khurrana-sharvari-yeh-prem-mol-liya-worldwide-box-office-collection-nov-29-sees-growth-after-slow-opening",
-   "url": "https://www.patrika.com/bollywood-news/ayushmann-khurrana-sharvari-yeh-prem-mol-liya-worldwide-box-office-collection-nov-29-sees-growth-after-slow-opening-21101063",
-   "title": "आयुष्मान-शरवरी की फिल्म ने शनिवार को दिखाया दम, वर्ल्डवाइड कमाई पहुंची 18.75 करोड़",
-   "t": 1795923539000
-  },
-  {
-   "slug": "sri-ganganagar-news-heroin-worth-rs-4-crore-found-buried-in-field-near-india-pakistan-border",
-   "url": "https://www.patrika.com/sri-ganganagar-news/sri-ganganagar-news-heroin-worth-rs-4-crore-found-buried-in-field-near-india-pakistan-border-21101079",
-   "title": "श्रीगंगानगर में बॉर्डर से सटे खेत में दबी मिली 4 करोड़ की हेरोइन, ड्रोन से खेप गिराने की आशंका",
-   "t": 1795923316000
-  },
-  {
-   "slug": "supriya-sule-rohit-pawar-clash-tractor-rally-ncp-internal-conflict",
-   "url": "https://www.patrika.com/mumbai-news/supriya-sule-rohit-pawar-clash-tractor-rally-ncp-internal-conflict-21101060",
-   "title": "सुप्रिया सुले और रोहित पवार के बीच फिर उभरे मतभेद? ट्रैक्टर मार्च को लेकर बैठक में हुई बहस",
-   "t": 1795923040000
-  },
-  {
-   "slug": "rajasthan-up-pradhan-election-2026-16-votes-found-instead-of-15-during-counting",
-   "url": "https://www.patrika.com/udaipur-news/rajasthan-up-pradhan-election-2026-16-votes-found-instead-of-15-during-counting-21101033",
-   "title": "राजस्थान में यहां उपप्रधान चुनाव की काउंटिंग के दौरान अजीब वाकया, 15 की जगह निकले 16 वोट, जानें फिर क्या हुआ",
-   "t": 1795922670000
-  },
-  {
-   "slug": "dhruv-jurel-records-in-india-vs-new-zealand-2nd-test",
-   "url": "https://www.patrika.com/cricket-news/dhruv-jurel-records-in-india-vs-new-zealand-2nd-test-21101047",
-   "title": "ध्रुव जुरेल ने 88 रन की जुझारू पारी खेल रचा इतिहास, तोड़ डाला सैयद किरमानी का 45 साल पुराना रिकॉर्ड",
-   "t": 1795922590000
-  },
-  {
-   "slug": "naxal-free-abujhmad-handawada-tourism-hub",
-   "url": "https://www.patrika.com/dantewada-news/naxal-free-abujhmad-handawada-tourism-hub-21101040",
-   "title": "Tourism Hub: नक्सलमुक्त अबूझमाड़ को विकास की बड़ी सौगात, हांदावाड़ा तक बनेगी 10 करोड़ की सड़क",
-   "t": 1795922143000
-  },
-  {
-   "slug": "hemant-soren-jmm-stand-on-delimitation-bill-st-reserved-seats-jharkhand",
-   "url": "https://www.patrika.com/national-news/hemant-soren-jmm-stand-on-delimitation-bill-st-reserved-seats-jharkhand-21101018",
-   "title": "परिसीमन बिल पर DMK और NCP(SP) ने दिया साथ, अब क्या है हेमंत सोरेन का प्लान? JMM ने रखी ये बड़ी शर्त",
-   "t": 1795922091000
-  },
-  {
-   "slug": "attempt-to-strengthen-influence-in-north-bhopal-a-congress-stronghold",
-   "url": "https://www.patrika.com/bhopal-news/attempt-to-strengthen-influence-in-north-bhopal-a-congress-stronghold-21101029",
-   "title": "एमपी में परिसीमन से बढ़ेगी विपक्षी विधायकों की मुश्किलें, कांग्रेस के गढ़ वाली सीटें टूटना तय",
-   "t": 1795921929000
-  },
-  {
-   "slug": "rajasthan-49-city-master-plans-on-contract-13-crore-govt-town-planners",
-   "url": "https://www.patrika.com/jaipur-news/rajasthan-49-city-master-plans-on-contract-13-crore-govt-town-planners-21101030",
-   "title": "पत्रिका पड़ताल: राजस्थान के 49 शहरों के मास्टर प्लान ठेके पर बनेंगे, खर्च होंगे 13 करोड़; पर सरकारी टाउन प्लानर्स का क्या होगा?",
-   "t": 1795921807000
-  },
-  {
-   "slug": "los-angeles-earthquake-delta-flight-1972-lax-aborted-landing",
-   "url": "https://www.patrika.com/world-news/los-angeles-earthquake-delta-flight-1972-lax-aborted-landing-21101019",
-   "title": "भूकंप से हिला लॉस एंजेलिस, रनवे के करीब पहुंचकर फिर ऊपर उठा डेल्टा का विमान",
-   "t": 1795921555000
-  },
-  {
-   "slug": "women-reservation-india-women-mps-2029-lok-sabha-election",
-   "url": "https://www.patrika.com/national-news/women-reservation-india-women-mps-2029-lok-sabha-election-21101016",
-   "title": "पहली लोकसभा में थीं सिर्फ 22 महिला सांसद, अब 2029 में बदल सकता है संसद का पूरा गणित, 33% आरक्षण से बढ़ेगी भागीदारी",
-   "t": 1795920550000
-  },
-  {
-   "slug": "modi-government-delimitation-bill-dmk-sharad-pawar-support-political-strategy",
-   "url": "https://www.patrika.com/national-news/modi-government-delimitation-bill-dmk-sharad-pawar-support-political-strategy-21100982",
-   "title": "परिसीमन पर मोदी सरकार का बड़ा सियासी दांव: कभी विरोध में खड़े DMK और शरद पवार अब साथ, 8 महीने में कैसे बदले समीकरण?",
-   "t": 1795919784000
-  },
-  {
-   "slug": "rajasthan-up-pradhan-election-result-2026-congress-dominates-bjp-zero-in-8-districts",
-   "url": "https://www.patrika.com/jaipur-news/rajasthan-up-pradhan-election-result-2026-congress-dominates-bjp-zero-in-8-districts-21100980",
-   "title": "राजस्थान पंचायत चुनाव में BJP को फिर झटका, प्रधान के मुकाबले 14 कम बने उपप्रधान; कांग्रेस ने मारी बाजी",
-   "t": 1795919678000
-  },
-  {
-   "slug": "salman-khan-on-scout-op-love-gill-bigg-boss-20-weekend-ka-vaar",
-   "url": "https://www.patrika.com/ott-news/salman-khan-on-scout-op-love-gill-bigg-boss-20-weekend-ka-vaar-21100985",
-   "title": "स्काउट ओपी पर फूटा सलमान खान का गुस्सा, बोले- ‘तुमने लव गिल की इज्जत उछाल दी’, फूट-फूटकर रोईं एक्ट्रेस",
-   "t": 1795919598000
-  },
-  {
-   "slug": "injecting-gas-into-the-soil-for-a-bumper-harvest-in-mp",
-   "url": "https://www.patrika.com/raisen-news/injecting-gas-into-the-soil-for-a-bumper-harvest-in-mp-21100981",
-   "title": "एमपी में बंपर फसल के लिए बड़ा प्रयोग, मिट्टी में लगा रहे गैस का इंजेक्शन",
-   "t": 1795919020000
-  },
-  {
-   "slug": "sheikh-hasina-bangladesh-return-land-border-petrapole-benapole",
-   "url": "https://www.patrika.com/national-news/sheikh-hasina-bangladesh-return-land-border-petrapole-benapole-21100956",
-   "title": "सड़क मार्ग से बांग्लादेश लौटेंगी शेख हसीना? बंगाल और त्रिपुरा बॉर्डर पर हुई रेकी, जानें क्यों नहीं ले रहीं फ्लाइट",
-   "t": 1795918622000
-  },
-  {
-   "slug": "ind-vs-nz-2nd-test-day-3-highlights-india-246-prasidh-krishna-as-a-concussion-substitute-for-akash-deep",
-   "url": "https://www.patrika.com/cricket-news/ind-vs-nz-2nd-test-day-3-highlights-india-246-prasidh-krishna-as-a-concussion-substitute-for-akash-deep-21100964",
-   "title": "IND vs NZ: न्‍यूजीलैंड के 356 रन के जवाब में भारत ने बनाए 246, बीच मैच में टीम इंडिया में हुआ बदलाव, आकाश दीप की जगह खेलेंगे प्रसिद्ध",
-   "t": 1795918496000
-  },
-  {
-   "slug": "rajasthan-pali-sabalpura-shergarh-hills-massive-forest-fire-wildlife-in-danger",
-   "url": "https://www.patrika.com/pali-news/rajasthan-pali-sabalpura-shergarh-hills-massive-forest-fire-wildlife-in-danger-21100963",
-   "title": "पाली में जंगलों में लगी भीषण आग, दूर तक उठती दिखीं लपटें; दुर्गम पहाड़ियों में नहीं पहुंच सकी दमकल",
-   "t": 1795917962000
-  },
-  {
-   "slug": "akhilesh-yadav-sp-pda-manifesto-up-election-2027",
-   "url": "https://www.patrika.com/lucknow-news/akhilesh-yadav-sp-pda-manifesto-up-election-2027-21100962",
-   "title": "अखिलेश यादव ने महिला कार्यकर्ताओं को सौंपी बड़ी जिम्मेदारी, 40 हजार रुपये और मोबाइल का वादा पहुंचाएंगी घर-घर",
-   "t": 1795917741000
-  },
-  {
-   "slug": "on-this-day-29-november-javagal-srinath-test-debut",
-   "url": "https://www.patrika.com/cricket-news/on-this-day-29-november-javagal-srinath-test-debut-21098728",
-   "title": "On This Day: 150 की रफ्तार, 236 टेस्ट विकेट… आज ही के दिन जवागल श्रीनाथ ने संभाली थी भारतीय पेस अटैक की कमान",
-   "t": 1795916877000
-  },
-  {
-   "slug": "saudi-arabia-intercepts-houthi-ballistic-missiles-riyadh",
-   "url": "https://www.patrika.com/world-news/saudi-arabia-intercepts-houthi-ballistic-missiles-riyadh-21100941",
-   "title": "हूती विद्रोहियों ने रियाद की ओर दागीं बैलिस्टिक मिसाइलें, सऊदी अरब ने हवा में ही किया तबाह, दी जवाबी कार्रवाई की चेतावनी",
-   "t": 1795915499000
-  },
-  {
-   "slug": "india-hit-and-run-accidents-deaths-increase-2024",
-   "url": "https://www.patrika.com/national-news/india-hit-and-run-accidents-deaths-increase-2024-21100939",
-   "title": "हिट एंड रन का बढ़ता संकट: 10 साल में मौतें 64% बढ़ीं, 2024 में 34 हजार लोगों की गई जान",
-   "t": 1795915350000
-  },
-  {
-   "slug": "pakistan-medicine-shortage-pharmaceutical-crisis-drug-imports-india",
-   "url": "https://www.patrika.com/world-news/pakistan-medicine-shortage-pharmaceutical-crisis-drug-imports-india-21100940",
-   "title": "पाकिस्तान में क्यों गहराता जा रहा है दवाओं का संकट? 100 से ज्यादा जीवनरक्षक दवाएं बाजार से गायब, भारत से आयात बढ़ा",
-   "t": 1795915313000
-  },
-  {
-   "slug": "jharkhand-ramgarh-scorpio-accident-13-bihar-devotees-killed",
-   "url": "https://www.patrika.com/national-news/jharkhand-ramgarh-scorpio-accident-13-bihar-devotees-killed-21100931",
-   "title": "झारखंड में भीषण सड़क हादसा, राजरप्पा जा रहे बिहार के 13 श्रद्धालुओं की गई जान, 4 बच्चे भी शामिल",
-   "t": 1795914002000
-  },
-  {
-   "slug": "india-extreme-weather-events-climate-change-deaths-crop-loss-report",
-   "url": "https://www.patrika.com/national-news/india-extreme-weather-events-climate-change-deaths-crop-loss-report-21100890",
-   "title": "भारत में मौसम का मिजाज क्यों बदल रहा है? पांच साल में बढ़ीं चरम मौसमी घटनाएं, जानिए मौतों और फसल नुकसान के आंकड़े",
-   "t": 1795905000000
-  },
-  {
-   "slug": "isro-next-generation-launch-vehicle-nglv-methane-rocket-engine",
-   "url": "https://www.patrika.com/national-news/isro-next-generation-launch-vehicle-nglv-methane-rocket-engine-21100877",
-   "title": "ISRO का अगली पीढ़ी का रॉकेट कैसे बदलेगा भारत का अंतरिक्ष मिशन? जानिए NGLV इंजन की खासियत",
-   "t": 1795901400000
-  },
-  {
-   "slug": "chhattisgarh-congress-raises-questions-over-special-session-of-parliament-called-by-modi-government-for-delimitation-bill",
-   "url": "https://www.patrika.com/raipur-news/chhattisgarh-congress-raises-questions-over-special-session-of-parliament-called-by-modi-government-for-delimitation-bill-21100924",
-   "title": "मोदी सरकार को परिसीमन बिल की जल्दबाजी क्यों, छत्तीसगढ़ Congress ने उठाए सवाल",
-   "t": 1795897951000
-  },
-  {
-   "slug": "pakistan-power-triangle-military-bureaucracy-politics-balochistan-1971",
-   "url": "https://www.patrika.com/world-news/pakistan-power-triangle-military-bureaucracy-politics-balochistan-1971-21100858",
-   "title": "पाकिस्तान में सेना, नौकरशाही और राजनीति का गठजोड़ कैसे चलाता है सत्ता? बलूचिस्तान से 1971 तक समझिए पूरा मामला",
-   "t": 1795897800000
   }
  ]
 }
