@@ -1,18 +1,18 @@
 {
- "lastRunAt": 1796513332263,
+ "lastRunAt": 1796544992618,
  "method": "GitHub Actions",
  "windowHours": 3.0,
  "kept": 80,
- "gaps": 80,
+ "gaps": 79,
  "sources": {
   "pat": {
    "name": "Patrika",
    "ok": true,
-   "count": 1000,
+   "count": 957,
    "sitemaps": [
     "https://www.patrika.com/google-news-sitemap-v1.xml"
    ],
-   "newest": 1796509800000
+   "newest": 1796544498000
   },
   "au": {
    "name": "Amar Ujala",
@@ -21,16 +21,16 @@
    "sitemaps": [
     "https://www.amarujala.com/sitemap-news-v1.xml"
    ],
-   "newest": 1796512559000
+   "newest": 1796544518000
   },
   "at": {
    "name": "Aaj Tak",
    "ok": true,
-   "count": 631,
+   "count": 749,
    "sitemaps": [
     "https://www.aajtak.in/rssfeeds/news-sitemap.xml"
    ],
-   "newest": 1796511188000
+   "newest": 1796544942000
   },
   "zee": {
    "name": "Zee News Hindi",
@@ -45,22 +45,21 @@
   "bh": {
    "name": "Bhaskar",
    "ok": true,
-   "count": 1400,
+   "count": 700,
    "sitemaps": [
     "https://www.bhaskar.com/sitemaps-v1--sitemap-google-news-index.xml"
    ],
-   "newest": 1796532000000
+   "newest": 1796564771000
   },
   "abp": {
    "name": "ABP Live",
    "ok": true,
-   "count": 359,
+   "count": 542,
    "sitemaps": [
     "https://www.abplive.com/news-sitemap.xml",
     "https://www.abplive.com/google-news-sitemap.xml"
    ],
-   "newest": 1796509516000,
-   "note": "google-news-sitemap.xml: URLError"
+   "newest": 1796544836000
   },
   "ndtv": {
    "name": "NDTV Hindi",
@@ -70,13 +69,13 @@
   "nbt": {
    "name": "Navbharat Times",
    "ok": true,
-   "count": 12051,
+   "count": 12174,
    "sitemaps": [
     "https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-48hours.xml",
     "https://navbharattimes.indiatimes.com/news-sitemap.xml",
     "https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-index.xml"
    ],
-   "newest": 1796513160000
+   "newest": 1796544710000
   }
  }
 }
