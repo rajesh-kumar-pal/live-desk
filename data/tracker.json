@@ -1,9 +1,9 @@
 {
- "lastRunAt": 1797064085335,
+ "lastRunAt": 1797122164182,
  "method": "GitHub Actions",
  "windowHours": 3.0,
- "kept": 80,
- "gaps": 73,
+ "kept": 7,
+ "gaps": 7,
  "sources": {
   "pat": {
    "name": "Patrika",
@@ -12,7 +12,7 @@
    "sitemaps": [
     "https://www.patrika.com/google-news-sitemap-v1.xml"
    ],
-   "newest": 1797063660000
+   "newest": 1797121800000
   },
   "au": {
    "name": "Amar Ujala",
@@ -26,11 +26,11 @@
   "at": {
    "name": "Aaj Tak",
    "ok": true,
-   "count": 936,
+   "count": 714,
    "sitemaps": [
     "https://www.aajtak.in/rssfeeds/news-sitemap.xml"
    ],
-   "newest": 1797063893000
+   "newest": 1797121811000
   },
   "zee": {
    "name": "Zee News Hindi",
@@ -49,17 +49,17 @@
    "sitemaps": [
     "https://www.bhaskar.com/sitemaps-v1--sitemap-google-news-index.xml"
    ],
-   "newest": 1797083874000
+   "newest": 1797141910000
   },
   "abp": {
    "name": "ABP Live",
    "ok": true,
-   "count": 524,
+   "count": 500,
    "sitemaps": [
     "https://www.abplive.com/news-sitemap.xml",
     "https://www.abplive.com/google-news-sitemap.xml"
    ],
-   "newest": 1797064004000
+   "newest": 1797120679000
   },
   "ndtv": {
    "name": "NDTV Hindi",
@@ -69,13 +69,13 @@
   "nbt": {
    "name": "Navbharat Times",
    "ok": true,
-   "count": 14488,
+   "count": 14681,
    "sitemaps": [
     "https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-48hours.xml",
     "https://navbharattimes.indiatimes.com/news-sitemap.xml",
     "https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-index.xml"
    ],
-   "newest": 1797063767000
+   "newest": 1797121800000
   }
  }
 }
