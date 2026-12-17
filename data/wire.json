@@ -1,479 +1,1009 @@
 {
- "generatedAt": 1797515385296,
+ "generatedAt": 1797535435245,
  "items": [
   {
-   "id": "nbt-136818367.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "खरगोन में GST इंटेलिजेंस की दबिश, आदिवासी किसानों के नाम पर 'जैविक कपास' फर्जीवाड़े में खंगाले दस्तावेज और हार्डडिस्क",
-   "url": "https://navbharattimes.indiatimes.com/state/madhya-pradesh/khargone/organic-certification-fraud-gst-intelligence-raid/articleshow/136818367.cms",
-   "t": 1797515300000,
-   "time": "19:18",
+   "id": "bh-ranawas-phc-inspection-hemant-chaudhary-visit-marwar-junction-140017018.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "राणावास पीएचसी का उप-जिला प्रमुख हेमंत चौधरी ने किया निरीक्षण: सफाई व्यवस्था पर जताई नाराजगी, मरीजों से भी जाना व्यवस्थाओं का हाल",
+   "url": "https://www.bhaskar.com/local/rajasthan/pali/auwa/news/ranawas-phc-inspection-hemant-chaudhary-visit-marwar-junction-140017018.html",
+   "t": 1797536025000,
+   "time": "01:03",
    "score": 7,
    "tags": [
-    "MP",
-    "CRIME"
+    "RAJ",
+    "WAR"
    ],
    "status": "GAP",
-   "match": 0.09
+   "match": 0.15
   },
   {
-   "id": "at-mp-jails-closed-cow-shelters-reopen-gobar-plants-prisoners-petrol-pump-plan-lcln-dskc-2724250-2026-12-17",
-   "src": "at",
-   "pub": "Aaj Tak",
-   "title": "जेलों की बंद गौशालाएं फिर होंगी शुरू, गोबर से कमाई की तैयारी; बंदियों के लिए पेट्रोल पंप खोलने का प्रस्ताव",
-   "url": "https://www.aajtak.in/madhya-pradesh/story/mp-jails-closed-cow-shelters-reopen-gobar-plants-prisoners-petrol-pump-plan-lcln-dskc-2724250-2026-12-17",
-   "t": 1797515279000,
-   "time": "19:17",
-   "score": 6,
+   "id": "bh-budaun-teenager-murder-case-arrest-plot-dispute-ughaiti-140017017.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "प्लॉट विवाद में किशोर की हत्या का 7वां आरोपी गिरफ्तार: 6 आरोपी पहले ही जेल भेजे जा चुके; घर में घुसकर परिवार पर किया था हमला",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/badaun/news/budaun-teenager-murder-case-arrest-plot-dispute-ughaiti-140017017.html",
+   "t": 1797536023000,
+   "time": "01:03",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.43,
+   "patrikaMatch": {
+    "title": "Sagar News: प्लॉट विवाद में दो भाइयों पर लाठी-डंडे से हमला, 6 गिरफ्तार",
+    "url": "https://www.patrika.com/sagar-news/sagar-brothers-attacked-plot-dispute-arrests-prt-21231178"
+   }
+  },
+  {
+   "id": "bh-odisha-high-court-satish-bhau-case-lawyers-document-seizure-140017012.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "HC ने कहा-सतीश भाऊ की लोकेशन वकीलों को दे पुलिस: 18 दिसंबर को 11 बजे तक कोर्ट और परिवार को पूरी स्थिति बताने के निर्देश; ओडिशा ले गई थी पुलिस",
+   "url": "https://www.bhaskar.com/local/mp/indore/news/odisha-high-court-satish-bhau-case-lawyers-document-seizure-140017012.html",
+   "t": 1797535964000,
+   "time": "01:02",
+   "score": 11,
    "tags": [
     "MP",
-    "MONEY"
+    "CRIME",
+    "POL",
+    "CRK"
+   ],
+   "status": "GAP",
+   "match": 0.24
+  },
+  {
+   "id": "bh-jaipur-tehsildar-death-protest-hanuman-beniwal-shahid-smarak-140017010.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "बेनीवाल बोले-राजस्थान में इमरजेंसी से भी खराब हालात: कहा- 40 से ज्यादा IAS हजारों करोड़ के मालिक; रिटायर्ड तहसीलदार की मौत मामले में शहीद स्मारक पर धरना",
+   "url": "https://www.bhaskar.com/local/rajasthan/jaipur/news/jaipur-tehsildar-death-protest-hanuman-beniwal-shahid-smarak-140017010.html",
+   "t": 1797535928000,
+   "time": "01:02",
+   "score": 8,
+   "tags": [
+    "RAJ",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.15
+  },
+  {
+   "id": "bh-bundi-woman-death-kota-jk-lon-hospital-delivery-case-140017009.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "कोटा-महिला की डिलीवरी के बाद मौत,गंभीर-हालत में हुई थी रेफर: दो दिन पहले बूंदी में सीजेरियन डिलीवरी के बाद बिगड़ गई थी तबीयत",
+   "url": "https://www.bhaskar.com/local/rajasthan/kota/news/bundi-woman-death-kota-jk-lon-hospital-delivery-case-140017009.html",
+   "t": 1797535912000,
+   "time": "01:01",
+   "score": 8,
+   "tags": [
+    "RAJ",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.44,
+   "patrikaMatch": {
+    "title": "Kota : सिजेरियन डिलीवरी के बाद प्रसूता की मौत, बूंदी के हिण्डोली की थी निवासी, कोटा में 8 माह में अब तक 15 की मौत",
+    "url": "https://www.patrika.com/kota-news/bundi-pregnant-woman-dies-two-days-after-cesarean-delivery-kota-21238047"
+   }
+  },
+  {
+   "id": "bh-dhaurisagar-madawara-bhagwat-katha-samapan-atulkrishna-maharaj-140017006.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "धौरीसागर में भागवत कथा का समापन हुआ: हवन-पूजन, कन्या भोज और भंडारे का आयोजन, पं. अतुलकृष्ण महाराज ने सुनाई कथा",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/lalitpur/dhaurisagar/news/dhaurisagar-madawara-bhagwat-katha-samapan-atulkrishna-maharaj-140017006.html",
+   "t": 1797535885000,
+   "time": "01:01",
+   "score": 8,
+   "tags": [
+    "MP",
+    "HINDI",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.26
+  },
+  {
+   "id": "bh-alwar-congress-protest-kamal-kishore-sharma-murder-march-140017003.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "अलवर में मोहाली कांग्रेस जिलाध्यक्ष की हत्या का विरोध: आरोपियों की गिरफ्तारी को लेकर कैंडल मार्च निकाला;बोले-किसी की आवाज दबाने की कोशिश बर्दाश्त नहीं",
+   "url": "https://www.bhaskar.com/local/rajasthan/alwar/news/alwar-congress-protest-kamal-kishore-sharma-murder-march-140017003.html",
+   "t": 1797535878000,
+   "time": "01:01",
+   "score": 12,
+   "tags": [
+    "RAJ",
+    "CRIME",
+    "POL",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.41,
+   "patrikaMatch": {
+    "title": "पंजाब में मोहाली कांग्रेस अध्यक्ष की हत्या से आक्रोश, सड़क पर उतरे कार्यकर्ता; मोगा और ब्यास में हाईवे किया जाम",
+    "url": "https://www.patrika.com/national-news/mohali-congress-chief-kamal-kishore-sharma-murder-protest-punjab-21236079"
+   }
+  },
+  {
+   "id": "bh-elite-miss-rajasthan-2026-finalists-martial-arts-girls-selection-140017001.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "कुश्ती में मेडल जीतने वाली प्लेयर बनी मॉडल: ‘एलीट मिस राजस्थान’ के फाइनल में पहुंचीं हुनरमंद बेटियां; मार्शल आर्ट्स में ब्लैक बेल्ट गर्ल्स का भी चयन",
+   "url": "https://www.bhaskar.com/local/rajasthan/jaipur/news/elite-miss-rajasthan-2026-finalists-martial-arts-girls-selection-140017001.html",
+   "t": 1797535868000,
+   "time": "01:01",
+   "score": 7,
+   "tags": [
+    "RAJ",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.15
+  },
+  {
+   "id": "bh-unnao-congress-protest-mohali-murder-case-arrest-demand-140017000.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "उन्नाव में कांग्रेस नेताओं ने मार्च निकाला,मोहाली हत्याकांड का विरोध: मोमबत्तियां-काले झंडे लेकर सरकार के खिलाफ नारे लगाए, आरोपियों की गिरफ्तारी मांगी",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/unnao/news/unnao-congress-protest-mohali-murder-case-arrest-demand-140017000.html",
+   "t": 1797535864000,
+   "time": "01:01",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.27
+  },
+  {
+   "id": "bh-jamalpur-police-arrest-tinku-sah-non-bailable-warrant-munger-140016998.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "गैर जमानती वारंटी अभियुक्त गिरफ्तार: जमालपुर पुलिस ने छापेमारी कर पकड़ा",
+   "url": "https://www.bhaskar.com/local/bihar/munger/jamalpur/news/jamalpur-police-arrest-tinku-sah-non-bailable-warrant-munger-140016998.html",
+   "t": 1797535857000,
+   "time": "01:00",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "WAR"
    ],
    "status": "GAP",
    "match": 0.19
   },
   {
-   "id": "nbt-136822920.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "'यूक्रेन के रुख को  सही मानता है भारत', पीएम मोदी से मुलाकात के बाद जेलेंस्की का दावा, पुतिन पर साधा निशाना",
-   "url": "https://navbharattimes.indiatimes.com/world/rest-of-europe/narendra-modi-volodymyr-zelensky-bilateral-talks-brussels-russia-ukraine-peace-talks/articleshow/136822920.cms",
-   "t": 1797515115000,
-   "time": "19:15",
-   "score": 6,
+   "id": "bh-alwar-malakhera-mega-highway-ertiga-car-accident-crash-update-140016992.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "डिवाइडर से टकराई अर्टिगा कार, तीन लोग घायल: एक की हालत गंभीर, प्राथमिक उपचार के बाद तीनों को अलवर जिला अस्पताल किया रेफर",
+   "url": "https://www.bhaskar.com/local/rajasthan/alwar/malakhera/news/alwar-malakhera-mega-highway-ertiga-car-accident-crash-update-140016992.html",
+   "t": 1797535809000,
+   "time": "01:00",
+   "score": 10,
    "tags": [
-    "POL",
-    "WAR",
-    "CRK"
+    "RAJ",
+    "ACC",
+    "WAR"
    ],
    "status": "GAP",
-   "match": 0.38,
-   "patrikaMatch": {
-    "title": "रूस-यूक्रेन युद्ध के बीच PM मोदी और जेलेंस्की की मुलाकात, शांति के लिए भारत ने रखा 3 सूत्रीय फॉर्मूला",
-    "url": "https://www.patrika.com/world-news/modi-zelensky-meeting-brussels-russia-ukraine-war-peace-plan-21236934"
-   }
+   "match": 0.27
   },
   {
-   "id": "au-congress-workers-burned-an-effigy-of-the-bjp-government-during-a-protest-gorella-pendra-marwahi-news-c-1-1-noi1501-5043082-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "जीपीएम में कांग्रेस का प्रदर्शन भाजपा सरकार का पुतला फूंका, सीएम साय और गृह मंत्री से मांगा इस्तीफा",
-   "url": "https://www.amarujala.com/video/chhattisgarh/gorella-pendra-marwahi/congress-workers-burned-an-effigy-of-the-bjp-government-during-a-protest-gorella-pendra-marwahi-news-c-1-1-noi1501-5043082-2026-12-17",
-   "t": 1797515110000,
-   "time": "19:15",
-   "score": 5,
-   "tags": [
-    "CG",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.44,
-   "patrikaMatch": {
-    "title": "सुकमा में कांग्रेसियों ने फूंका CM और HM का पुतला, विधानसभा में तोड़फोड़ की घटना पर मांगा इस्तीफा",
-    "url": "https://www.patrika.com/sukma-news/sukma-congress-protest-cm-home-minister-effigy-burnt-21236147"
-   }
-  },
-  {
-   "id": "au-top-stories-and-all-essential-updates-from-agra-braj-for-the-day-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "आगरा-ब्रज की दिनभर की बड़ी खबरें और हर जरूरी अपडेट",
-   "url": "https://www.amarujala.com/video/uttar-pradesh/agra/top-stories-and-all-essential-updates-from-agra-braj-for-the-day-2026-12-17",
-   "t": 1797514932000,
-   "time": "19:12",
-   "score": 5,
+   "id": "bh-keshavpur-nilgai-calf-attack-dogs-dilip-pandey-treatment-rescue-140016988.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "कुत्तों के हमले में नीलगाय का बच्चा घायल: केशवपुर में ग्रामीणों ने बचाया, दिलीप पांडेय ने इलाज कराया",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/basti/majhauakunwar/news/keshavpur-nilgai-calf-attack-dogs-dilip-pandey-treatment-rescue-140016988.html",
+   "t": 1797535790000,
+   "time": "00:59",
+   "score": 7,
    "tags": [
     "HINDI",
-    "ACC"
-   ],
-   "status": "GAP",
-   "match": 0.09
-  },
-  {
-   "id": "au-a-scuffle-with-the-police-broke-out-during-an-effigy-burning-protest-state-womens-congress-president-sangeeta-sinha-was-drenched-by-water-cannons-and-a-memorandum-was-subsequently-submitt",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "बालोद में कांग्रेस का प्रदर्शन सीएम विष्णुदेव साय और डिप्टी सीएम का पुतला फूंका; पुलिस से झूमाझटकी",
-   "url": "https://www.amarujala.com/video/chhattisgarh/balod/a-scuffle-with-the-police-broke-out-during-an-effigy-burning-protest-state-womens-congress-president-sangeeta-sinha-was-drenched-by-water-cannons-and-a-memorandum-was-subsequently-submitted-at-the-police-station-balod-news-c-1-1-noi1492-5043223-2026-12-17",
-   "t": 1797514798000,
-   "time": "19:09",
-   "score": 8,
-   "tags": [
-    "CG",
     "CRIME",
-    "POL"
+    "WAR"
    ],
    "status": "GAP",
-   "match": 0.31,
-   "patrikaMatch": {
-    "title": "सुकमा में कांग्रेसियों ने फूंका CM और HM का पुतला, विधानसभा में तोड़फोड़ की घटना पर मांगा इस्तीफा",
-    "url": "https://www.patrika.com/sukma-news/sukma-congress-protest-cm-home-minister-effigy-burnt-21236147"
-   }
+   "match": 0.12
   },
   {
-   "id": "au-indore-rajwada-protest-letter-written-in-blood-to-pm-modi-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "इंदौर राजेंद्र चौधरी के समर्थकों ने खून से लिखा पीएम मोदी के नाम पत्र, 25 दिसंबर का दिया अल्टीमेटम",
-   "url": "https://www.amarujala.com/madhya-pradesh/indore/indore-rajwada-protest-letter-written-in-blood-to-pm-modi-2026-12-17",
-   "t": 1797514790000,
-   "time": "19:09",
-   "score": 8,
+   "id": "bh-kanpur-keshav-puram-ward-open-drain-accident-bike-rider-falls-140016984.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "बाइक सवार खुले नाले में गिरा: कानपुर के वार्ड 54 केशव पुरम में नाले पर ढक्कन और रेलिंग नहीं",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/kanpur/harihar-nath-shastri-nagar-harihar-nath-shashtri-nagar/news/kanpur-keshav-puram-ward-open-drain-accident-bike-rider-falls-140016984.html",
+   "t": 1797535761000,
+   "time": "00:59",
+   "score": 10,
    "tags": [
-    "MP",
-    "POL",
-    "CRK"
+    "HINDI",
+    "CRIME",
+    "ACC",
+    "WAR"
    ],
    "status": "GAP",
    "match": 0.17
   },
   {
-   "id": "au-puppy-allegedly-crushed-by-bike-in-umaria-viral-video-sparks-outrage-umaria-news-c-1-1-noi1225-5043775-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "एमपी बेजुबान पिल्ले पर बाइक चढ़ाने का आरोप, मौत के बाद वायरल हुआ वीडियो, चंदिया की घटना ने लोगों को झकझोरा",
-   "url": "https://www.amarujala.com/video/madhya-pradesh/umaria/puppy-allegedly-crushed-by-bike-in-umaria-viral-video-sparks-outrage-umaria-news-c-1-1-noi1225-5043775-2026-12-17",
-   "t": 1797514759000,
-   "time": "19:09",
+   "id": "bh-bapini-jan-sunwai-collector-ankitkumar-singh-public-grievance-vc-140016980.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "कलेक्टर की VC से जनसुनवाई, ग्रामीणों की समस्याएं सुनीं: खेल स्टेडियम, रोडवेज बस संचालन और पाइप लाइनों की मरम्मत का मुद्दा उठा, अधिकारियों को निर्देश",
+   "url": "https://www.bhaskar.com/local/rajasthan/phalodi/bapini/news/bapini-jan-sunwai-collector-ankitkumar-singh-public-grievance-vc-140016980.html",
+   "t": 1797535751000,
+   "time": "00:59",
    "score": 7,
    "tags": [
+    "RAJ",
+    "CRK"
+   ],
+   "status": "GAP",
+   "match": 0.13
+  },
+  {
+   "id": "bh-deeg-police-action-drugs-smuggling-arrests-sharan-gopinath-ndps-140016979.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "डीग में नशे के खिलाफ पुलिस का बड़ा एक्शन: 54 मुकदमे दर्ज, 79 तस्कर गिरफ्तार; 27.67 लाख का नशीला सामान जब्त",
+   "url": "https://www.bhaskar.com/local/rajasthan/deeg/news/deeg-police-action-drugs-smuggling-arrests-sharan-gopinath-ndps-140016979.html",
+   "t": 1797535734000,
+   "time": "00:58",
+   "score": 8,
+   "tags": [
+    "RAJ",
+    "CRIME"
+   ],
+   "status": "GAP",
+   "match": 0.31,
+   "patrikaMatch": {
+    "title": "Neemuch News: चार नकबजनी का खुलासा, दो आरोपी गिरफ्तार, 2.22 लाख का माल जब्त",
+    "url": "https://www.patrika.com/neemuch-news/neemuch-manasa-police-burglary-case-arrests-seizure-prt-21232101"
+   }
+  },
+  {
+   "id": "bh-auraiya-court-dowry-death-case-husband-father-in-law-sentenced-140016976.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "दहेज हत्या में पति-ससुर को 10-10 साल की सजा: औरैया में कोर्ट ने 20-20 हजार रुपए का लगाया जुर्माना",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/auraiya/news/auraiya-court-dowry-death-case-husband-father-in-law-sentenced-140016976.html",
+   "t": 1797535721000,
+   "time": "00:58",
+   "score": 8,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.24
+  },
+  {
+   "id": "bh-sitamarhi-anti-encroachment-drive-bulldozer-action-municipality-140016975.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "सीतामढ़ी-सरकारी जमीन से हटाया अतिक्रमण: 1 दर्जन से अधिक अवैध निर्माण ध्वस्त, पहले दी गई थी कब्जा हटाने की चेतावनी",
+   "url": "https://www.bhaskar.com/local/bihar/sitamarhi/news/sitamarhi-anti-encroachment-drive-bulldozer-action-municipality-140016975.html",
+   "t": 1797535719000,
+   "time": "00:58",
+   "score": 7,
+   "tags": [
+    "RAJ",
+    "HINDI"
+   ],
+   "status": "GAP",
+   "match": 0.22
+  },
+  {
+   "id": "bh-ramkola-kushinagar-tractor-trailer-accident-driver-injured-update-140016972.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "सामने से आ रहे वाहन को बचाते समय ट्रेलर पलटा: रामकोला में हिच टूटने से हादसा, चालक गंभीर रूप से घायल",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/kushinagar/ramkola/news/ramkola-kushinagar-tractor-trailer-accident-driver-injured-update-140016972.html",
+   "t": 1797535704000,
+   "time": "00:58",
+   "score": 6,
+   "tags": [
+    "HINDI",
+    "ACC",
+    "ENT"
+   ],
+   "status": "GAP",
+   "match": 0.24
+  },
+  {
+   "id": "bh-gonda-tpl-cricket-final-katra-blaster-beats-belsar-prashant-thakur-140016965.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "गोंडा में कटरा ब्लास्टर टीचर्स प्रीमियर लीग चैंपियन बना: फाइनल में बेलसर को हराया; प्रशांत ठाकुर मैन ऑफ द सीरीज-बेस्ट बैट्समैन बने, नितेश मौर्य बेस्ट बॉलर",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/gonda/news/gonda-tpl-cricket-final-katra-blaster-beats-belsar-prashant-thakur-140016965.html",
+   "t": 1797535648000,
+   "time": "00:57",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "ACC",
+    "CRK"
+   ],
+   "status": "GAP",
+   "match": 0.14
+  },
+  {
+   "id": "bh-kairana-bar-association-election-nomination-list-shaml-lawyers-140016957.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "कैराना बार चुनाव में 11 अधिवक्ताओं ने नामांकन भरा: अध्यक्ष और महासचिव पद पर दो-दो, कोषाध्यक्ष पद पर तीन दावेदार; वर्ष 2027 की कार्यकारिणी के लिए प्रक्रिया शुरू",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/shamli/kairana/news/kairana-bar-association-election-nomination-list-shaml-lawyers-140016957.html",
+   "t": 1797535621000,
+   "time": "00:57",
+   "score": 6,
+   "tags": [
+    "HINDI",
+    "POL",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.15
+  },
+  {
+   "id": "bh-rohtak-bahuakbarpur-man-found-dead-drain-accident-news-140016946.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "रोहतक में नाले के अंदर मिला व्यक्ति का शव: लोग बोले- शराब पीने का आदी था; एक डेडबॉडी नहर के पास भी मिली",
+   "url": "https://www.bhaskar.com/local/haryana/rohtak/news/rohtak-bahuakbarpur-man-found-dead-drain-accident-news-140016946.html",
+   "t": 1797535535000,
+   "time": "00:55",
+   "score": 8,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.17
+  },
+  {
+   "id": "bh-charwa-kaushambi-congress-protest-candle-march-murder-case-140016942.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "मोहाली में कांग्रेस जिलाध्यक्ष की हत्या के विरोध में मार्च: चरवा में कार्यकर्ताओं ने निकाला कैंडल मार्च, हत्यारोपितों की गिरफ्तारी की मांग",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/kaushambi/chayal/news/charwa-kaushambi-congress-protest-candle-march-murder-case-140016942.html",
+   "t": 1797535503000,
+   "time": "00:55",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.29
+  },
+  {
+   "id": "bh-jaipur-discom-raids-illegal-transformers-kelwara-baran-action-140016933.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "केलवाड़ा में 5 फर्जी ट्रांसफार्मर जब्त: जयपुर डिस्कॉम ने कई गांवों में चलाया अभियान, एक अवैध ट्रांसफार्मर मौके पर तोड़ा",
+   "url": "https://www.bhaskar.com/local/rajasthan/baran/news/jaipur-discom-raids-illegal-transformers-kelwara-baran-action-140016933.html",
+   "t": 1797535417000,
+   "time": "00:53",
+   "score": 7,
+   "tags": [
+    "RAJ",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.27
+  },
+  {
+   "id": "bh-pandhurna-train-pregnant-delivery-emergency-112-ambulance-service-140016930.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "पांढुर्णा; चलती ट्रेन में गर्भवती की डिलेवरी: 40 मिनट तक 108 का करते रहे इंतजार, डायल 112 ने पहुंचाया अस्पताल",
+   "url": "https://www.bhaskar.com/local/mp/chhindwara/pandhurna/news/pandhurna-train-pregnant-delivery-emergency-112-ambulance-service-140016930.html",
+   "t": 1797535383000,
+   "time": "00:53",
+   "score": 6,
+   "tags": [
     "MP",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.12
+  },
+  {
+   "id": "bh-khagaria-borna-panchayat-sarkar-bhawan-anti-encroachment-drive-140016924.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "बोरना में सरकारी जमीन से अतिक्रमण हटाया गया: पंचायत सरकार भवन निर्माण के लिए कार्रवाई,  भारी संख्या में पुलिस मौजूद रहे",
+   "url": "https://www.bhaskar.com/local/bihar/khagaria/gogri/news/khagaria-borna-panchayat-sarkar-bhawan-anti-encroachment-drive-140016924.html",
+   "t": 1797535336000,
+   "time": "00:52",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.21
+  },
+  {
+   "id": "bh-churu-medical-college-air-strike-mock-drill-administration-update-140016911.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "चूरू मेडिकल कॉलेज में एयर स्ट्राइक की मॉक ड्रिल: 3 की मौत और 32 घायल होने का बनाया माहौल, कलेक्टर-एसपी पहुंचे",
+   "url": "https://www.bhaskar.com/local/rajasthan/churu/news/churu-medical-college-air-strike-mock-drill-administration-update-140016911.html",
+   "t": 1797535228000,
+   "time": "00:50",
+   "score": 8,
+   "tags": [
+    "RAJ",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.24
+  },
+  {
+   "id": "au-candlelight-march-held-in-protest-against-the-murder-of-the-mohali-congress-president-demand-raised-for-an-impartial-investigation-mau-news-c-295-1-svns1029-156932-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Mau News मोहाली कांग्रेस अध्यक्ष की हत्या के विरोध में निकाला कैंडल मार्च, निष्पक्ष जांच की मांग",
+   "url": "https://www.amarujala.com/uttar-pradesh/mau/candlelight-march-held-in-protest-against-the-murder-of-the-mohali-congress-president-demand-raised-for-an-impartial-investigation-mau-news-c-295-1-svns1029-156932-2026-12-18",
+   "t": 1797535086000,
+   "time": "00:48",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.36,
+   "patrikaMatch": {
+    "title": "पंजाब में मोहाली कांग्रेस अध्यक्ष की हत्या से आक्रोश, सड़क पर उतरे कार्यकर्ता; मोगा और ब्यास में हाईवे किया जाम",
+    "url": "https://www.patrika.com/national-news/mohali-congress-chief-kamal-kishore-sharma-murder-protest-punjab-21236079"
+   }
+  },
+  {
+   "id": "bh-harda-woman-death-case-husband-poisoning-allegation-investigation-140016893.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "तीन बच्चों की मां की मौत पर हत्या का आरोप: परिजन बोले- बेटी को जहर देकर मार डाला; पति ने कहा- सीने में दर्द उठने पर तबीयत बिगड़ी",
+   "url": "https://www.bhaskar.com/local/mp/harda/news/harda-woman-death-case-husband-poisoning-allegation-investigation-140016893.html",
+   "t": 1797535086000,
+   "time": "00:48",
+   "score": 6,
+   "tags": [
+    "CRIME",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.23
+  },
+  {
+   "id": "bh-fatehpur-sikri-shyam-mitra-mandal-bhajan-sandhya-beti-bachao-padhao-140016892.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "भजन संध्या में श्याम बाबा के भजनों पर झूमे भक्त: फतेहपुर सीकरी में श्याम मित्र मंडल ने किया आयोजन; भजनों के जरिए बेटियों को बचाने और पढ़ाने का संदेश दिया",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/agra/undera/news/fatehpur-sikri-shyam-mitra-mandal-bhajan-sandhya-beti-bachao-padhao-140016892.html",
+   "t": 1797535082000,
+   "time": "00:48",
+   "score": 7,
+   "tags": [
+    "RAJ",
+    "HINDI"
+   ],
+   "status": "GAP",
+   "match": 0.11
+  },
+  {
+   "id": "bh-madhogarh-sarpanch-padam-chand-gurjar-cleanliness-drive-campaign-140016890.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "सरपंच ने सफाई कर्मचारियों के साथ झाड़ू लगाई: बोले- गांव को स्वच्छ और सुंदर रखना सभी की जिम्मेदारी",
+   "url": "https://www.bhaskar.com/local/rajasthan/alwar/madhogarh/news/madhogarh-sarpanch-padam-chand-gurjar-cleanliness-drive-campaign-140016890.html",
+   "t": 1797535074000,
+   "time": "00:47",
+   "score": 7,
+   "tags": [
+    "RAJ",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.19
+  },
+  {
+   "id": "bh-raipur-marwar-kankariya-dhani-water-supply-kamlesh-bohra-news-140016873.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "कांकरिया ढाणी के 350 घरों तक टैंकर से पानी पहुंचेगा: भाजपा नेता की शिकायत पर जलदाय विभाग ने जलापूर्ति का भरोसा दिया",
+   "url": "https://www.bhaskar.com/local/rajasthan/pali/raipur/news/raipur-marwar-kankariya-dhani-water-supply-kamlesh-bohra-news-140016873.html",
+   "t": 1797534963000,
+   "time": "00:46",
+   "score": 12,
+   "tags": [
+    "RAJ",
+    "CG",
+    "POL",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.2
+  },
+  {
+   "id": "au-classes-to-commence-from-the-new-academic-session-98-of-the-work-on-the-chief-minister-model-school-is-complete-hamirpur-news-c-223-1-sknp1030-148994-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Hamirpur News नए सत्र से चलेंगी कक्षाएं, मुख्यमंत्री मॉडल स्कूल का 98 फीसदी काम पूरा",
+   "url": "https://www.amarujala.com/uttar-pradesh/hamirpur/classes-to-commence-from-the-new-academic-session-98-of-the-work-on-the-chief-minister-model-school-is-complete-hamirpur-news-c-223-1-sknp1030-148994-2026-12-18",
+   "t": 1797534793000,
+   "time": "00:43",
+   "score": 6,
+   "tags": [
+    "HINDI",
+    "POL",
+    "MONEY"
+   ],
+   "status": "GAP",
+   "match": 0.21
+  },
+  {
+   "id": "nbt-136832075.cms",
+   "src": "nbt",
+   "pub": "Navbharat Times",
+   "title": "Israel Internal War: 'मस्जिद में आगजनी, पेट्रोल बम, भयंकर बवाल..' क्या गृहयुद्ध की तरफ बढ़ा इजरायल?",
+   "url": "https://navbharattimes.indiatimes.com/video/news/arson-at-a-mosque-petrol-bombs-intense-unrest-is-israel-heading-toward-civil-war/videoshow/136832075.cms",
+   "t": 1797534782000,
+   "time": "00:43",
+   "score": 7,
+   "tags": [
+    "ACC",
+    "WAR",
+    "MONEY"
+   ],
+   "status": "GAP",
+   "match": 0.08
+  },
+  {
+   "id": "au-youth-dies-after-returning-from-giving-testimony-murder-alleged-leading-to-an-uproar-sitapur-news-c-102-1-slko1055-169939-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Sitapur News गवाही देकर लौटे युवक की मौत, हत्या का आरोप, हंगामा",
+   "url": "https://www.amarujala.com/uttar-pradesh/sitapur/youth-dies-after-returning-from-giving-testimony-murder-alleged-leading-to-an-uproar-sitapur-news-c-102-1-slko1055-169939-2026-12-18",
+   "t": 1797534328000,
+   "time": "00:35",
+   "score": 8,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.16
+  },
+  {
+   "id": "au-congress-workers-held-a-candlelight-march-in-protest-against-the-murder-of-kamal-kishore-sharma-bhiwani-news-c-125-1-shsr1009-161683-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Bhiwani News कमल किशोर शर्मा की हत्या के विरोध में कांग्रेस कार्यकर्ताओं ने निकाला कैंडल मार्च",
+   "url": "https://www.amarujala.com/haryana/bhiwani/congress-workers-held-a-candlelight-march-in-protest-against-the-murder-of-kamal-kishore-sharma-bhiwani-news-c-125-1-shsr1009-161683-2026-12-18",
+   "t": 1797534297000,
+   "time": "00:34",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.36,
+   "patrikaMatch": {
+    "title": "पंजाब में मोहाली कांग्रेस अध्यक्ष की हत्या से आक्रोश, सड़क पर उतरे कार्यकर्ता; मोगा और ब्यास में हाईवे किया जाम",
+    "url": "https://www.patrika.com/national-news/mohali-congress-chief-kamal-kishore-sharma-murder-protest-punjab-21236079"
+   }
+  },
+  {
+   "id": "bh-sanwaliyaji-mandir-donation-record-chittorgarh-rajasthan-update-140016741.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "सांवलियाजी मंदिर में 65 करोड़ का रिकॉर्ड तोड़ चढ़ावा: 4 किलो सोना और 220KG चांदी भेंट; पिछले साल दीपावली पर आया था 51.27 करोड़ दान",
+   "url": "https://www.bhaskar.com/local/rajasthan/chittorgarh/news/sanwaliyaji-mandir-donation-record-chittorgarh-rajasthan-update-140016741.html",
+   "t": 1797534223000,
+   "time": "00:33",
+   "score": 7,
+   "tags": [
+    "RAJ",
+    "MONEY"
+   ],
+   "status": "GAP",
+   "match": 0.43,
+   "patrikaMatch": {
+    "title": "Sanwaliya Seth Mandir: टूटे सारे पिछले रिकॉर्ड! 65 करोड़ से ज्यादा रुपए के साथ मिला 220 किलो चांदी का चढ़ावा",
+    "url": "https://www.patrika.com/chittorgarh-news/sanwaliya-seth-mandir-record-65-57-crore-donation-gold-silver-mandphiya-chittorgarh-21237580"
+   }
+  },
+  {
+   "id": "au-the-bonfires-have-gone-cold-foil-is-being-burned-to-ward-off-the-chill-bahraich-news-c-98-1-slko1007-161952-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Bahraich News अलाव ठंडे, पन्नी जला दूर कर रहे सर्दी",
+   "url": "https://www.amarujala.com/uttar-pradesh/bahraich/the-bonfires-have-gone-cold-foil-is-being-burned-to-ward-off-the-chill-bahraich-news-c-98-1-slko1007-161952-2026-12-18",
+   "t": 1797534105000,
+   "time": "00:31",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "ACC",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.13
+  },
+  {
+   "id": "bh-rajasthan-top-news-headlines-mla-ravindra-bhati-narayan-jhanwar-hotel-death-140016661.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "राजस्थान दिनभर, 10 बड़ी खबरें: लड़कियां बोलीं-MLA रविंद्र भाटी माफी मांगो; 2-टुकड़ों में बंटी कार; होटल के बाथटब में मिला पूर्व-विधायक के बेटे का शव",
+   "url": "https://www.bhaskar.com/local/rajasthan/news/rajasthan-top-news-headlines-mla-ravindra-bhati-narayan-jhanwar-hotel-death-140016661.html",
+   "t": 1797534014000,
+   "time": "00:30",
+   "score": 15,
+   "tags": [
+    "RAJ",
+    "CRIME",
+    "ACC",
+    "POL",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.28
+  },
+  {
+   "id": "au-youth-fired-upon-and-attacked-with-sharp-edged-weapons-driven-by-a-grudge-kannauj-news-c-214-1-knj1005-161007-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Kannauj News रंजिश में युवक पर फायरिंग कर धारदार हथियारों से हमला",
+   "url": "https://www.amarujala.com/uttar-pradesh/kannauj/youth-fired-upon-and-attacked-with-sharp-edged-weapons-driven-by-a-grudge-kannauj-news-c-214-1-knj1005-161007-2026-12-18",
+   "t": 1797533920000,
+   "time": "00:28",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "ACC",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.17
+  },
+  {
+   "id": "bh-mumbai-ekta-kapoor-office-firing-arrest-rajasthan-agtf-lawrence-gang-140016644.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "दो लाख में एकता-कपूर के ऑफिस पर की थी फायरिंग: रितिक बॉक्सर ने इंस्टाग्राम पर किया था शूटर्स से संपर्क, दो आरोपियों में एक राजस्थान का",
+   "url": "https://www.bhaskar.com/local/rajasthan/jaipur/news/mumbai-ekta-kapoor-office-firing-arrest-rajasthan-agtf-lawrence-gang-140016644.html",
+   "t": 1797533914000,
+   "time": "00:28",
+   "score": 8,
+   "tags": [
+    "RAJ",
+    "CRIME"
+   ],
+   "status": "GAP",
+   "match": 0.41,
+   "patrikaMatch": {
+    "title": "Balaji Telefilms Firing: एकता कपूर के दफ्तर पर फायरिंग करने वाला शूटर राजस्थान से गिरफ्तार, टोल नाके पर एजीटीएफ ने घेरा",
+    "url": "https://www.patrika.com/jaipur-news/shooter-in-ekta-kapoor-office-firing-case-arrested-in-rajasthan-21235720"
+   }
+  },
+  {
+   "id": "au-nyay-mahapanchayat-grand-assembly-for-justice-to-be-held-in-dhani-laxman-on-the-20th-farmer-organizations-step-forward-charkhi-dadri-news-c-126-1-shsr1012-164402-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Charkhi Dadri News ढाणी लक्ष्मण में 20 को होगी न्याय महापंचायत, किसान संगठन आगे आए",
+   "url": "https://www.amarujala.com/haryana/charkhi-dadri/nyay-mahapanchayat-grand-assembly-for-justice-to-be-held-in-dhani-laxman-on-the-20th-farmer-organizations-step-forward-charkhi-dadri-news-c-126-1-shsr1012-164402-2026-12-18",
+   "t": 1797533761000,
+   "time": "00:26",
+   "score": 9,
+   "tags": [
+    "HINDI",
+    "ACC",
+    "POL",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.12
+  },
+  {
+   "id": "bh-pali-sub-inspector-arrested-bribery-acb-raid-140016610.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "पाली में सब इंस्पेक्टर 7 हजार की रिश्वत लेते गिरफ्तार: दर्ज मामले में कार्रवाई करने के बदले मांगे थे 15 हजार रुपए; 3 हजार पहले ले चुका था",
+   "url": "https://www.bhaskar.com/local/rajasthan/pali/news/pali-sub-inspector-arrested-bribery-acb-raid-140016610.html",
+   "t": 1797533741000,
+   "time": "00:25",
+   "score": 8,
+   "tags": [
+    "RAJ",
+    "CRIME"
+   ],
+   "status": "GAP",
+   "match": 0.22
+  },
+  {
+   "id": "au-driver-acquitted-27-years-later-in-case-involving-death-by-being-run-over-by-a-dcm-truck-balrampur-news-c-99-1-slko1019-159357-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Balrampur News डीसीएम से कुचलकर मौत के मामले में 27 साल बाद चालक दोषमुक्त",
+   "url": "https://www.amarujala.com/uttar-pradesh/balrampur/driver-acquitted-27-years-later-in-case-involving-death-by-being-run-over-by-a-dcm-truck-balrampur-news-c-99-1-slko1019-159357-2026-12-18",
+   "t": 1797533487000,
+   "time": "00:21",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "ACC",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.2
+  },
+  {
+   "id": "au-three-arrested-for-fear-of-disturbing-peace-khalilabad-news-c-209-1-skn1001-162348-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Sant Kabir Nagar News शांतिभंग की आशंका में तीन गिरफ्तार",
+   "url": "https://www.amarujala.com/uttar-pradesh/sant-kabir-nagar/three-arrested-for-fear-of-disturbing-peace-khalilabad-news-c-209-1-skn1001-162348-2026-12-18",
+   "t": 1797533416000,
+   "time": "00:20",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "MONEY"
+   ],
+   "status": "GAP",
+   "match": 0.14
+  },
+  {
+   "id": "au-petrol-pump-manager-swindled-out-of-one-lakh-deoria-news-c-208-1-deo1013-199202-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Deoria News पेट्रोल पंप प्रबंधक से एक लाख की ठगी",
+   "url": "https://www.amarujala.com/uttar-pradesh/deoria/petrol-pump-manager-swindled-out-of-one-lakh-deoria-news-c-208-1-deo1013-199202-2026-12-18",
+   "t": 1797533298000,
+   "time": "00:18",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "MONEY"
+   ],
+   "status": "GAP",
+   "match": 0.18
+  },
+  {
+   "id": "au-681-grams-of-chitta-synthetic-drug-seized-from-a-taxi-at-garamor-youth-from-namhol-arrested-bilaspur-news-c-92-1-ssml1001-173690-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Bilaspur News गरामोड़ में टैक्सी से 6.81 ग्राम चिट्टा बरामद, नम्होल का युवक गिरफ्तार",
+   "url": "https://www.amarujala.com/himachal-pradesh/bilaspur/681-grams-of-chitta-synthetic-drug-seized-from-a-taxi-at-garamor-youth-from-namhol-arrested-bilaspur-news-c-92-1-ssml1001-173690-2026-12-18",
+   "t": 1797533273000,
+   "time": "00:17",
+   "score": 6,
+   "tags": [
+    "CG",
+    "CRIME"
+   ],
+   "status": "GAP",
+   "match": 0.2
+  },
+  {
+   "id": "bh-sonipat-congress-protest-kamal-kishore-sharma-murder-candel-march-140016534.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "मोहाली कांग्रेस जिलाध्यक्ष मर्डर में सोनीपत में कैंडल मार्च: कांग्रेस कार्यकर्ताओं की BJP के खिलाफ नारेबाजी; दीवान बोले- कानून व्यवस्था ध्वस्त हुई",
+   "url": "https://www.bhaskar.com/local/haryana/sonipat/news/sonipat-congress-protest-kamal-kishore-sharma-murder-candel-march-140016534.html",
+   "t": 1797533226000,
+   "time": "00:17",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.36,
+   "patrikaMatch": {
+    "title": "पंजाब में मोहाली कांग्रेस अध्यक्ष की हत्या से आक्रोश, सड़क पर उतरे कार्यकर्ता; मोगा और ब्यास में हाईवे किया जाम",
+    "url": "https://www.patrika.com/national-news/mohali-congress-chief-kamal-kishore-sharma-murder-protest-punjab-21236079"
+   }
+  },
+  {
+   "id": "au-case-of-womans-death-accused-husband-arrested-handle-of-the-axe-used-in-the-incident-recovered-lalitpur-news-c-131-1-sjhs1012-168775-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "फॉलोअप - महिला मौत प्रकरण आरोपी पति गिरफ्तार, घटना में प्रयुक्त कुल्हाड़ी का डंडा बरामद",
+   "url": "https://www.amarujala.com/uttar-pradesh/lalitpur/case-of-womans-death-accused-husband-arrested-handle-of-the-axe-used-in-the-incident-recovered-lalitpur-news-c-131-1-sjhs1012-168775-2026-12-18",
+   "t": 1797533187000,
+   "time": "00:16",
+   "score": 8,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.26
+  },
+  {
+   "id": "au-a-message-of-voter-awareness-conveyed-through-rangoli-azamgarh-news-c-258-1-azm1021-162421-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Azamgarh News रंगोली से दिया मतदान जागरूकता का संदेश",
+   "url": "https://www.amarujala.com/uttar-pradesh/azamgarh/a-message-of-voter-awareness-conveyed-through-rangoli-azamgarh-news-c-258-1-azm1021-162421-2026-12-18",
+   "t": 1797533164000,
+   "time": "00:16",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.17
+  },
+  {
+   "id": "au-six-youths-arrested-in-a-residential-room-with-614-grams-of-chitta-synthetic-drug-bilaspur-news-c-92-1-ssml1001-173689-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Bilaspur News रिहायशी कमरे में छह युवक 6.14 चिट्टे के साथ गिरफ्तार",
+   "url": "https://www.amarujala.com/himachal-pradesh/bilaspur/six-youths-arrested-in-a-residential-room-with-614-grams-of-chitta-synthetic-drug-bilaspur-news-c-92-1-ssml1001-173689-2026-12-18",
+   "t": 1797532952000,
+   "time": "00:12",
+   "score": 6,
+   "tags": [
+    "CG",
+    "CRIME"
+   ],
+   "status": "GAP",
+   "match": 0.13
+  },
+  {
+   "id": "nbt-136830535.cms",
+   "src": "nbt",
+   "pub": "Navbharat Times",
+   "title": "शादियों के लिए बने अवैध बैंक्वेट हॉल व अनधिकृत ढांचे होंगे सील और ध्वस्त, दिल्ली हाई कोर्ट का बड़ा आदेश",
+   "url": "https://navbharattimes.indiatimes.com/metro/delhi/other-news/delhi-high-court-orders-mcd-and-delhi-police-to-seal-and-dismantle-illegal-wedding-venues/articleshow/136830535.cms",
+   "t": 1797532807000,
+   "time": "00:10",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.15
+  },
+  {
+   "id": "au-farmers-burned-an-effigy-of-modi-trump-in-protest-against-the-agreement-ghazipur-news-c-313-1-svns1007-165809-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Ghazipur News समझौते के विरोध में किसानों ने फूंका मोदी-ट्रंप का पुतला",
+   "url": "https://www.amarujala.com/uttar-pradesh/ghazipur/farmers-burned-an-effigy-of-modi-trump-in-protest-against-the-agreement-ghazipur-news-c-313-1-svns1007-165809-2026-12-18",
+   "t": 1797532697000,
+   "time": "00:08",
+   "score": 8,
+   "tags": [
+    "HINDI",
+    "POL",
+    "WAR",
+    "CRK"
+   ],
+   "status": "GAP",
+   "match": 0.25
+  },
+  {
+   "id": "au-teenager-who-set-himself-on-fire-after-dousing-himself-with-petrol-dies-during-treatment-kannauj-news-c-214-1-knj1008-160996-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Kannauj News पेट्रोल डालकर आग लगाने वाले किशोर की उपचार के दौरान मौत",
+   "url": "https://www.amarujala.com/uttar-pradesh/kannauj/teenager-who-set-himself-on-fire-after-dousing-himself-with-petrol-dies-during-treatment-kannauj-news-c-214-1-knj1008-160996-2026-12-18",
+   "t": 1797532689000,
+   "time": "00:08",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "ACC",
+    "MONEY"
+   ],
+   "status": "GAP",
+   "match": 0.12
+  },
+  {
+   "id": "au-meerut-a-reward-of-50-000-each-has-been-announced-for-three-criminals-including-udham-singh-and-inamullah-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "मेरठ ऊधम सिंह, इनामुल्लाह समेत तीन बदमाशों पर 50-50 हजार का इनाम; हत्या और रंगदारी में हैं वांछित",
+   "url": "https://www.amarujala.com/uttar-pradesh/meerut/meerut-a-reward-of-50-000-each-has-been-announced-for-three-criminals-including-udham-singh-and-inamullah-2026-12-18",
+   "t": 1797532567000,
+   "time": "00:06",
+   "score": 11,
+   "tags": [
+    "MP",
+    "HINDI",
+    "CRIME",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.17
+  },
+  {
+   "id": "bh-bulandshahr-gram-pradhan-tarun-saini-firing-attack-cctv-footage-140016371.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "बुलंदशहर में प्रधान की गोली मारकर हत्या: पल्सर सवार बदमाशों ने 18 राउंड गोलियां चलाईं, भाजपा विधायक के PRO भी थे",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/bulandshahar/news/bulandshahr-gram-pradhan-tarun-saini-firing-attack-cctv-footage-140016371.html",
+   "t": 1797532400000,
+   "time": "00:03",
+   "score": 9,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "POL",
+    "WAR"
+   ],
+   "status": "GAP",
+   "match": 0.12
+  },
+  {
+   "id": "au-water-guard-who-had-set-out-to-shut-off-the-water-supply-found-dead-in-bushes-the-next-morning-bilaspur-news-c-92-1-ssml1001-173688-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Bilaspur News पानी की सप्लाई बंद करने निकला वाटर गार्ड, सुबह झाड़ियों में मिला शव",
+   "url": "https://www.amarujala.com/himachal-pradesh/bilaspur/water-guard-who-had-set-out-to-shut-off-the-water-supply-found-dead-in-bushes-the-next-morning-bilaspur-news-c-92-1-ssml1001-173688-2026-12-18",
+   "t": 1797532350000,
+   "time": "00:02",
+   "score": 6,
+   "tags": [
+    "CG",
+    "CRIME"
+   ],
+   "status": "GAP",
+   "match": 0.18
+  },
+  {
+   "id": "au-the-childhood-pastimes-of-sri-krishna-were-recounted-during-the-shrimad-bhagavata-katha-leaving-the-devotees-immersed-in-the-essenc-bilaspur-news-c-92-1-ssml1001-173701-2026-12-18",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Bilaspur News श्रीमद्भागवत कथा में श्रीकृष्ण की बाल लीलाओं का किया वर्णन, भक्ति रस में डूबे श्रद्धालु",
+   "url": "https://www.amarujala.com/himachal-pradesh/bilaspur/the-childhood-pastimes-of-sri-krishna-were-recounted-during-the-shrimad-bhagavata-katha-leaving-the-devotees-immersed-in-the-essenc-bilaspur-news-c-92-1-ssml1001-173701-2026-12-18",
+   "t": 1797532279000,
+   "time": "00:01",
+   "score": 6,
+   "tags": [
+    "CG",
     "ACC"
    ],
    "status": "GAP",
    "match": 0.18
   },
   {
-   "id": "au-video-students-were-made-aware-of-the-importance-of-a-drug-free-life-and-the-preservation-of-their-health-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "विद्यार्थियों को नशामुक्त जीवन और स्वास्थ्य संरक्षण के प्रति किया जागरूक",
-   "url": "https://www.amarujala.com/video/haryana/jhajjar-bahadurgarh/video-students-were-made-aware-of-the-importance-of-a-drug-free-life-and-the-preservation-of-their-health-2026-12-17",
-   "t": 1797514629000,
-   "time": "19:07",
-   "score": 7,
-   "tags": [
-    "CG",
-    "HINDI",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.25
-  },
-  {
-   "id": "abp-pm-modi-reaction-after-meeting-with-ukraine-president-volodymyr-zelenskyy-in-brussels-belgium-3228469",
-   "src": "abp",
-   "pub": "ABP Live",
-   "title": "pm modi reaction after meeting with ukraine president volodymyr zelenskyy in brussels belgium",
-   "url": "https://www.abplive.com/news/india/pm-modi-reaction-after-meeting-with-ukraine-president-volodymyr-zelenskyy-in-brussels-belgium-3228469",
-   "t": 1797514525000,
-   "time": "19:05",
-   "score": 6,
-   "tags": [
-    "POL",
-    "WAR",
-    "CRK"
-   ],
-   "status": "GAP",
-   "match": 0.44,
-   "patrikaMatch": {
-    "title": "रूस-यूक्रेन युद्ध के बीच PM मोदी और जेलेंस्की की मुलाकात, शांति के लिए भारत ने रखा 3 सूत्रीय फॉर्मूला",
-    "url": "https://www.patrika.com/world-news/modi-zelensky-meeting-brussels-russia-ukraine-war-peace-plan-21236934"
-   }
-  },
-  {
-   "id": "nbt-136822717.cms",
+   "id": "nbt-136831134.cms",
    "src": "nbt",
    "pub": "Navbharat Times",
-   "title": "IPS सचिन अतुलकर की वो चेतावनी, जिसे गैंगस्टर दुर्लभ कश्यप ने किया नजरअंदाज, जेल से बाहर आते ही बेरहमी से मार दिया गया था...",
-   "url": "https://navbharattimes.indiatimes.com/state/madhya-pradesh/ujjain/durlabh-kashyap-murder-case-ujjain-three-convicts-life-imprisonment/articleshow/136822717.cms",
-   "t": 1797514469000,
-   "time": "19:04",
-   "score": 7,
-   "tags": [
-    "MP",
-    "CRIME"
-   ],
-   "status": "GAP",
-   "match": 0.21
-  },
-  {
-   "id": "abp-rajasthan-royals-announces-riyan-parag-captain-for-ipl-2027-coach-kumar-sangakkara-confirms-3228463",
-   "src": "abp",
-   "pub": "ABP Live",
-   "title": "rajasthan royals announces riyan parag captain for ipl 2027 coach kumar sangakkara confirms",
-   "url": "https://www.abplive.com/sports/ipl/rajasthan-royals-announces-riyan-parag-captain-for-ipl-2027-coach-kumar-sangakkara-confirms-3228463",
-   "t": 1797514257000,
-   "time": "19:00",
-   "score": 7,
-   "tags": [
-    "RAJ",
-    "CRK"
-   ],
-   "status": "GAP",
-   "match": 0.45,
-   "patrikaMatch": {
-    "title": "राजस्थान रॉयल्स ने बांग्लादेश के नाहिद राणा को 15 करोड़ में क्यों खरीदा? मुख्य कोच कुमार संगकारा ने बताई वजह",
-    "url": "https://www.patrika.com/cricket-news/kumar-sangakkara-on-nahid-rana-rajasthan-royals-ipl-2027-auction-15-crore-21236495"
-   }
-  },
-  {
-   "id": "at-syria-israel-artillery-shell-kills-four-nepali-undof-peacekeepers-nepal-demands-probe-ntcppl-dskc-2724226-2026-12-17",
-   "src": "at",
-   "pub": "Aaj Tak",
-   "title": "इजरायल की 'गलती' ने ली नेपाल के 4 सैनिकों की जान, PM बालेन शाह बोले- ये नामंजूर!",
-   "url": "https://www.aajtak.in/world/story/syria-israel-artillery-shell-kills-four-nepali-undof-peacekeepers-nepal-demands-probe-ntcppl-dskc-2724226-2026-12-17",
-   "t": 1797514159000,
-   "time": "18:59",
-   "score": 7,
-   "tags": [
-    "RAJ",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.09
-  },
-  {
-   "id": "abp-volodymyr-zelenskyy-pm-modi-meet-says-india-considers-ukraine-stance-right-russia-stop-3228456",
-   "src": "abp",
-   "pub": "ABP Live",
-   "title": "volodymyr zelenskyy pm modi meet says india considers ukraine stance right russia stop",
-   "url": "https://www.abplive.com/news/world/volodymyr-zelenskyy-pm-modi-meet-says-india-considers-ukraine-stance-right-russia-stop-3228456",
-   "t": 1797514114000,
-   "time": "18:58",
-   "score": 6,
-   "tags": [
-    "POL",
-    "WAR",
-    "CRK"
-   ],
-   "status": "GAP",
-   "match": 0.27
-  },
-  {
-   "id": "au-hariom-murder-a-dalit-s-life-is-not-cheap-rahul-gandhi-posts-following-cancellation-of-the-accused-s-bail-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "हरिओम हत्याकांड &#39;दलित की जान सस्ती नहीं&#39;, आरोपियों की जमानत रद्द होने पर राहुल गांधी ने किया पोस्ट",
-   "url": "https://www.amarujala.com/uttar-pradesh/raebareli/hariom-murder-a-dalit-s-life-is-not-cheap-rahul-gandhi-posts-following-cancellation-of-the-accused-s-bail-2026-12-17",
-   "t": 1797513848000,
-   "time": "18:54",
-   "score": 7,
-   "tags": [
-    "HINDI",
-    "CRIME",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.21
-  },
-  {
-   "id": "au-tamia-chhindwara-a-woman-on-her-way-to-the-fields-with-food-was-subjected-to-a-vicious-attack-by-a-jackal-she-has-been-referred-to-the-district-hospital-in-critical-condition-chhindwara-n",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "छिंदवाड़ा खेत में खाना लेकर जा रही महिला पर सियार का हमला, चेहरे और हाथ को बुरी तरह नोचा",
-   "url": "https://www.amarujala.com/video/madhya-pradesh/chhindwara/tamia-chhindwara-a-woman-on-her-way-to-the-fields-with-food-was-subjected-to-a-vicious-attack-by-a-jackal-she-has-been-referred-to-the-district-hospital-in-critical-condition-chhindwara-news-c-1-1-noi1553-5043518-2026-12-17",
-   "t": 1797513571000,
-   "time": "18:49",
-   "score": 6,
-   "tags": [
-    "MP",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.19
-  },
-  {
-   "id": "au-couples-private-video-stolen-from-hard-disk-and-leaked-online-three-accused-arrested-by-manikpur-police-korba-news-c-1-1-noi1487-5043426-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "सीजी बॉयफ्रेंड-गर्लफ्रेंड ने बनाया निजी वीडियो, हार्ड डिस्क से दोस्त ने चुराकर सोशल मीडिया पर किया वायरल",
-   "url": "https://www.amarujala.com/chhattisgarh/korba/couples-private-video-stolen-from-hard-disk-and-leaked-online-three-accused-arrested-by-manikpur-police-korba-news-c-1-1-noi1487-5043426-2026-12-17",
-   "t": 1797512892000,
-   "time": "18:38",
-   "score": 6,
-   "tags": [
-    "CG",
-    "CRIME"
-   ],
-   "status": "GAP",
-   "match": 0.17
-  },
-  {
-   "id": "au-vigilance-traps-amin-cum-in-charge-panchayat-employee-taking-rs-15000-bribe-for-land-mutation-in-purnias-k-nagar-purnea-news-c-1-1-noi1375-5043169-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "बिहार न्यूज 15 हजार घूस लेते अंचल अमीन रंगेहाथ गिरफ्तार, परिमार्जन के बदले रिश्वत लेते धराया, मचा हड़कंप",
-   "url": "https://www.amarujala.com/bihar/purnea/vigilance-traps-amin-cum-in-charge-panchayat-employee-taking-rs-15000-bribe-for-land-mutation-in-purnias-k-nagar-purnea-news-c-1-1-noi1375-5043169-2026-12-17",
-   "t": 1797512846000,
-   "time": "18:37",
-   "score": 7,
-   "tags": [
-    "HINDI",
-    "CRIME",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.12
-  },
-  {
-   "id": "nbt-136821367.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "'हारे का सहारा, खाटू श्याम': बारां चुनाव में बसपा की जीत पर X पोस्ट कर ऐसा क्यों बोले नरेश मीणा, जानें",
-   "url": "https://navbharattimes.indiatimes.com/state/rajasthan/baran/baran-panchayat-election-results-bsp-win-naresh-meena-khatu-shyam-post/articleshow/136821367.cms",
-   "t": 1797512639000,
-   "time": "18:33",
-   "score": 7,
-   "tags": [
-    "RAJ",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.38,
-   "patrikaMatch": {
-    "title": "Rajasthan Panchayat Elections 2026 Result: बारां में बसपा की शानदार जीत के बाद नरेश मीणा का बड़ा बयान, जानें क्या कहा?",
-    "url": "https://www.patrika.com/baran-news/rajasthan-panchayat-election-result-2026-naresh-meena-reaction-on-bsp-win-in-baran-21236814"
-   }
-  },
-  {
-   "id": "nbt-136822523.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "राहुल गांधी का सहारनपुर से अखिलेश यादव को बड़ा संदेश, शरद पवार, DMK, RJD का दिया उदाहरण",
-   "url": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/saharanpur/rahul-gandhi-big-message-to-akhilesh-yadav-attack-on-sharad-pawar-dmk-rjd/articleshow/136822523.cms",
-   "t": 1797512497000,
-   "time": "18:31",
-   "score": 6,
-   "tags": [
-    "HINDI",
-    "POL",
-    "WAR"
-   ],
-   "status": "COVERED",
-   "match": 0.5,
-   "patrikaMatch": {
-    "title": "शरद पवार, DMK और RJD पर राहुल गांधी ने फिर उठाये सवाल, बोले- बीजेपी के सामने सबने मत्था टेक दिया, जिन्ना विवाद पर अपने नेता का भी किया बचाव",
-    "url": "https://www.patrika.com/national-news/rahul-gandhi-sharad-pawar-dmk-rjd-bjp-saharanpur-speech-21236565"
-   }
-  },
-  {
-   "id": "bh-rajasthan-high-court-cancels-safai-karamchari-contract-recruitment-140013012.html",
-   "src": "bh",
-   "pub": "Bhaskar",
-   "title": "सफाईकर्मी संविदा भर्ती-2026 रद्द: हाईकोर्ट बोला-सरकार खुद ठेकेदार की तरह काम नहीं कर सकती",
-   "url": "https://www.bhaskar.com/local/rajasthan/jaipur/news/rajasthan-high-court-cancels-safai-karamchari-contract-recruitment-140013012.html",
-   "t": 1797512478000,
-   "time": "18:31",
-   "score": 7,
-   "tags": [
-    "RAJ",
-    "POL"
-   ],
-   "status": "COVERED",
-   "match": 0.61,
-   "patrikaMatch": {
-    "title": "Rajasthan Safai Karamchari Bharti 2026: राजस्थान हाईकोर्ट का बड़ा फैसला, 24,752 पदों की संविदा भर्ती रद्द; जानें पूरा मामला",
-    "url": "https://www.patrika.com/jaipur-news/rajasthan-safai-karamchari-bharti-2025-high-court-cancels-24752-posts-recruitment-21237004"
-   }
-  },
-  {
-   "id": "abp-chhindwara-news-attempt-to-set-youth-on-fire-in-love-triangle-ann-3228431",
-   "src": "abp",
-   "pub": "ABP Live",
-   "title": "chhindwara news attempt to set youth on fire in love triangle ann",
-   "url": "https://www.abplive.com/states/madhya-pradesh/chhindwara-news-attempt-to-set-youth-on-fire-in-love-triangle-ann-3228431",
-   "t": 1797512319000,
-   "time": "18:28",
-   "score": 9,
-   "tags": [
-    "MP",
-    "ACC",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.25
-  },
-  {
-   "id": "au-rajasthan-royals-troll-psl-as-pheku-super-league-amid-ipl-player-poaching-row-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "राजस्थान रॉयल्स ने उड़ाया पाकिस्तान का मजाक पीएसएल को बताया &#39;फेंकू प्रीमियर लीग&#39;, देखें मजेदार वीडियो",
-   "url": "https://www.amarujala.com/cricket/cricket-news/rajasthan-royals-troll-psl-as-pheku-super-league-amid-ipl-player-poaching-row-2026-12-17",
-   "t": 1797512235000,
-   "time": "18:27",
-   "score": 11,
-   "tags": [
-    "RAJ",
-    "WAR",
-    "CRK",
-    "MONEY"
-   ],
-   "status": "GAP",
-   "match": 0.33,
-   "patrikaMatch": {
-    "title": "जोफ्रा आर्चर को भी आया PSL से फोन… राजस्थान रॉयल्स ने जारी किया अपने हीरोज की धांसू एंट्री का वीडियो",
-    "url": "https://www.patrika.com/cricket-news/rajasthan-royals-latest-video-viral-on-social-media-after-ipl-2027-auction-21237036"
-   }
-  },
-  {
-   "id": "au-mp-minister-krishna-gaur-calls-rahul-gandhi-s-statement-on-balaghat-incident-misleading-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "एमपी मंत्री कृष्णा गौर बोली- बालाघाट की घटना पर राहुल गांधी का बयान गुमराह करने वाला",
-   "url": "https://www.amarujala.com/madhya-pradesh/bhopal/mp-minister-krishna-gaur-calls-rahul-gandhi-s-statement-on-balaghat-incident-misleading-2026-12-17",
-   "t": 1797511929000,
-   "time": "18:22",
-   "score": 6,
-   "tags": [
-    "MP",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.23
-  },
-  {
-   "id": "abp-ipl-vs-psl-revenue-how-much-richer-is-indian-premier-league-than-pakistan-super-league-3228452",
-   "src": "abp",
-   "pub": "ABP Live",
-   "title": "ipl vs psl revenue how much richer is indian premier league than pakistan super league",
-   "url": "https://www.abplive.com/gk/ipl-vs-psl-revenue-how-much-richer-is-indian-premier-league-than-pakistan-super-league-3228452",
-   "t": 1797511819000,
-   "time": "18:20",
-   "score": 6,
-   "tags": [
-    "WAR",
-    "CRK",
-    "MONEY"
-   ],
-   "status": "GAP",
-   "match": 0.17
-  },
-  {
-   "id": "au-video-class-11-student-dies-in-road-accident-while-on-his-way-to-file-a-complaint-about-a-theft-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "पठानकोट चोरी की शिकायत दर्ज करवाने जा रहे 11वीं के छात्र की सड़क हादसे में मौत",
-   "url": "https://www.amarujala.com/video/punjab/chandigarh-punjab/video-class-11-student-dies-in-road-accident-while-on-his-way-to-file-a-complaint-about-a-theft-2026-12-17",
-   "t": 1797511718000,
-   "time": "18:18",
-   "score": 6,
-   "tags": [
-    "CRIME",
-    "ACC"
-   ],
-   "status": "GAP",
-   "match": 0.25
-  },
-  {
-   "id": "at-rajgarh-instagram-love-trap-fake-identity-girl-held-hostage-rape-lclcn-strc-2724211-2026-12-17",
-   "src": "at",
-   "pub": "Aaj Tak",
-   "title": "इंस्टाग्राम पर प्यार, मंदिर में शादी और फिर कैद... 3 महीने बंधक बनाकर युवती से किया रेप",
-   "url": "https://www.aajtak.in/madhya-pradesh/story/rajgarh-instagram-love-trap-fake-identity-girl-held-hostage-rape-lclcn-strc-2724211-2026-12-17",
-   "t": 1797511684000,
-   "time": "18:18",
+   "title": "खंडवा में अनोखा मामला: बंदरिया ने किया कुतिया के पिल्ले का अपहरण, दो दिनों से  सीने से लगाए घूम रही, छोड़ने को तैयार नहीं",
+   "url": "https://navbharattimes.indiatimes.com/state/madhya-pradesh/khandwa/khandwa-monkey-carries-puppy-two-days-bhimkund/articleshow/136831134.cms",
+   "t": 1797532109000,
+   "time": "23:58",
    "score": 7,
    "tags": [
     "MP",
@@ -483,649 +1013,141 @@
    "match": 0.13
   },
   {
-   "id": "au-bhopal-congress-takes-a-dig-at-the-state-of-women-s-safety-shobha-oza-states-that-90-cases-of-crimes-against-2026-12-17",
+   "id": "au-bilaspur-blasters-defeated-vohra-firehawks-by-41-runs-bilaspur-news-c-92-1-ssml1001-173738-2026-12-17",
    "src": "au",
    "pub": "Amar Ujala",
-   "title": "भोपाल महिला सुरक्षा पर कांग्रेस का तंज,शोभा ओझा बोलीं-एमपी में रोज 90 महिला अपराध के मामले,42 से ज्यादा लापता",
-   "url": "https://www.amarujala.com/madhya-pradesh/bhopal/bhopal-congress-takes-a-dig-at-the-state-of-women-s-safety-shobha-oza-states-that-90-cases-of-crimes-against-2026-12-17",
-   "t": 1797511645000,
-   "time": "18:17",
-   "score": 9,
-   "tags": [
-    "MP",
-    "CRIME",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.31,
-   "patrikaMatch": {
-    "title": "Indore News: संगठन, परिसीमन, महिला आरक्षण पर कांग्रेस का मंथन",
-    "url": "https://www.patrika.com/indore-news/indore-congress-deliberation-delimitation-women-reservation-prt-21232996"
-   }
-  },
-  {
-   "id": "bh-durlabh-kashyap-murder-case-verdict-ujjain-court-gangwar-update-140012856.html",
-   "src": "bh",
-   "pub": "Bhaskar",
-   "title": "गैंगस्टर दुर्लभ कश्यप के हत्यारों को उम्रकैद: SP ने कहा था- जेल में सेफ, उम्र से ज्यादा दुश्मनी पाल ली, बाहर निकलेगा तो कोई मार देगा",
-   "url": "https://www.bhaskar.com/local/mp/ujjain/news/durlabh-kashyap-murder-case-verdict-ujjain-court-gangwar-update-140012856.html",
-   "t": 1797511377000,
-   "time": "18:12",
-   "score": 9,
-   "tags": [
-    "MP",
-    "CRIME",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.15
-  },
-  {
-   "id": "au-mp-cm-mohan-yadav-reverses-10-year-old-shivraj-decision-lun-chairman-gets-transfer-powers-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "एमपी सीएम मोहन ने बदला शिवराज सरकार का 10 साल पुराना फैसला, एलयूएन में तबादलों का अधिकार अध्यक्ष को मिला",
-   "url": "https://www.amarujala.com/madhya-pradesh/bhopal/mp-cm-mohan-yadav-reverses-10-year-old-shivraj-decision-lun-chairman-gets-transfer-powers-2026-12-17",
-   "t": 1797511218000,
-   "time": "18:10",
+   "title": "Bilaspur News बिलासपुर ब्लास्टर ने वोहरा फायरहॉक को 41 रन से हराया",
+   "url": "https://www.amarujala.com/himachal-pradesh/bilaspur/bilaspur-blasters-defeated-vohra-firehawks-by-41-runs-bilaspur-news-c-92-1-ssml1001-173738-2026-12-17",
+   "t": 1797532058000,
+   "time": "23:57",
    "score": 6,
-   "tags": [
-    "MP",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.33,
-   "patrikaMatch": {
-    "title": "विधानसभा में तोड़फोड़ के बाद सरकार का बड़ा फैसला, सभी 33 कलेक्टरों को मिला NSA लगाने का अधिकार",
-    "url": "https://www.patrika.com/raipur-news/assembly-violence-chhattisgarh-collectors-nsa-powers-21235087"
-   }
-  },
-  {
-   "id": "au-demand-for-the-immediate-release-of-arrested-congress-workers-and-an-impartial-investigation-into-the-false-cases-warning-of-a-state-wide-agitation-ambikapur-news-c-1-1-noi1559-5043262-20",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "बलरामपुर विधानसभा घेराव के बाद गिरफ्तारियों पर कांग्रेस का विरोध, पुतला दहन कर दी आंदोलन की चेतावनी",
-   "url": "https://www.amarujala.com/chhattisgarh/ambikapur/demand-for-the-immediate-release-of-arrested-congress-workers-and-an-impartial-investigation-into-the-false-cases-warning-of-a-state-wide-agitation-ambikapur-news-c-1-1-noi1559-5043262-2026-12-17",
-   "t": 1797510998000,
-   "time": "18:06",
-   "score": 10,
    "tags": [
     "CG",
-    "CRIME",
-    "POL",
-    "WAR"
+    "ACC"
    ],
    "status": "GAP",
-   "match": 0.21
+   "match": 0.0
   },
   {
-   "id": "au-west-up-news-rahul-priyanka-rally-in-saharanpur-fire-in-shamli-police-rewards-and-dense-fog-2026-12-17",
+   "id": "au-police-officers-have-already-begun-preparations-for-the-2027-assembly-elections-balrampur-news-c-99-1-slko1019-159396-2026-12-17",
    "src": "au",
    "pub": "Amar Ujala",
-   "title": "वेस्ट यूपी से खास खबरें सहारनपुर में राहुल-प्रियंका की चुनावी हुंकार, समर्थकों में भरा जोश; सर्दी का असर जारी",
-   "url": "https://www.amarujala.com/uttar-pradesh/saharanpur/west-up-news-rahul-priyanka-rally-in-saharanpur-fire-in-shamli-police-rewards-and-dense-fog-2026-12-17",
-   "t": 1797510968000,
-   "time": "18:06",
-   "score": 16,
-   "tags": [
-    "MP",
-    "HINDI",
-    "CRIME",
-    "ACC",
-    "POL",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.18
-  },
-  {
-   "id": "au-cm-yogi-to-distribute-scooters-to-3214-meritorious-girls-under-rani-lakshmibai-scooty-scheme-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "गोरखपुर 19 दिसंबर को 3214 मेधावी छात्राओं को स्कूटी सौंपेंगे सीएम योगी, हेलमेट-पेट्रोल भी मिलेगा",
-   "url": "https://www.amarujala.com/gorakhpur/cm-yogi-to-distribute-scooters-to-3214-meritorious-girls-under-rani-lakshmibai-scooty-scheme-2026-12-17",
-   "t": 1797510780000,
-   "time": "18:03",
-   "score": 6,
-   "tags": [
-    "HINDI",
-    "POL",
-    "MONEY"
-   ],
-   "status": "GAP",
-   "match": 0.33,
-   "patrikaMatch": {
-    "title": "गोरखपुर में 19 दिसंबर को 3214 छात्राओं को स्कूटी देंगे CM योगी: 7 जिलों की छात्राएं पहुंचेंगी, सुबह 8 बजे तक बुलाया",
-    "url": "https://www.patrika.com/gorakhpur-news/commissioner-take-meeting-21235647"
-   }
-  },
-  {
-   "id": "nbt-136821223.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "दिनभर ऑफिस, फिर घर आकर नहीं छूटता फोन! पिता की इस आदत को लेकर एक्सपर्ट ने किया आगाह, बोलीं-बच्चे को नहीं दिखती सैलरी",
-   "url": "https://navbharattimes.indiatimes.com/lifestyle/family/busy-at-work-all-day-still-on-the-phone-at-home-expert-warns-fathers-your-child-doesnt-see-your-salary/articleshow/136821223.cms",
-   "t": 1797510727000,
-   "time": "18:02",
+   "title": "Balrampur News विधानसभा चुनाव-2027 की तैयारियों में अभी से जुटे पुलिस अधिकारी",
+   "url": "https://www.amarujala.com/uttar-pradesh/balrampur/police-officers-have-already-begun-preparations-for-the-2027-assembly-elections-balrampur-news-c-99-1-slko1019-159396-2026-12-17",
+   "t": 1797532042000,
+   "time": "23:57",
    "score": 7,
    "tags": [
-    "ACC",
-    "WAR",
-    "MONEY"
-   ],
-   "status": "GAP",
-   "match": 0.19
-  },
-  {
-   "id": "au-bihar-crime-newlywed-wife-accused-of-plotting-husband-s-murder-with-lover-just-10-days-after-wedding-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "बिहार क्राइम नवविवाहित पत्नी का खौफनाक कांड, शादी के महज 10 दिन में प्रेमी संग मिलकर पति को मौत के घाट उतारा",
-   "url": "https://www.amarujala.com/bihar/purnea/bihar-crime-newlywed-wife-accused-of-plotting-husband-s-murder-with-lover-just-10-days-after-wedding-2026-12-17",
-   "t": 1797510669000,
-   "time": "18:01",
-   "score": 9,
-   "tags": [
     "HINDI",
-    "CRIME",
-    "ACC",
-    "ENT"
-   ],
-   "status": "GAP",
-   "match": 0.31,
-   "patrikaMatch": {
-    "title": "पत्नी को दोस्त के साथ देख भड़का कांस्टेबल, AK-47 से दोनों को उतारा मौत के घाट",
-    "url": "https://www.patrika.com/national-news/ludhiana-police-line-double-murder-ak47-firing-21235389"
-   }
-  },
-  {
-   "id": "nbt-136812339.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "कल का मौसम 18 दिसंबर 2026: दिल्ली समेत पूरे उत्तर भारत में घने कोहरे का अलर्ट, पहाड़ों पर बारिश-बर्फबारी के आसार, IMD का अलर्ट",
-   "url": "https://navbharattimes.indiatimes.com/india/tomorrow-weather-18-december-2026-dense-fog-alert-delhi-ncr-up-bihar-cold-wave-lucknow-kanpur-rajasthan-rain-alert-hill-states/articleshow/136812339.cms",
-   "t": 1797510600000,
-   "time": "18:00",
-   "score": 7,
-   "tags": [
-    "RAJ",
-    "HINDI"
-   ],
-   "status": "GAP",
-   "match": 0.2
-  },
-  {
-   "id": "au-sehore-police-panchayat-cracks-down-on-family-disputes-protects-senior-citizens-rights-in-sehore-sehore-news-c-1-1-noi1381-5043165-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "सीहोर बेटे ने पिता की जमीन पर किया कब्जा, बैंक खाते से भी निकाले पैसे; सीनियर सिटीजन पंचायत ने लगाई फटकार",
-   "url": "https://www.amarujala.com/madhya-pradesh/sehore/sehore-police-panchayat-cracks-down-on-family-disputes-protects-senior-citizens-rights-in-sehore-sehore-news-c-1-1-noi1381-5043165-2026-12-17",
-   "t": 1797510215000,
-   "time": "17:53",
-   "score": 9,
-   "tags": [
-    "MP",
     "CRIME",
     "POL"
    ],
    "status": "GAP",
-   "match": 0.17
+   "match": 0.24
   },
   {
-   "id": "au-congress-breaches-bjp-stronghold-bjp-completely-wiped-out-in-zila-parishad-results-kota-news-c-1-1-noi1391-5043075-2026-12-17",
+   "id": "au-welfare-department-conducts-awareness-drive-in-bilaspur-panchayat-kangra-news-c-95-1-kng1016-270176-2026-12-17",
    "src": "au",
    "pub": "Amar Ujala",
-   "title": "कोटा चुनाव नतीजे कांग्रेस ने जिला परिषद की 19 सीटों पर जमाया कब्जा, बीजेपी पांच पर सिमटी",
-   "url": "https://www.amarujala.com/rajasthan/kota/congress-breaches-bjp-stronghold-bjp-completely-wiped-out-in-zila-parishad-results-kota-news-c-1-1-noi1391-5043075-2026-12-17",
-   "t": 1797510007000,
-   "time": "17:50",
+   "title": "Kangra News बिलासपुर पंचायत में कल्याण विभाग ने किया जागरूक",
+   "url": "https://www.amarujala.com/himachal-pradesh/kangra/welfare-department-conducts-awareness-drive-in-bilaspur-panchayat-kangra-news-c-95-1-kng1016-270176-2026-12-17",
+   "t": 1797531903000,
+   "time": "23:55",
    "score": 7,
    "tags": [
-    "RAJ",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.38,
-   "patrikaMatch": {
-    "title": "Sri Ganganagar Panchayat Chunav 2026 Results Live Updates: श्रीगंगानगर जिला परिषद में भाजपा को जोरदार झटका, कांग्रेस का दबदबा, देखें नतीजे",
-    "url": "https://www.patrika.com/live-blog/sri-ganganagar-news/sri-ganganagar-panchayat-chunav-2026-results-live-updates-zila-parishad-panchayat-samiti-election-result-who-will-win-bjp-congress-other-candidates-21233813"
-   }
-  },
-  {
-   "id": "au-fir-registered-at-bhuntar-police-station-for-calling-jia-village-mini-pakistan-and-threatening-the-villager-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "कुल्लू जिया गांव को मिनी पाकिस्तान कहने और ग्रामीणों को धमकाने पर भुंतर थाने में प्राथमिकी दर्ज",
-   "url": "https://www.amarujala.com/himachal-pradesh/kullu/fir-registered-at-bhuntar-police-station-for-calling-jia-village-mini-pakistan-and-threatening-the-villager-2026-12-17",
-   "t": 1797509374000,
-   "time": "17:39",
-   "score": 7,
-   "tags": [
-    "CRIME",
-    "WAR",
-    "MONEY"
+    "CG",
+    "POL",
+    "WAR"
    ],
    "status": "GAP",
    "match": 0.15
   },
   {
-   "id": "au-mp-fraud-involving-fake-marriage-promises-and-the-use-of-women-photographs-news-in-hindi-2026-12-17",
+   "id": "au-office-opened-at-the-police-lines-for-the-assembly-elections-pilibhit-news-c-121-1-pbt1005-175708-2026-12-17",
    "src": "au",
    "pub": "Amar Ujala",
-   "title": "एमपी शादी का झांसा, युवतियों की तस्वीरें भेजकर ठगी; इंदौर में फर्जी मैट्रिमोनी कॉल सेंटर का भंडाफोड़",
-   "url": "https://www.amarujala.com/madhya-pradesh/mp-fraud-involving-fake-marriage-promises-and-the-use-of-women-photographs-news-in-hindi-2026-12-17",
-   "t": 1797508889000,
-   "time": "17:31",
+   "title": "Pilibhit News विधानसभा चुनाव के लिए पुलिस लाइन में खुला कार्यालय",
+   "url": "https://www.amarujala.com/uttar-pradesh/pilibhit/office-opened-at-the-police-lines-for-the-assembly-elections-pilibhit-news-c-121-1-pbt1005-175708-2026-12-17",
+   "t": 1797531792000,
+   "time": "23:53",
    "score": 7,
-   "tags": [
-    "MP",
-    "CRIME"
-   ],
-   "status": "GAP",
-   "match": 0.12
-  },
-  {
-   "id": "au-rajasthan-five-year-agreement-signed-between-police-and-nfsu-to-aid-in-the-investigation-of-ai-and-deepfake-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "जयपुर राजस्थान पुलिस व एनएफएसयू के बीच हुआ पांच साल का समझौता, एआई और डीपफेक अपराधों की जांच में मिलेगी मदद",
-   "url": "https://www.amarujala.com/rajasthan/rajasthan-five-year-agreement-signed-between-police-and-nfsu-to-aid-in-the-investigation-of-ai-and-deepfake-2026-12-17",
-   "t": 1797508767000,
-   "time": "17:29",
-   "score": 8,
-   "tags": [
-    "RAJ",
-    "CRIME"
-   ],
-   "status": "GAP",
-   "match": 0.17
-  },
-  {
-   "id": "nbt-136820425.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "धुले के गन हाउस से एमपी में कारतूस और हथियार की सप्लाई, भोपाल क्राइम ब्रांच ने बड़े नेटवर्क का किया खुलासा, 670 गोली और एक पिस्टल बरामद",
-   "url": "https://navbharattimes.indiatimes.com/state/madhya-pradesh/bhopal/bhopal-crime-branch-reveled-arms-supply-network-nine-arrested-seizing-670-rounds-ammunition-and-pistol/articleshow/136820425.cms",
-   "t": 1797508712000,
-   "time": "17:28",
-   "score": 7,
-   "tags": [
-    "MP",
-    "CRIME"
-   ],
-   "status": "GAP",
-   "match": 0.08
-  },
-  {
-   "id": "nbt-136820424.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "इमरान मसूद कांग्रेस को फायदा नहीं पहुंचा रहे, BJP के लिए कर रहे काम, आजम खान का बड़ा दावा",
-   "url": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/rampur/azam-khan-attack-on-imran-masood-not-benefit-congress-working-for-bjp/articleshow/136820424.cms",
-   "t": 1797508683000,
-   "time": "17:28",
-   "score": 6,
    "tags": [
     "HINDI",
-    "POL",
-    "WAR"
+    "CRIME",
+    "POL"
    ],
    "status": "GAP",
-   "match": 0.23
+   "match": 0.29
   },
   {
-   "id": "au-bhopal-politics-heats-up-following-the-murder-of-a-tribal-leader-umang-singhar-asks-who-is-in-charge-of-law-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "भोपाल आदिवासी नेता की हत्या से गरमाई सियासत, उमंग सिंघार ने पूछा-प्रदेश में कानून-व्यवस्था कौन संभाल रहा है",
-   "url": "https://www.amarujala.com/madhya-pradesh/bhopal/bhopal-politics-heats-up-following-the-murder-of-a-tribal-leader-umang-singhar-asks-who-is-in-charge-of-law-2026-12-17",
-   "t": 1797508626000,
-   "time": "17:27",
-   "score": 7,
+   "id": "bh-meerut-dig-kalanidhi-naithani-crime-meeting-election-preparation-140016207.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "DIG ने क्राइम मीटिंग में लापरवाह थानेदारों के कसे पेच: कानून व्यवस्था के अलावा आगामी विधानसभा चुनावों से जुड़ी तैयारियों को लेकर भी दिए निर्देश",
+   "url": "https://www.bhaskar.com/local/uttar-pradesh/meerut/news/meerut-dig-kalanidhi-naithani-crime-meeting-election-preparation-140016207.html",
+   "t": 1797531654000,
+   "time": "23:50",
+   "score": 10,
    "tags": [
-    "MP",
-    "CRIME"
+    "HINDI",
+    "CRIME",
+    "ACC",
+    "POL"
    ],
    "status": "GAP",
-   "match": 0.3,
+   "match": 0.27
+  },
+  {
+   "id": "au-the-atmosphere-resonated-with-chants-in-honor-of-the-goddess-devotees-offered-their-prayers-narnol-news-c-199-1-sroh1006-165626-2026-12-17",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Mahendragarh-Narnaul News कांग्रेस नेता की हत्या के विरोध में कांग्रेसियों ने निकाला कैंडल मार्च",
+   "url": "https://www.amarujala.com/haryana/mahendragarh-narnaul/the-atmosphere-resonated-with-chants-in-honor-of-the-goddess-devotees-offered-their-prayers-narnol-news-c-199-1-sroh1006-165626-2026-12-17",
+   "t": 1797531573000,
+   "time": "23:49",
+   "score": 7,
+   "tags": [
+    "HINDI",
+    "CRIME",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.13
+  },
+  {
+   "id": "at-panna-nandi-adivasi-death-protest-mahipal-maravi-murder-lcln-strc-2724431-2026-12-17",
+   "src": "at",
+   "pub": "Aaj Tak",
+   "title": "MP में महिपाल मरावी की हत्या के विरोध में धरने पर बैठे आदिवासी नेता की मौत, 7 बच्चों के सिर से उठा पिता का साया",
+   "url": "https://www.aajtak.in/madhya-pradesh/story/panna-nandi-adivasi-death-protest-mahipal-maravi-murder-lcln-strc-2724431-2026-12-17",
+   "t": 1797531549000,
+   "time": "23:49",
+   "score": 10,
+   "tags": [
+    "MP",
+    "CRIME",
+    "ACC"
+   ],
+   "status": "COVERED",
+   "match": 0.5,
    "patrikaMatch": {
     "title": "पन्ना में आदिवासी नेता की हत्या के बाद एक और की मौत, रोका गया अंतिम संस्कार, पीछे छोड़ गए 7 बच्चे",
     "url": "https://www.patrika.com/panna-news/panna-tribal-leader-murder-nandi-adivasi-death-during-protest-21237433"
    }
   },
   {
-   "id": "au-durg-doctor-house-theft-main-accused-arrested-maharashtra-2026-12-17",
+   "id": "au-reports-that-the-cm-kamal-yojana-website-is-down-are-fake-the-application-process-is-ongoing-etah-news-c-163-1-eta1013-161879-2026-12-17",
    "src": "au",
    "pub": "Amar Ujala",
-   "title": "सीजी दुर्ग में डॉक्टर के घर करोड़ों की चोरी का मुख्य आरोपी महाराष्ट्र से गिरफ्तार, दो साथी भी पकड़े गए",
-   "url": "https://www.amarujala.com/chhattisgarh/durg-doctor-house-theft-main-accused-arrested-maharashtra-2026-12-17",
-   "t": 1797508500000,
-   "time": "17:25",
-   "score": 6,
-   "tags": [
-    "CG",
-    "CRIME"
-   ],
-   "status": "GAP",
-   "match": 0.21
-  },
-  {
-   "id": "au-mp-breach-in-sarthak-app-s-gps-location-youtube-video-used-to-facilitate-fraud-one-arrested-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "एमपी सार्थक एप की जीपीएस लोकेशन में सेंध, यूट्यूब वीडियो से खोला फर्जीवाड़े का रास्ता; एक गिरफ्तार",
-   "url": "https://www.amarujala.com/madhya-pradesh/bhopal/mp-breach-in-sarthak-app-s-gps-location-youtube-video-used-to-facilitate-fraud-one-arrested-2026-12-17",
-   "t": 1797508368000,
-   "time": "17:22",
-   "score": 7,
-   "tags": [
-    "MP",
-    "CRIME"
-   ],
-   "status": "GAP",
-   "match": 0.18
-  },
-  {
-   "id": "au-jharkhand-bjp-protests-in-support-of-jpsc-aspirants-demands-cbi-probe-ruling-alliance-hits-back-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "झारखंड जेपीएससी अभ्यर्थियों के समर्थन में भाजपा का प्रदर्शन, सीबीआई जांच की मांग, सत्तापक्ष ने भी किया पलटवार",
-   "url": "https://www.amarujala.com/jharkhand/ranchi/jharkhand-bjp-protests-in-support-of-jpsc-aspirants-demands-cbi-probe-ruling-alliance-hits-back-2026-12-17",
-   "t": 1797507935000,
-   "time": "17:15",
-   "score": 7,
-   "tags": [
-    "CRIME",
-    "POL",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.17
-  },
-  {
-   "id": "au-another-tiger-in-sariska-faces-a-crisis-st-25-has-been-missing-for-a-month-with-fears-that-it-may-have-died-following-a-clash-with-another-tiger-alwar-news-c-1-1-noi1574-5042983-2026-12-1",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "अलवर सरिस्का में एक और बाघ लापता, एक महीने से एसटी-25 का नहीं मिला सुराग; तलाश में जुटी पांच टीमें",
-   "url": "https://www.amarujala.com/rajasthan/alwar/another-tiger-in-sariska-faces-a-crisis-st-25-has-been-missing-for-a-month-with-fears-that-it-may-have-died-following-a-clash-with-another-tiger-alwar-news-c-1-1-noi1574-5042983-2026-12-17",
-   "t": 1797507666000,
-   "time": "17:11",
-   "score": 10,
-   "tags": [
-    "RAJ",
-    "ACC",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.23
-  },
-  {
-   "id": "at-kabul-cunning-horses-and-haryana-robust-buffaloes-jaipur-goats-barabanki-paliya-cattle-fair-details-lclam-strc-2724151-2026-12-17",
-   "src": "at",
-   "pub": "Aaj Tak",
-   "title": "काबुल के घोड़े, हरियाणा की भैंसें और जयपुर की बकरियां... बाराबंकी के ऐतिहासिक पलिया पशु मेले में और क्या है खास?",
-   "url": "https://www.aajtak.in/uttar-pradesh/story/kabul-cunning-horses-and-haryana-robust-buffaloes-jaipur-goats-barabanki-paliya-cattle-fair-details-lclam-strc-2724151-2026-12-17",
-   "t": 1797507585000,
-   "time": "17:09",
-   "score": 7,
-   "tags": [
-    "RAJ",
-    "HINDI"
-   ],
-   "status": "GAP",
-   "match": 0.27
-  },
-  {
-   "id": "at-rahul-priyanka-gandhi-joint-rally-saharanpur-rally-up-election-2027-modi-yogi-ntcpkb-dskc-2724153-2026-12-17",
-   "src": "at",
-   "pub": "Aaj Tak",
-   "title": "UP की चुनावी पिच पर उतरे राहुल-प्रियंका, सहारनपुर में ओवैसी-चंद्रशेखर को सरेंडर तो कांग्रेस को बताया धुरंधर",
-   "url": "https://www.aajtak.in/elections/assembly-chunav/story/rahul-priyanka-gandhi-joint-rally-saharanpur-rally-up-election-2027-modi-yogi-ntcpkb-dskc-2724153-2026-12-17",
-   "t": 1797507427000,
-   "time": "17:07",
+   "title": "Etah News सीएम कमल योजना की वेबसाइट बंद होने की सूचना फर्जी, आवेदन प्रक्रिया जारी",
+   "url": "https://www.amarujala.com/uttar-pradesh/etah/reports-that-the-cm-kamal-yojana-website-is-down-are-fake-the-application-process-is-ongoing-etah-news-c-163-1-eta1013-161879-2026-12-17",
+   "t": 1797531532000,
+   "time": "23:48",
    "score": 6,
    "tags": [
     "HINDI",
     "POL",
-    "CRK"
-   ],
-   "status": "GAP",
-   "match": 0.27
-  },
-  {
-   "id": "au-bilaspur-high-court-increases-compensation-of-road-accident-victim-teacher-by-rs-1-lakh-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "बिलासपुर हाईकोर्ट ने सड़क दुर्घटना पीड़ित शिक्षक का मुआवजा एक लाख रुपये बढ़ाया",
-   "url": "https://www.amarujala.com/chhattisgarh/bilaspur-high-court-increases-compensation-of-road-accident-victim-teacher-by-rs-1-lakh-2026-12-17",
-   "t": 1797507254000,
-   "time": "17:04",
-   "score": 8,
-   "tags": [
-    "CG",
-    "ACC",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.27
-  },
-  {
-   "id": "au-29-year-old-man-climbs-mobile-tower-demanding-the-return-of-his-wife-and-the-filing-of-an-fir-incident-causes-a-stir-among-police-shivpuri-news-c-1-1-noi1227-5043042-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "शिवपुरी पत्नी को वापस बुलाने की जिद में मोबाइल टॉवर पर चढ़ा युवक, बोला- आरोपियों पर FIR करो, तभी उतरूंगा",
-   "url": "https://www.amarujala.com/video/madhya-pradesh/shivpuri/29-year-old-man-climbs-mobile-tower-demanding-the-return-of-his-wife-and-the-filing-of-an-fir-incident-causes-a-stir-among-police-shivpuri-news-c-1-1-noi1227-5043042-2026-12-17",
-   "t": 1797507121000,
-   "time": "17:02",
-   "score": 7,
-   "tags": [
-    "MP",
-    "CRIME"
-   ],
-   "status": "GAP",
-   "match": 0.47,
-   "patrikaMatch": {
-    "title": "शिवपुरी में मोबाइल टावर पर चढ़ा युवक, नीचे उतारने में जुटी पुलिस",
-    "url": "https://www.patrika.com/shivpuri-news/youth-climbs-bsnl-mobile-tower-khod-police-on-spot-21235475"
-   }
-  },
-  {
-   "id": "nbt-136819583.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "BJP सांसद प्रकाश पाल के निधन की उड़ी अफवाह, श्रद्धांजलि पोस्ट से मचा हड़कंप, वीडियो जारी कर बोले- मैं पूरी तरह स्वस्थ",
-   "url": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/kanpur/bjp-mp-prakash-pal-death-rumour/articleshow/136819583.cms",
-   "t": 1797506863000,
-   "time": "16:57",
-   "score": 7,
-   "tags": [
-    "HINDI",
-    "ACC",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.17
-  },
-  {
-   "id": "nbt-136819075.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "पहले 140, अब 80 बदमाशों का जुलूस: राहुल गायरी हत्याकांड के बाद उदयपुर पुलिस का एक्शन जारी, पढ़ें लेटेस्ट अपडेट",
-   "url": "https://navbharattimes.indiatimes.com/state/rajasthan/udaipur/udaipur-police-action-rahul-gayari-murder-case-eighty-accused-procession-update/articleshow/136819075.cms",
-   "t": 1797506772000,
-   "time": "16:56",
-   "score": 10,
-   "tags": [
-    "RAJ",
-    "CRIME",
-    "POL"
-   ],
-   "status": "COVERED",
-   "match": 0.62,
-   "patrikaMatch": {
-    "title": "Udaipur Murder Case : राहुल गायरी हत्याकांड के बाद उदयपुर पुलिस का बड़ा एक्शन, 2 दिन में 230 बदमाशों और हिस्ट्रीशीटरों का निकाला जुलूस",
-    "url": "https://www.patrika.com/udaipur-news/rahul-gayri-murder-case-update-udaipur-police-take-big-action-21237369"
-   }
-  },
-  {
-   "id": "at-damoh-school-van-accident-girl-falls-from-moving-van-cctv-video-lclcn-strc-2724143-2026-12-17",
-   "src": "at",
-   "pub": "Aaj Tak",
-   "title": "चलती स्कूल वैन से सड़क पर गिरी तीसरी की छात्रा, बस के नीचे आने से बाल-बाल बची; VIDEO",
-   "url": "https://www.aajtak.in/madhya-pradesh/story/damoh-school-van-accident-girl-falls-from-moving-van-cctv-video-lclcn-strc-2724143-2026-12-17",
-   "t": 1797506743000,
-   "time": "16:55",
-   "score": 7,
-   "tags": [
-    "MP",
-    "ACC"
-   ],
-   "status": "GAP",
-   "match": 0.22
-  },
-  {
-   "id": "au-in-datia-a-husband-and-wife-turned-out-to-be-cannabis-smugglers-civil-lines-police-seized-cannabis-worth-rs-472-lakh-datia-news-c-1-1-noi1227-5043041-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "एमपी दतिया में पति-पत्नी कर रहे थे गांजे की तस्करी, पुलिस ने 23.6 किलो नशे की खेप के साथ दबोचा",
-   "url": "https://www.amarujala.com/video/madhya-pradesh/datia/in-datia-a-husband-and-wife-turned-out-to-be-cannabis-smugglers-civil-lines-police-seized-cannabis-worth-rs-472-lakh-datia-news-c-1-1-noi1227-5043041-2026-12-17",
-   "t": 1797506702000,
-   "time": "16:55",
-   "score": 7,
-   "tags": [
-    "MP",
-    "CRIME"
-   ],
-   "status": "GAP",
-   "match": 0.31,
-   "patrikaMatch": {
-    "title": "Beawar News: मेवाड़ से मारवाड़ ले जा रहे थे 49.365 किलो डोडा-पोस्त, पुलिस ने दबोचा",
-    "url": "https://www.patrika.com/beawar-news/beawar-police-seize-49kg-opium-poppy-smuggling-prt-21232664"
-   }
-  },
-  {
-   "id": "au-durg-accused-of-murdering-a-minor-girl-arrested-after-3-months-reward-of-rs-10-000-was-offered-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "दुर्ग नाबालिग युवती की हत्या का आरोपी 3 महीने बाद गिरफ्तार, 10 हजार का था इनाम",
-   "url": "https://www.amarujala.com/chhattisgarh/durg-accused-of-murdering-a-minor-girl-arrested-after-3-months-reward-of-rs-10-000-was-offered-2026-12-17",
-   "t": 1797506673000,
-   "time": "16:54",
-   "score": 12,
-   "tags": [
-    "MP",
-    "CG",
-    "CRIME",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.21
-  },
-  {
-   "id": "au-rajasthan-national-conference-of-women-legislators-to-be-held-january-8-president-murmu-to-address-the-event-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "राजस्थान आठ जनवरी को होगा महिला विधायकों का राष्ट्रीय सम्मेलन, राष्ट्रपति मुर्मू करेंगी संबोधित",
-   "url": "https://www.amarujala.com/rajasthan/rajasthan-national-conference-of-women-legislators-to-be-held-january-8-president-murmu-to-address-the-event-2026-12-17",
-   "t": 1797506574000,
-   "time": "16:52",
-   "score": 7,
-   "tags": [
-    "RAJ",
-    "POL"
-   ],
-   "status": "COVERED",
-   "match": 0.65,
-   "patrikaMatch": {
-    "title": "राष्ट्रपति द्रौपदी मुर्मू 8 जनवरी को आएंगी जयपुर, विधानसभा में राष्ट्रीय सम्मेलन को करेंगी संबोधित",
-    "url": "https://www.patrika.com/jaipur-news/president-droupadi-murmu-to-visit-rajasthan-on-january-8-21235175"
-   }
-  },
-  {
-   "id": "au-pm-modi-to-return-friday-after-key-trade-pacts-grand-welcome-planned-at-delhi-airport-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "नई दिल्ली तीन बड़े व्यापार समझौतों के बाद कल स्वदेश लौटेंगे पीएम मोदी, एयरपोर्ट पर भव्य स्वागत की तैयारी",
-   "url": "https://www.amarujala.com/india-news/pm-modi-to-return-friday-after-key-trade-pacts-grand-welcome-planned-at-delhi-airport-2026-12-17",
-   "t": 1797506459000,
-   "time": "16:50",
-   "score": 6,
-   "tags": [
-    "HINDI",
-    "POL",
-    "CRK"
-   ],
-   "status": "GAP",
-   "match": 0.18
-  },
-  {
-   "id": "au-avengers-doomsday-reportedly-kills-thor-loki-ant-man-and-spider-man-who-could-return-in-secret-wars-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "एवेंजर्स डूम्सडे क्या मर गया थॉर इन अवेंजर्स की मौत से फैंस हुए हैरान; क्या &#39;सीक्रेट वॉर्स&#39; में लौटेंगे",
-   "url": "https://www.amarujala.com/entertainment/hollywood/avengers-doomsday-reportedly-kills-thor-loki-ant-man-and-spider-man-who-could-return-in-secret-wars-2026-12-17",
-   "t": 1797506367000,
-   "time": "16:49",
-   "score": 7,
-   "tags": [
-    "ACC",
-    "WAR",
     "MONEY"
-   ],
-   "status": "GAP",
-   "match": 0.16
-  },
-  {
-   "id": "abp-pm-modi-meeting-with-ukraine-president-volodymyr-zelenskyy-in-brussels-russia-war-3228386",
-   "src": "abp",
-   "pub": "ABP Live",
-   "title": "pm modi meeting with ukraine president volodymyr zelenskyy in brussels russia war",
-   "url": "https://www.abplive.com/news/world/pm-modi-meeting-with-ukraine-president-volodymyr-zelenskyy-in-brussels-russia-war-3228386",
-   "t": 1797506193000,
-   "time": "16:46",
-   "score": 6,
-   "tags": [
-    "POL",
-    "WAR",
-    "CRK"
-   ],
-   "status": "COVERED",
-   "match": 0.67,
-   "patrikaMatch": {
-    "title": "रूस-यूक्रेन युद्ध के बीच PM मोदी और जेलेंस्की की मुलाकात, शांति के लिए भारत ने रखा 3 सूत्रीय फॉर्मूला",
-    "url": "https://www.patrika.com/world-news/modi-zelensky-meeting-brussels-russia-ukraine-war-peace-plan-21236934"
-   }
-  },
-  {
-   "id": "au-woman-files-case-against-sister-s-husband-alleges-misconduct-and-threats-in-agra-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "आगरा जीजा को न आई शर्मबहन के पति पर लगाए गंभीर आरोप, आपबीती सुनाते रो पड़ी पीड़िता",
-   "url": "https://www.amarujala.com/uttar-pradesh/agra/crime/woman-files-case-against-sister-s-husband-alleges-misconduct-and-threats-in-agra-2026-12-17",
-   "t": 1797506147000,
-   "time": "16:45",
-   "score": 8,
-   "tags": [
-    "HINDI",
-    "CRIME",
-    "ACC"
-   ],
-   "status": "GAP",
-   "match": 0.25
-  },
-  {
-   "id": "au-video-server-issues-in-cm-kamal-yojana-application-process-stalled-at-otp-stage-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "VIDEO सीएम कमल योजना में सर्वर की बाधा, ओटीपी से आगे नही बढ़ी आवेदन की प्रक्रिया",
-   "url": "https://www.amarujala.com/video/uttar-pradesh/agra/video-server-issues-in-cm-kamal-yojana-application-process-stalled-at-otp-stage-2026-12-17",
-   "t": 1797505933000,
-   "time": "16:42",
-   "score": 7,
-   "tags": [
-    "HINDI",
-    "ACC",
-    "POL"
    ],
    "status": "GAP",
    "match": 0.41,
@@ -1135,243 +1157,49 @@
    }
   },
   {
-   "id": "au-video-massive-influx-of-pilgrims-at-fatehpur-sikri-in-agra-2026-12-17",
+   "id": "au-awareness-raised-regarding-cyber-fraud-in-belhwa-kharwania-khalilabad-news-c-209-1-skn1001-162331-2026-12-17",
    "src": "au",
    "pub": "Amar Ujala",
-   "title": "VIDEO फतेहपुर सीकरी में उमड़ा जायरीनों का सैलाब, हाईवे से शाहकुली तक वाहनों की कतारें",
-   "url": "https://www.amarujala.com/video/uttar-pradesh/agra/video-massive-influx-of-pilgrims-at-fatehpur-sikri-in-agra-2026-12-17",
-   "t": 1797505929000,
-   "time": "16:42",
-   "score": 7,
-   "tags": [
-    "RAJ",
-    "HINDI"
-   ],
-   "status": "GAP",
-   "match": 0.15
-  },
-  {
-   "id": "au-prosecution-begins-final-arguments-in-sandeep-murder-case-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "संदीप हत्याकांड अभियोजन पक्ष ने शुरू की अंतिम बहस, सुप्रीम कोर्ट ने दिया दो माह में सुनवाई पूरी करने का आदेश",
-   "url": "https://www.amarujala.com/uttar-pradesh/aligarh/prosecution-begins-final-arguments-in-sandeep-murder-case-2026-12-17",
-   "t": 1797505895000,
-   "time": "16:41",
+   "title": "Sant Kabir Nagar News बेल्हवा-खरवानिया में साइबर ठगी से किया जागरूक",
+   "url": "https://www.amarujala.com/uttar-pradesh/sant-kabir-nagar/awareness-raised-regarding-cyber-fraud-in-belhwa-kharwania-khalilabad-news-c-209-1-skn1001-162331-2026-12-17",
+   "t": 1797531466000,
+   "time": "23:47",
    "score": 7,
    "tags": [
     "HINDI",
-    "CRIME",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.21
-  },
-  {
-   "id": "au-durlabh-kashyap-murder-case-3-sentenced-to-life-imprisonment-after-6-years-arrest-warrant-issued-against-4th-convict-ujjain-news-c-1-1-noi1228-5043035-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "एमपी जिसके नाम से कांपता था उज्जैन, उसकी हत्या के दोषियों को उम्रकैद; दुर्लभ कश्यप केस में कोर्ट ने सुनाई सजा",
-   "url": "https://www.amarujala.com/madhya-pradesh/ujjain/durlabh-kashyap-murder-case-3-sentenced-to-life-imprisonment-after-6-years-arrest-warrant-issued-against-4th-convict-ujjain-news-c-1-1-noi1228-5043035-2026-12-17",
-   "t": 1797505885000,
-   "time": "16:41",
-   "score": 9,
-   "tags": [
-    "MP",
     "CRIME",
     "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.23
-  },
-  {
-   "id": "nbt-136818631.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "पीएम मोदी की ब्रसेल्स में वोलोडिमीर जेलेंस्की से मुलाकात, क्या निकलेगा रूस-यूक्रेन युद्ध का हल!",
-   "url": "https://navbharattimes.indiatimes.com/world/rest-of-europe/pm-narendra-modi-talks-ukraine-president-volodymyr-zelenskyy-burssels-belgium/articleshow/136818631.cms",
-   "t": 1797505801000,
-   "time": "16:40",
-   "score": 6,
-   "tags": [
-    "POL",
-    "WAR",
-    "CRK"
-   ],
-   "status": "COVERED",
-   "match": 0.6,
-   "patrikaMatch": {
-    "title": "रूस-यूक्रेन युद्ध के बीच PM मोदी और जेलेंस्की की मुलाकात, शांति के लिए भारत ने रखा 3 सूत्रीय फॉर्मूला",
-    "url": "https://www.patrika.com/world-news/modi-zelensky-meeting-brussels-russia-ukraine-war-peace-plan-21236934"
-   }
-  },
-  {
-   "id": "nbt-136818730.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "रियान पराग ही रहेंगे राजस्थान रॉयल्स के कप्तान, IPL 2027 के लिए कुमार संगकारा ने लगाई मुहर",
-   "url": "https://navbharattimes.indiatimes.com/sports/cricket/iplt20/news/riyan-parag-captain-rajasthan-royals-ipl-2027-squad-nahid-rana/articleshow/136818730.cms",
-   "t": 1797505717000,
-   "time": "16:38",
-   "score": 7,
-   "tags": [
-    "RAJ",
-    "CRK"
-   ],
-   "status": "GAP",
-   "match": 0.45,
-   "patrikaMatch": {
-    "title": "राजस्थान रॉयल्स ने बांग्लादेश के नाहिद राणा को 15 करोड़ में क्यों खरीदा? मुख्य कोच कुमार संगकारा ने बताई वजह",
-    "url": "https://www.patrika.com/cricket-news/kumar-sangakkara-on-nahid-rana-rajasthan-royals-ipl-2027-auction-15-crore-21236495"
-   }
-  },
-  {
-   "id": "au-nagaur-90-percent-of-those-who-left-my-party-either-became-mentally-unwell-or-died-in-accidents-beniwal-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "नागौर मेरी पार्टी छोड़कर जाने वाले 90 प्रतिशत लोग मानसिक रूप से अस्वस्थ हुए या हादसों में मारे गए बेनीवाल",
-   "url": "https://www.amarujala.com/rajasthan/nagaur-90-percent-of-those-who-left-my-party-either-became-mentally-unwell-or-died-in-accidents-beniwal-2026-12-17",
-   "t": 1797505658000,
-   "time": "16:37",
-   "score": 8,
-   "tags": [
-    "RAJ",
-    "ACC"
-   ],
-   "status": "GAP",
-   "match": 0.17
-  },
-  {
-   "id": "nbt-136818828.cms",
-   "src": "nbt",
-   "pub": "Navbharat Times",
-   "title": "महुआ मोइत्रा का दावा, बंगाल के मुख्य चुनाव अधिकारी के दफ्तर में आग, वोट चोरी के सबूत मिटा रहे ज्ञानेश कुमार",
-   "url": "https://navbharattimes.indiatimes.com/india/mahua-moitra-claims-fire-bengal-ceo-office-gyanesh-kumar-attempt-erasing-vote-chori/articleshow/136818828.cms",
-   "t": 1797505625000,
-   "time": "16:37",
-   "score": 8,
-   "tags": [
-    "CRIME",
-    "ACC",
-    "POL"
-   ],
-   "status": "GAP",
-   "match": 0.13
-  },
-  {
-   "id": "au-masked-miscreants-commit-three-crimes-in-one-hour-in-agra-s-kiraoli-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "आगरा किरावली में बेखौफ बदमाश! एक घंटे में तीन वारदात, महिलाओं को तमंचा दिखाया; बच्ची से मोबाइल लूटा",
-   "url": "https://www.amarujala.com/uttar-pradesh/agra/crime/masked-miscreants-commit-three-crimes-in-one-hour-in-agra-s-kiraoli-2026-12-17",
-   "t": 1797505549000,
-   "time": "16:35",
-   "score": 8,
-   "tags": [
-    "HINDI",
-    "CRIME",
-    "ACC"
-   ],
-   "status": "GAP",
-   "match": 0.18
-  },
-  {
-   "id": "au-video-aradhana-mishra-accuses-bjp-of-vote-theft-questions-party-over-ram-temple-donations-at-saharanpur-rally-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "सहारनपुर में आराधना मिश्रा का भाजपा पर हमला, बोलीं- वोट और सांसद चोरी किए, राम मंदिर का चंदा भी हड़पा",
-   "url": "https://www.amarujala.com/video/uttar-pradesh/saharanpur/video-aradhana-mishra-accuses-bjp-of-vote-theft-questions-party-over-ram-temple-donations-at-saharanpur-rally-2026-12-17",
-   "t": 1797505516000,
-   "time": "16:35",
-   "score": 9,
-   "tags": [
-    "HINDI",
-    "CRIME",
-    "POL",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.18
-  },
-  {
-   "id": "au-video-outrage-erupts-over-claims-that-jinnah-belonged-to-the-srivastava-kayasth-community-effigy-burnt-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "बस्ती जिन्ना को श्रीवास्तव (कायस्थ) समाज का बताए जाने पर भड़का आक्रोश",
-   "url": "https://www.amarujala.com/video/uttar-pradesh/basti/video-outrage-erupts-over-claims-that-jinnah-belonged-to-the-srivastava-kayasth-community-effigy-burnt-2026-12-17",
-   "t": 1797505349000,
-   "time": "16:32",
-   "score": 6,
-   "tags": [
-    "MP",
-    "HINDI"
-   ],
-   "status": "GAP",
-   "match": 0.18
-  },
-  {
-   "id": "au-another-truck-violates-no-entry-rules-kills-65-year-old-man-in-agra-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "आगरा नो एंट्री के बावजूद शहर में घुस गया ट्रक, चाय पीने निकले बुजुर्ग को कुचला",
-   "url": "https://www.amarujala.com/uttar-pradesh/agra/crime/another-truck-violates-no-entry-rules-kills-65-year-old-man-in-agra-2026-12-17",
-   "t": 1797505283000,
-   "time": "16:31",
-   "score": 8,
-   "tags": [
-    "HINDI",
-    "CRIME",
-    "ACC"
    ],
    "status": "GAP",
    "match": 0.14
   },
   {
-   "id": "au-tragic-accident-in-warasevni-60-year-old-man-out-to-buy-medicine-for-his-grandson-run-over-by-a-passenger-bus-dies-on-the-spot-balaghat-news-c-1-1-noi1553-5043033-2026-12-17",
+   "id": "au-rangoli-poster-and-slogan-competitions-organized-as-part-of-a-voter-awareness-campaign-khalilabad-news-c-209-1-kld1025-162354-2026-12-17",
    "src": "au",
    "pub": "Amar Ujala",
-   "title": "एमपी नाती के लिए पथरी की दवाई लेने घर से निकले थे बुजुर्ग, रास्ते में तेज रफ्तार बस ने कुचला, मौके पर मौत",
-   "url": "https://www.amarujala.com/video/madhya-pradesh/balaghat/tragic-accident-in-warasevni-60-year-old-man-out-to-buy-medicine-for-his-grandson-run-over-by-a-passenger-bus-dies-on-the-spot-balaghat-news-c-1-1-noi1553-5043033-2026-12-17",
-   "t": 1797505036000,
-   "time": "16:27",
-   "score": 9,
-   "tags": [
-    "MP",
-    "ACC",
-    "WAR"
-   ],
-   "status": "GAP",
-   "match": 0.18
-  },
-  {
-   "id": "au-video-sonbhadra-diesel-laden-tanker-overturns-on-flyover-people-rush-with-buckets-and-jerrycans-to-loot-fuel-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "सड़क पर बहा डीजल तो लूटने टूट पड़े लोग, आग की आशंका से हाईवे पर पानी का छिड़काव",
-   "url": "https://www.amarujala.com/video/uttar-pradesh/sonebhadra/video-sonbhadra-diesel-laden-tanker-overturns-on-flyover-people-rush-with-buckets-and-jerrycans-to-loot-fuel-2026-12-17",
-   "t": 1797504975000,
-   "time": "16:26",
-   "score": 10,
+   "title": "Sant Kabir Nagar News मतदाता जागरूकता अभियान के तहत रंगोली, पोस्टर व स्लोगन प्रतियोगिता आयोजित",
+   "url": "https://www.amarujala.com/uttar-pradesh/sant-kabir-nagar/rangoli-poster-and-slogan-competitions-organized-as-part-of-a-voter-awareness-campaign-khalilabad-news-c-209-1-kld1025-162354-2026-12-17",
+   "t": 1797531246000,
+   "time": "23:44",
+   "score": 7,
    "tags": [
     "HINDI",
     "CRIME",
-    "ACC",
-    "MONEY"
+    "WAR"
    ],
    "status": "GAP",
-   "match": 0.2
+   "match": 0.21
   },
   {
-   "id": "au-thieves-target-three-houses-in-one-night-in-agra-village-cash-and-jewellery-stolen-2026-12-17",
+   "id": "au-police-arrived-at-the-home-of-the-tempo-driver-accused-in-the-childs-death-case-una-news-c-93-1-ssml1048-217486-2026-12-17",
    "src": "au",
    "pub": "Amar Ujala",
-   "title": "आगरा एक ही रात में तीन घरों में घुसे चोर, नकदी-गहने समेटे; पाआरडी जवान का घर भी कर गए साफ",
-   "url": "https://www.amarujala.com/uttar-pradesh/agra/crime/thieves-target-three-houses-in-one-night-in-agra-village-cash-and-jewellery-stolen-2026-12-17",
-   "t": 1797504944000,
-   "time": "16:25",
-   "score": 8,
+   "title": "Una News बच्चे की मौत के मामले में आरोपी टेंपो चालक के घर पहुंची पुलिस",
+   "url": "https://www.amarujala.com/himachal-pradesh/una/police-arrived-at-the-home-of-the-tempo-driver-accused-in-the-childs-death-case-una-news-c-93-1-ssml1048-217486-2026-12-17",
+   "t": 1797531133000,
+   "time": "23:42",
+   "score": 6,
    "tags": [
-    "HINDI",
     "CRIME",
     "ACC"
    ],
@@ -1379,63 +1207,189 @@
    "match": 0.25
   },
   {
-   "id": "au-video-former-vice-chairman-paleram-sharma-has-raised-questions-regarding-the-defeat-of-the-bjp-candidate-in-bahadurgarh-and-has-demanded-action-against-the-councilors-who-engaged-in-cross",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "बहादुरगढ़ में भाजपा प्रत्याशी की हार पर पूर्व वाइस चेयरमैन पालेराम शर्मा ने उठाए सवाल, क्रॉस वोटिंग करने वाले पार्षदों पर कार्रवाई की मांग",
-   "url": "https://www.amarujala.com/video/haryana/jhajjar-bahadurgarh/video-former-vice-chairman-paleram-sharma-has-raised-questions-regarding-the-defeat-of-the-bjp-candidate-in-bahadurgarh-and-has-demanded-action-against-the-councilors-who-engaged-in-cross-voting-2026-12-17",
-   "t": 1797504878000,
-   "time": "16:24",
+   "id": "at-morena-fog-road-accidents-bus-hits-people-bonfire-one-dead-lcln-dskc-2724425-2026-12-17",
+   "src": "at",
+   "pub": "Aaj Tak",
+   "title": "कोहरे में 50 मीटर दूर तक भी नहीं दिख रहा था रास्ता, अलाव ताप रहे लोगों पर चढ़ी बस; एक की मौत",
+   "url": "https://www.aajtak.in/madhya-pradesh/story/morena-fog-road-accidents-bus-hits-people-bonfire-one-dead-lcln-dskc-2724425-2026-12-17",
+   "t": 1797530938000,
+   "time": "23:38",
    "score": 7,
    "tags": [
-    "CG",
+    "MP",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.2
+  },
+  {
+   "id": "au-candlelight-march-held-in-protest-against-the-murder-of-a-congress-leader-khalilabad-news-c-209-1-kld1025-162368-2026-12-17",
+   "src": "au",
+   "pub": "Amar Ujala",
+   "title": "Sant Kabir Nagar News कांग्रेस नेता की हत्या के विरोध में निकाला कैंडल मार्च",
+   "url": "https://www.amarujala.com/uttar-pradesh/sant-kabir-nagar/candlelight-march-held-in-protest-against-the-murder-of-a-congress-leader-khalilabad-news-c-209-1-kld1025-162368-2026-12-17",
+   "t": 1797530874000,
+   "time": "23:37",
+   "score": 7,
+   "tags": [
     "HINDI",
+    "CRIME",
     "POL"
    ],
    "status": "GAP",
-   "match": 0.27
+   "match": 0.25
   },
   {
-   "id": "au-jaipur-body-of-nokha-deputy-chairperson-narayan-jhanwar-found-in-a-hotel-room-under-suspicious-circumstances-2026-12-17",
+   "id": "au-accused-arrested-for-breaking-into-a-house-and-carrying-out-an-attack-with-bricks-kaithal-news-c-245-1-kht1017-159401-2026-12-17",
    "src": "au",
    "pub": "Amar Ujala",
-   "title": "जयपुर होटल के कमरे में संदिग्ध हालात में मिला नौखा उपसभापति नारायण झंवर का शव, मामले की जांच में जुटी पुलिस",
-   "url": "https://www.amarujala.com/rajasthan/jaipur-body-of-nokha-deputy-chairperson-narayan-jhanwar-found-in-a-hotel-room-under-suspicious-circumstances-2026-12-17",
-   "t": 1797504841000,
-   "time": "16:24",
-   "score": 10,
+   "title": "Kaithal News घर में घुसकर ईंटों से हमला करने का आरोपी गिरफ्तार",
+   "url": "https://www.amarujala.com/haryana/kaithal/accused-arrested-for-breaking-into-a-house-and-carrying-out-an-attack-with-bricks-kaithal-news-c-245-1-kht1017-159401-2026-12-17",
+   "t": 1797530663000,
+   "time": "23:34",
+   "score": 7,
    "tags": [
-    "RAJ",
+    "HINDI",
     "CRIME",
     "WAR"
    ],
+   "status": "GAP",
+   "match": 0.2
+  },
+  {
+   "id": "bh-bikaner-nagar-nigam-committee-formation-mayor-anil-kalla-update-140015853.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "डिप्टी मेयर का चुनाव हारीं नसीम को वित्त समिति: कर्मचारियों की पदोन्नति अटकी, पढ़ें- किस कमेटी का कौन बना अध्यक्ष",
+   "url": "https://www.bhaskar.com/local/rajasthan/bikaner/news/bikaner-nagar-nigam-committee-formation-mayor-anil-kalla-update-140015853.html",
+   "t": 1797530427000,
+   "time": "23:30",
+   "score": 7,
+   "tags": [
+    "RAJ",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.21
+  },
+  {
+   "id": "bh-chidawa-iron-melting-accident-explosion-couple-injured-jhunjhunu-news-140015851.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "लोहार की दुकान में विस्फोट, 7 फीट उछलकर गिरे दंपती: महिला का पैर कटकर अलग हुआ, दोनों झुंझुनूं रेफर; पास खड़ी गाड़ी के शीशे टूटे",
+   "url": "https://www.bhaskar.com/local/rajasthan/jhunjhunu/chirawa/news/chidawa-iron-melting-accident-explosion-couple-injured-jhunjhunu-news-140015851.html",
+   "t": 1797530422000,
+   "time": "23:30",
+   "score": 8,
+   "tags": [
+    "RAJ",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.12
+  },
+  {
+   "id": "nbt-136829700.cms",
+   "src": "nbt",
+   "pub": "Navbharat Times",
+   "title": "बिहार के लखीसराय से MP आए RAF के SI, उज्जैन में फ्लैग मार्च के दौरान अचानक मौत",
+   "url": "https://navbharattimes.indiatimes.com/state/madhya-pradesh/ujjain/ujjain-flag-march-raf-officer-anjani-kumar-sudden-death/articleshow/136829700.cms",
+   "t": 1797529054000,
+   "time": "23:07",
+   "score": 9,
+   "tags": [
+    "MP",
+    "HINDI",
+    "ACC"
+   ],
+   "status": "GAP",
+   "match": 0.11
+  },
+  {
+   "id": "abp-rajasthan-zila-parishad-result-bsp-in-baran-congress-gains-majority-setback-for-bjp-ann-3228542",
+   "src": "abp",
+   "pub": "ABP Live",
+   "title": "rajasthan zila parishad result bsp in baran congress gains majority setback for bjp ann",
+   "url": "https://www.abplive.com/states/rajasthan/rajasthan-zila-parishad-result-bsp-in-baran-congress-gains-majority-setback-for-bjp-ann-3228542",
+   "t": 1797527101000,
+   "time": "22:35",
+   "score": 7,
+   "tags": [
+    "RAJ",
+    "POL"
+   ],
    "status": "COVERED",
-   "match": 0.61,
+   "match": 0.5,
    "patrikaMatch": {
-    "title": "Narayan Jhawar: कौन थे नारायण झंवर,​ जिनका जयपुर के एक बड़े होटल में मिला शव",
-    "url": "https://www.patrika.com/jaipur-news/nokha-municipal-vice-chairman-narayan-jhanwar-found-dead-in-jaipur-hotel-21236689"
+    "title": "Rajasthan Panchayat Election Result 2026 Live: कोटा में पांच केंद्रों पर होगा पुनर्मतदान; BJP को कहीं भी नहीं मिला बहुमत",
+    "url": "https://www.patrika.com/live-blog/jaipur-news/rajasthan-zila-parishad-election-result-live-2026-panchayat-samiti-winners-list-kota-baran-karauli-sri-ganganaga-21235835"
    }
   },
   {
-   "id": "au-maharashtra-rohit-pawar-holds-overnight-sit-in-farmers-in-response-bjp-mla-also-sleeps-on-the-assembly-steps-2026-12-17",
-   "src": "au",
-   "pub": "Amar Ujala",
-   "title": "महाराष्ट्र किसानों के लिए रोहित पवार का रातभर धरना, जवाब में भाजपा विधायक भी विधानसभा की सीढ़ियों पर सोए",
-   "url": "https://www.amarujala.com/india-news/maharashtra-rohit-pawar-holds-overnight-sit-in-farmers-in-response-bjp-mla-also-sleeps-on-the-assembly-steps-2026-12-17",
-   "t": 1797504723000,
-   "time": "16:22",
-   "score": 6,
+   "id": "nbt-136828740.cms",
+   "src": "nbt",
+   "pub": "Navbharat Times",
+   "title": "लखीमपुर खीरी  में  पंचायत के बाद प्रेमी-प्रेमिका को पहनाई जूते-चप्पलों की माला, पूरे गांव में घुमाया, 5 गिरफ्तार",
+   "url": "https://navbharattimes.indiatimes.com/state/uttar-pradesh/lakhimpur-kheri/lovers-humiliation-panchayat-case/articleshow/136828740.cms",
+   "t": 1797526836000,
+   "time": "22:30",
+   "score": 7,
    "tags": [
+    "HINDI",
+    "CRIME",
+    "POL"
+   ],
+   "status": "GAP",
+   "match": 0.15
+  },
+  {
+   "id": "bh-bhopal-dhule-illegal-cartridge-supply-network-crime-branch-raid-140015063.html",
+   "src": "bh",
+   "pub": "Bhaskar",
+   "title": "महाराष्ट्र पुलिस का हवलदार चला रहा था कारतूस सप्लाई नेटवर्क: धुले से भोपाल पहुंचते थे कारतूस; मुख्य सरगना, उसके तीन भाई और एक अन्य फरार",
+   "url": "https://www.bhaskar.com/local/mp/bhopal/news/bhopal-dhule-illegal-cartridge-supply-network-crime-branch-raid-140015063.html",
+   "t": 1797525932000,
+   "time": "22:15",
+   "score": 7,
+   "tags": [
+    "MP",
+    "CRIME"
+   ],
+   "status": "GAP",
+   "match": 0.17
+  },
+  {
+   "id": "nbt-136828056.cms",
+   "src": "nbt",
+   "pub": "Navbharat Times",
+   "title": "खुद सामने नहीं आया चौकी प्रभारी, आरक्षक से दिलवाए 16 हजार, लोकायुक्त ने दोनों को पकड़ा",
+   "url": "https://navbharattimes.indiatimes.com/state/madhya-pradesh/sidhi/lokayukta-trap-police-outpost-incharge-constable-bribe/articleshow/136828056.cms",
+   "t": 1797525294000,
+   "time": "22:04",
+   "score": 7,
+   "tags": [
+    "MP",
+    "CRIME"
+   ],
+   "status": "GAP",
+   "match": 0.25
+  },
+  {
+   "id": "nbt-136827878.cms",
+   "src": "nbt",
+   "pub": "Navbharat Times",
+   "title": "आसनसोल खदान हादसे के बाद एयरपोर्ट पर PM मोदी के स्वागत का कार्यक्रम रद्द, मंत्रियों को भेजा गया नया मैसेज",
+   "url": "https://navbharattimes.indiatimes.com/india/pm-modi-airport-welcome-program-cancelled-asansol-mine-accident/articleshow/136827878.cms",
+   "t": 1797524818000,
+   "time": "21:56",
+   "score": 7,
+   "tags": [
+    "ACC",
     "POL",
-    "WAR",
     "CRK"
    ],
-   "status": "COVERED",
-   "match": 0.57,
-   "patrikaMatch": {
-    "title": "किसानों की 14 मांगों पर आर-पार के मूड में रोहित पवार, विधानभवन की सीढ़ियों पर रातभर दिया धरना, BJP ने भी खोला मोर्चा",
-    "url": "https://www.patrika.com/mumbai-news/rohit-pawar-farmers-protest-maharashtra-assembly-winter-session-2026-21233887"
-   }
+   "status": "GAP",
+   "match": 0.08
   }
  ]
 }
