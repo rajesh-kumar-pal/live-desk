@@ -1,5 +1,5 @@
 {
- "lastRunAt": 1797600389121,
+ "lastRunAt": 1797618326495,
  "method": "GitHub Actions",
  "windowHours": 3.0,
  "kept": 80,
@@ -12,7 +12,7 @@
    "sitemaps": [
     "https://www.patrika.com/google-news-sitemap-v1.xml"
    ],
-   "newest": 1797599774000
+   "newest": 1797614620000
   },
   "au": {
    "name": "Amar Ujala",
@@ -21,16 +21,16 @@
    "sitemaps": [
     "https://www.amarujala.com/sitemap-news-v1.xml"
    ],
-   "newest": 1797600298000
+   "newest": 1797618003000
   },
   "at": {
    "name": "Aaj Tak",
    "ok": true,
-   "count": 1147,
+   "count": 1237,
    "sitemaps": [
     "https://www.aajtak.in/rssfeeds/news-sitemap.xml"
    ],
-   "newest": 1797600187000
+   "newest": 1797618003000
   },
   "zee": {
    "name": "Zee News Hindi",
@@ -45,21 +45,21 @@
   "bh": {
    "name": "Bhaskar",
    "ok": true,
-   "count": 700,
+   "count": 1400,
    "sitemaps": [
     "https://www.bhaskar.com/sitemaps-v1--sitemap-google-news-index.xml"
    ],
-   "newest": 1797616995000
+   "newest": 1797637900000
   },
   "abp": {
    "name": "ABP Live",
    "ok": true,
-   "count": 751,
+   "count": 819,
    "sitemaps": [
     "https://www.abplive.com/news-sitemap.xml",
     "https://www.abplive.com/google-news-sitemap.xml"
    ],
-   "newest": 1797600268000
+   "newest": 1797617652000
   },
   "ndtv": {
    "name": "NDTV Hindi",
@@ -69,13 +69,13 @@
   "nbt": {
    "name": "Navbharat Times",
    "ok": true,
-   "count": 16699,
+   "count": 16735,
    "sitemaps": [
     "https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-48hours.xml",
     "https://navbharattimes.indiatimes.com/news-sitemap.xml",
     "https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-index.xml"
    ],
-   "newest": 1797599900000
+   "newest": 1797618052000
   }
  }
 }
