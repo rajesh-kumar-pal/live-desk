@@ -1,7 +1,565 @@
 {
- "updatedAt": 1798211681726,
- "newest": 1798210974000,
+ "updatedAt": 1798232068468,
+ "newest": 1798230600000,
  "items": [
+  {
+   "slug": "sheikh-hasina-return-alternative-border-route-awami-league",
+   "url": "https://www.patrika.com/world-news/sheikh-hasina-return-alternative-border-route-awami-league-21312237",
+   "title": "शेख हसीना की वापसी रोकने की कोशिश हुई तो बदलेंगे बॉर्डर रूट, अवामी लीग के पूर्व मंत्री की चेतावनी",
+   "t": 1798230600000
+  },
+  {
+   "slug": "india-model-bit-4-0-foreign-investment-protection-benefits",
+   "url": "https://www.patrika.com/national-news/india-model-bit-4-0-foreign-investment-protection-benefits-21312216",
+   "title": "भारत का नया Model BIT 4.0 क्या है? विदेशी निवेशकों को मिलेगी ज्यादा सुरक्षा, निवेश विवादों का समाधान भी होगा आसान",
+   "t": 1798227000000
+  },
+  {
+   "slug": "chief-minister-ai-mission-and-5-missions-will-provide-new-horizons-for-dreams-of-youth-and-open-new-doors-for-development-of-chhattisgarh",
+   "url": "https://www.patrika.com/raipur-news/chief-minister-ai-mission-and-5-missions-will-provide-new-horizons-for-dreams-of-youth-and-open-new-doors-for-development-of-chhattisgarh-21312450",
+   "title": "Raipur: मुख्यमंत्री एआई मिशन सहित पांच मिशनों से युवाओं के सपनों को मिलेगा नया आकाश, खुलेंगे छत्तीसगढ़ के विकास के नए द्वार",
+   "t": 1798226045000
+  },
+  {
+   "slug": "sheikh-hasina-return-bangladesh-violence-fears-benapole-border",
+   "url": "https://www.patrika.com/world-news/sheikh-hasina-return-bangladesh-violence-fears-benapole-border-21312171",
+   "title": "शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा का डर, सीमा पर सुरक्षा बढ़ी, लोगों को 2024 की याद",
+   "t": 1798223400000
+  },
+  {
+   "slug": "up-bjp-jan-ashirwad-yatra-launch-jhansi-gorakhpur-saharanpur",
+   "url": "https://www.patrika.com/jhansi-news/up-bjp-jan-ashirwad-yatra-launch-jhansi-gorakhpur-saharanpur-21312006",
+   "title": "चुनावी मोड में भाजपा: नितिन नबीन, सीएम योगी और शिवराज सिंह चौहान कल तीन क्षेत्रों से जन आशीर्वाद यात्रा को दिखाएंगे हरी झंडी",
+   "t": 1798221006000
+  },
+  {
+   "slug": "rajsamand-deputy-director-death-car-drowned-in-water",
+   "url": "https://www.patrika.com/rajsamand-news/rajsamand-deputy-director-death-car-drowned-in-water-21312330",
+   "title": "राजसमंद : उपनिदेशक की कार में फूफा ससुर और साढू भाई भी थे सवार, 5 घंटे की मशक्कत के बाद निकली कार",
+   "t": 1798219703000
+  },
+  {
+   "slug": "ajit-agarkar-praises-team-india-arshdeep-singh-bowling-skills",
+   "url": "https://www.patrika.com/cricket-news/ajit-agarkar-praises-team-india-arshdeep-singh-bowling-skills-21312178",
+   "title": "भारतीय टीम को क्यों है अर्शदीप सिंह पर इतना भरोसा? अजीत अगरकर ने बताई इसकी सबसे बड़ी वजह",
+   "t": 1798218351000
+  },
+  {
+   "slug": "indore-suspicious-injections-found-gym-sealed-prt",
+   "url": "https://www.patrika.com/indore-news/indore-suspicious-injections-found-gym-sealed-prt-21307384",
+   "title": "Indore News: जिम में मिले संदिग्ध इंजेक्शन, चार घंटे इंतजार के बाद किया सील",
+   "t": 1798218002000
+  },
+  {
+   "slug": "indore-construction-delays-permanent-diversion-unlikely-prt",
+   "url": "https://www.patrika.com/indore-news/indore-construction-delays-permanent-diversion-unlikely-prt-21307387",
+   "title": "Indore News: निर्माण कार्य लंबा चलने से स्थायी डायवर्जन संभव नहीं, दो वैकल्पिक मार्गों पर विचार",
+   "t": 1798217997000
+  },
+  {
+   "slug": "vidisha-village-flooded-during-rain-needs-attention-prt",
+   "url": "https://www.patrika.com/vidisha-news/vidisha-village-flooded-during-rain-needs-attention-prt-21307397",
+   "title": "Vidisha News: पुलिया और सड़क नहीं, बारिश में टापू बन जाता है खेजड़ा बर्री, अभी देना होगा ध्यान",
+   "t": 1798217992000
+  },
+  {
+   "slug": "sagar-school-sports-festival-competition-2026-prt",
+   "url": "https://www.patrika.com/sagar-news/sagar-school-sports-festival-competition-2026-prt-21307412",
+   "title": "Sagar News: विधायक खेल महोत्सव-2026 शुरू, 66 स्कूलों के 5500 विद्यार्थी 19 खेलों में स्पर्धा",
+   "t": 1798217979000
+  },
+  {
+   "slug": "indore-bba-students-learn-sustainable-living-prt",
+   "url": "https://www.patrika.com/indore-news/indore-bba-students-learn-sustainable-living-prt-21307433",
+   "title": "Indore News: बीबीए स्टूडेंट्स ने सीखे सस्टेनेबल जीवन जीने के तरीके",
+   "t": 1798217973000
+  },
+  {
+   "slug": "sagar-knowledge-valued-more-than-wisdom-prt",
+   "url": "https://www.patrika.com/sagar-news/sagar-knowledge-valued-more-than-wisdom-prt-21307437",
+   "title": "Sagar News: प्रभु को ज्ञानी से अधिक विज्ञानी पसंद है : प्रो. व्यास",
+   "t": 1798217962000
+  },
+  {
+   "slug": "shajapur-largest-gift-industrial-area-established-prt",
+   "url": "https://www.patrika.com/shajapur-news/shajapur-largest-gift-industrial-area-established-prt-21307455",
+   "title": "Shajapur News: वर्ष की सबसे बड़ी सौगात जिले में बने औद्योगिक क्षेत्र",
+   "t": 1798217956000
+  },
+  {
+   "slug": "dewas-wrestlers-rani-rana-paula-event-start-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-wrestlers-rani-rana-paula-event-start-prt-21307642",
+   "title": "Dewas News: अंतरराष्ट्रीय रेसलर रानी राणा व अर्जेंटीना की रेसलर पाउला ने शुरू कराई स्पर्धा",
+   "t": 1798217879000
+  },
+  {
+   "slug": "nagda-municipal-cleanliness-ranking-drop-prt",
+   "url": "https://www.patrika.com/nagda-news/nagda-municipal-cleanliness-ranking-drop-prt-21307636",
+   "title": "Nagda News: सफाई व्यवस्था के बुरे हाल, देश में 102 पायदान पर फिसली नगर सरकार",
+   "t": 1798217872000
+  },
+  {
+   "slug": "indore-education-budget-doubled-share-below-14-prt",
+   "url": "https://www.patrika.com/indore-news/indore-education-budget-doubled-share-below-14-prt-21307462",
+   "title": "Indore News: 10 साल में शिक्षा का बजट दोगुना से ज्यादा, कुल हिस्सेदारी 14 फीसदी से नीचे",
+   "t": 1798217824000
+  },
+  {
+   "slug": "vidisha-training-committees-under-campaign-prt",
+   "url": "https://www.patrika.com/vidisha-news/vidisha-training-committees-under-campaign-prt-21307470",
+   "title": "Vidisha News: प्रस्फुटन शक्ति संचय अभियान के तहत समितियों का प्रशिक्षण",
+   "t": 1798217811000
+  },
+  {
+   "slug": "ashoknagar-administration-action-against-illegal-encroachment-prt",
+   "url": "https://www.patrika.com/ashoknagar-news/ashoknagar-administration-action-against-illegal-encroachment-prt-21307505",
+   "title": "Ashoknagar News: अवैध कब्जे पर प्रशासन का एक्शन",
+   "t": 1798217783000
+  },
+  {
+   "slug": "vidisha-congress-demands-reinvestigation-removal-case-prt",
+   "url": "https://www.patrika.com/vidisha-news/vidisha-congress-demands-reinvestigation-removal-case-prt-21307515",
+   "title": "Vidisha News: तुलावटों को हटाने के मामले में कांग्रेस की दोबारा जांच की मांग",
+   "t": 1798217779000
+  },
+  {
+   "slug": "vidisha-crop-sowing-speeds-amid-water-shortage-prt",
+   "url": "https://www.patrika.com/vidisha-news/vidisha-crop-sowing-speeds-amid-water-shortage-prt-21307523",
+   "title": "Vidisha News: पानी की कमी के बीच फसलों की बोवनी तेज",
+   "t": 1798217770000
+  },
+  {
+   "slug": "nagda-child-dies-after-fever-injection-prt",
+   "url": "https://www.patrika.com/nagda-news/nagda-child-dies-after-fever-injection-prt-21307531",
+   "title": "Nagda News: सर्दी-बुखार पर इंजेक्शन के बाद बच्चे की मौत, परिवार का आरोप",
+   "t": 1798217761000
+  },
+  {
+   "slug": "nagda-farmers-visit-market-prt",
+   "url": "https://www.patrika.com/nagda-news/nagda-farmers-visit-market-prt-21307540",
+   "title": "Nagda News: राजस्थान के किसानों ने नागदा मंडी का किया भ्रमण",
+   "t": 1798217750000
+  },
+  {
+   "slug": "indore-high-court-narmada-water-lake-prt",
+   "url": "https://www.patrika.com/indore-news/indore-high-court-narmada-water-lake-prt-21307583",
+   "title": "Indore News: तालाबों को नर्मदा के पानी से क्यों नहीं भर सकते: हाईकोर्ट",
+   "t": 1798217745000
+  },
+  {
+   "slug": "shajapur-family-submits-memorandum-youth-electrocuted-prt",
+   "url": "https://www.patrika.com/shajapur-news/shajapur-family-submits-memorandum-youth-electrocuted-prt-21307609",
+   "title": "Shajapur News: खेत में करंट से युवक की मौत के मामले में परिजनों ने एसपी को सौंपा ज्ञापन",
+   "t": 1798217739000
+  },
+  {
+   "slug": "dewas-students-take-good-governance-pledge-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-students-take-good-governance-pledge-prt-21307619",
+   "title": "Dewas News: जिला स्तरीय कार्यशाला में विद्यार्थियों ने ली सुशासन की शपथ",
+   "t": 1798217730000
+  },
+  {
+   "slug": "indore-water-shortage-chambal-pond-dry-prt",
+   "url": "https://www.patrika.com/indore-news/indore-water-shortage-chambal-pond-dry-prt-21307629",
+   "title": "Indore News: तालाब सूखा, चंबल में पानी नहीं, पांच दिन में एक बार मिल रहा पानी",
+   "t": 1798217725000
+  },
+  {
+   "slug": "kotputli-kishangarh-greenfield-expressway-farmers-protest-suspended",
+   "url": "https://www.patrika.com/jaipur-news/kotputli-kishangarh-greenfield-expressway-farmers-protest-suspended-21312220",
+   "title": "कोटपूतली-किशनगढ़ ग्रीनफील्ड एक्सप्रेस-वे मामला: किसानों का आंदोलन स्थगित, मुख्यमंत्री से होगी वार्ता",
+   "t": 1798217697000
+  },
+  {
+   "slug": "lancet-report-unhealthy-diet-fruits-salt-whole-grains-health-risk",
+   "url": "https://www.patrika.com/health-news/lancet-report-unhealthy-diet-fruits-salt-whole-grains-health-risk-21312170",
+   "title": "सावधान! रोजाना खाने की ये गलतियां सेहत पर पड़ सकती हैं भारी, लैंसेट की रिपोर्ट में खुलासा",
+   "t": 1798217363000
+  },
+  {
+   "slug": "narendra-singh-tomar-development-event-food-chaos-nawali",
+   "url": "https://www.patrika.com/morena-news/narendra-singh-tomar-development-event-food-chaos-nawali-21312208",
+   "title": "मुरैना में मंच से विकास के बखान के बीच पूड़ी-सब्जी के लिए मची ‘लूट’, सांसद बोले- ये भिंड है, यहां लूटकर ही खाते हैं…",
+   "t": 1798217342000
+  },
+  {
+   "slug": "collectorate-theft-18-ac-copper-wires-stolen",
+   "url": "https://www.patrika.com/guna-news/collectorate-theft-18-ac-copper-wires-stolen-21312180",
+   "title": "गुना कलेक्ट्रेट में चोरी, 18 एसी के कॉपर वायर काट ले गए चोर",
+   "t": 1798216360000
+  },
+  {
+   "slug": "up-minister-ak-sharma-attacks-rahul-gandhi-indecent-language-lucknow",
+   "url": "https://www.patrika.com/lucknow-news/up-minister-ak-sharma-attacks-rahul-gandhi-indecent-language-lucknow-21312112",
+   "title": "‘भगवान पहले बुद्धि हर लेता है’: राहुल गांधी पर यूपी के मंत्री ए.के. शर्मा का तीखा हमला",
+   "t": 1798215950000
+  },
+  {
+   "slug": "dewas-woman-caught-stealing-gold-mangalsutra-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-woman-caught-stealing-gold-mangalsutra-prt-21307792",
+   "title": "Dewas News: भिक्षा मांगने के बहाने घर से मंगलसूत्र चुराने वाली महिला से डेढ़ लाख का सोना बरामद",
+   "t": 1798215888000
+  },
+  {
+   "slug": "dewas-awareness-needed-on-pocso-act-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-awareness-needed-on-pocso-act-prt-21307813",
+   "title": "Dewas News: पॉक्सो एक्ट के प्रावधानों के प्रति जागरूकता जरूरी: न्यायाधीश अमित निगम",
+   "t": 1798215880000
+  },
+  {
+   "slug": "sagar-handcarts-counter-seized-katra-bazaar-prt",
+   "url": "https://www.patrika.com/sagar-news/sagar-handcarts-counter-seized-katra-bazaar-prt-21307831",
+   "title": "Sagar News: कटरा बाजार से 3 हाथठेला, एक काउंटर जब्त",
+   "t": 1798215874000
+  },
+  {
+   "slug": "dewas-shrimad-bhagwat-katha-begins-kalash-yatra-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-shrimad-bhagwat-katha-begins-kalash-yatra-prt-21307840",
+   "title": "Dewas News: कलश यात्रा के साथ श्रीमद् भागवत कथा का शुभारंभ",
+   "t": 1798215862000
+  },
+  {
+   "slug": "dewas-students-show-talent-math-competitions-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-students-show-talent-math-competitions-prt-21307846",
+   "title": "Dewas News: गणितीय प्रतियोगिताओं में विद्यार्थियों ने दिखाई प्रतिभा",
+   "t": 1798215857000
+  },
+  {
+   "slug": "dewas-sonkatch-cleanliness-ranking-improves-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-sonkatch-cleanliness-ranking-improves-prt-21307851",
+   "title": "Dewas News: स्वच्छता की ओर बढ़ते कदम… 509वें स्थान से 12वें पायदान तक पहुंचा सोनकच्छ",
+   "t": 1798215852000
+  },
+  {
+   "slug": "dewas-mla-manoj-choudhary-hears-villagers-issues-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-mla-manoj-choudhary-hears-villagers-issues-prt-21307853",
+   "title": "Dewas News: विशेष जनसुनवाई में विधायक मनोज चौधरी ने सुनी ग्रामीणों की समस्याएं",
+   "t": 1798215842000
+  },
+  {
+   "slug": "dewas-seva-doot-campaign-public-dialogue-aim-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-seva-doot-campaign-public-dialogue-aim-prt-21307866",
+   "title": "Dewas News: सेवा दूत अभियान का उद्देश्य है जनता से संवाद स्थापित करना: आशीष शर्मा",
+   "t": 1798215837000
+  },
+  {
+   "slug": "ujjain-police-tracing-chinese-manja-online-network-prt",
+   "url": "https://www.patrika.com/ujjain-news/ujjain-police-tracing-chinese-manja-online-network-prt-21307873",
+   "title": "Ujjain News: चाइना डोर का ऑनलाइन नेटवर्क तलाश रही पुलिस, 30 से ज्यादा ठिकाने ट्रेस",
+   "t": 1798215830000
+  },
+  {
+   "slug": "sagar-dr-gaur-legacy-neglected-abroad-prt",
+   "url": "https://www.patrika.com/sagar-news/sagar-dr-gaur-legacy-neglected-abroad-prt-21307879",
+   "title": "Sagar News: विदेशों में डॉ. गौर की यादें बिखरीं, न सरकार ने खोजीं न विश्वविद्यालय ने सहेजीं धरोहरें",
+   "t": 1798215819000
+  },
+  {
+   "slug": "shajapur-chinese-manja-sale-despite-ban-prt",
+   "url": "https://www.patrika.com/shajapur-news/shajapur-chinese-manja-sale-despite-ban-prt-21307670",
+   "title": "Shajapur News: प्रतिबंध और जांच के बावजूद नहीं थमी चाइनीज मांझे की बिक्री, बाइक सवार का गला कटा",
+   "t": 1798215797000
+  },
+  {
+   "slug": "indore-human-life-given-for-good-deeds-prt",
+   "url": "https://www.patrika.com/indore-news/indore-human-life-given-for-good-deeds-prt-21307678",
+   "title": "Indore News: प्रभु ने हमें मनुष्य जन्म देकर श्रेष्ठ कर्मों को सम्पादित करने के लिए भेजा",
+   "t": 1798215788000
+  },
+  {
+   "slug": "rewa-honorary-degree-award-convocation-ceremony-prt",
+   "url": "https://www.patrika.com/rewa-news/rewa-honorary-degree-award-convocation-ceremony-prt-21307700",
+   "title": "Rewa News: दीक्षांत समारोह में दो विभूतियों को मिलेगी मानद उपाधि, राज्यपाल करेंगे सम्मानित",
+   "t": 1798215781000
+  },
+  {
+   "slug": "dewas-national-state-team-inspects-hospital-vaccination-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-national-state-team-inspects-hospital-vaccination-prt-21307723",
+   "title": "Dewas News: राष्ट्रीय एवं राज्य स्तरीय टीम ने किया बरोठा अस्पताल का दौरा, टीकाकरण व्यवस्था देखी",
+   "t": 1798215772000
+  },
+  {
+   "slug": "dewas-accurate-census-data-better-government-plans-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-accurate-census-data-better-government-plans-prt-21307727",
+   "title": "Dewas News: जनगणना के आंकड़े सही होंगे, तो शासन की योजनाएं भी सटीक बनेंगी",
+   "t": 1798215766000
+  },
+  {
+   "slug": "coimbatore-swathi-murder-case-boyfriend-sanjay-arrested-goa",
+   "url": "https://www.patrika.com/national-news/coimbatore-swathi-murder-case-boyfriend-sanjay-arrested-goa-21311956",
+   "title": "कोयंबटूर स्वाति हत्याकांड: झील में तलाशा जा रहा युवती का सिर, गोवा से गिरफ्तार बॉयफ्रेंड ने किए कई बड़े खुलासे",
+   "t": 1798215448000
+  },
+  {
+   "slug": "ratlam-news-the-distinction-between-maa-and-janani",
+   "url": "https://www.patrika.com/ratlam-news/ratlam-news-the-distinction-between-maa-and-janani-21312036",
+   "title": "Ratlam News: मां और जननी के बीच अंतर",
+   "t": 1798215399000
+  },
+  {
+   "slug": "success-story-mehuli-murao-merchant-navy-eto-maersk",
+   "url": "https://www.patrika.com/indore-news/success-story-mehuli-murao-merchant-navy-eto-maersk-21307739",
+   "title": "Indore Success Story: आसमान में उड़ने का सपना देखा, अब समंदर में जहाज की तकनीक संभालेंगी इंदौर की मेहुली",
+   "t": 1798215304000
+  },
+  {
+   "slug": "smriti-mandhana-5000-wt20i-runs-record-south-africa-women-series",
+   "url": "https://www.patrika.com/cricket-news/smriti-mandhana-5000-wt20i-runs-record-south-africa-women-series-21311925",
+   "title": "साउथ अफ्रीका के खिलाफ WT20I सीरीज में स्मृति मंधाना रचेंगी इतिहास? बस करना होगा ये काम",
+   "t": 1798214998000
+  },
+  {
+   "slug": "rajasthan-panchayat-election-deputy-pradhan-results-congress",
+   "url": "https://www.patrika.com/jaipur-news/rajasthan-panchayat-election-deputy-pradhan-results-congress-21311958",
+   "title": "Rajasthan: उप प्रधान चुनाव में कांग्रेस के 22 प्रत्याशी जीते, 21 पदों पर महिलाएं निर्वाचित",
+   "t": 1798214492000
+  },
+  {
+   "slug": "pm-modi-bjp-workers-new-voter-target-booth-outreach",
+   "url": "https://www.patrika.com/national-news/pm-modi-bjp-workers-new-voter-target-booth-outreach-21311903",
+   "title": "नए साल से BJP कार्यकर्ताओं का बढ़ गया काम, PM मोदी जीत के ‘मंत्र’ के साथ चुनावी राज्य के लिए दिया बड़ा टास्क",
+   "t": 1798214390000
+  },
+  {
+   "slug": "raisen-collector-administered-good-governance-oath-prt",
+   "url": "https://www.patrika.com/raisen-news/raisen-collector-administered-good-governance-oath-prt-21307888",
+   "title": "Raisen News: कलेक्टर सिसोनिया ने अधिकारियों-कर्मचारियों को दिलाई सुशासन की शपथ",
+   "t": 1798214335000
+  },
+  {
+   "slug": "dewas-mining-department-team-attacked-tractor-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-mining-department-team-attacked-tractor-prt-21307895",
+   "title": "Dewas News: खनिज विभाग की टीम पर ट्रैक्टर चढ़ाकर जानलेवा हमले का प्रयास, आरोपी गिरफ्तार",
+   "t": 1798214281000
+  },
+  {
+   "slug": "horticulture-in-750-hectares",
+   "url": "https://www.patrika.com/bikaner-news/horticulture-in-750-hectares-21312013",
+   "title": "पाले से बचाने को अनार के बगीचों पर सफेद चादर, 750 हेक्टेयर में बागवानी",
+   "t": 1798214275000
+  },
+  {
+   "slug": "dewas-contractor-fined-for-pole-installation-delay-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-contractor-fined-for-pole-installation-delay-prt-21307902",
+   "title": "Dewas News: एमजी रोड पर पोल लगाने में देरी पर ठेकेदार पर लगेगी पेनल्टी",
+   "t": 1798214275000
+  },
+  {
+   "slug": "raisen-bamboo-shortage-threatens-bangla-paan-cultivation-prt",
+   "url": "https://www.patrika.com/raisen-news/raisen-bamboo-shortage-threatens-bangla-paan-cultivation-prt-21307904",
+   "title": "Raisen News: बांस के अभाव में दम तोड़ रही देवरी की पहचान, संकट में मशहूर बांग्ला पान की खेती",
+   "t": 1798214269000
+  },
+  {
+   "slug": "raisen-highway-traffic-jam-heavy-vehicles-prt",
+   "url": "https://www.patrika.com/raisen-news/raisen-highway-traffic-jam-heavy-vehicles-prt-21307909",
+   "title": "Raisen News: भारी वाहनों के दबाव से हाइवे-18 पर रोज लग रहा जाम, राहगीर परेशान",
+   "t": 1798214257000
+  },
+  {
+   "slug": "dewas-bjp-leader-murder-water-dispute-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-bjp-leader-murder-water-dispute-prt-21307911",
+   "title": "Dewas News: नर्मदा के पानी को लेकर हुए विवाद में भाजपा मंडल उपाध्यक्ष की हत्या",
+   "t": 1798214247000
+  },
+  {
+   "slug": "raisen-pond-remains-neglected-despite-expenses-prt",
+   "url": "https://www.patrika.com/raisen-news/raisen-pond-remains-neglected-despite-expenses-prt-21307914",
+   "title": "Raisen News: 71 लाख खर्च के बाद भी बदहाल तालाब, सफाई के दावों पर उठे सवाल",
+   "t": 1798214223000
+  },
+  {
+   "slug": "raisen-swamitva-scheme-houses-excluded-issue-prt",
+   "url": "https://www.patrika.com/raisen-news/raisen-swamitva-scheme-houses-excluded-issue-prt-21307923",
+   "title": "Raisen News: स्वामित्व योजना से छूटे रातातलाई के 150 मकान, ग्रामीणों ने कलेक्टर के सामने उठाई आवाज",
+   "t": 1798214207000
+  },
+  {
+   "slug": "raisen-churches-lit-christmas-prayers-prt",
+   "url": "https://www.patrika.com/raisen-news/raisen-churches-lit-christmas-prayers-prt-21307937",
+   "title": "Raisen News: रोशनी से जगमगाए चर्च, रात में गूंजी प्रभु यीशु के जन्म की प्रार्थना",
+   "t": 1798214194000
+  },
+  {
+   "slug": "raisen-cloudy-weather-farmers-await-rain-prt",
+   "url": "https://www.patrika.com/raisen-news/raisen-cloudy-weather-farmers-await-rain-prt-21307945",
+   "title": "Raisen News: बादलों ने बदला मौसम का मिजाज, मावठे की आस में किसान",
+   "t": 1798214185000
+  },
+  {
+   "slug": "raisen-kaikeyi-trapped-manthara-ram-exile-dasharath-prt",
+   "url": "https://www.patrika.com/raisen-news/raisen-kaikeyi-trapped-manthara-ram-exile-dasharath-prt-21307956",
+   "title": "Raisen News: मंथरा की कूटनीति में फंसी कैकई, राम के वनवास पर टूट पड़े राजा दशरथ",
+   "t": 1798214178000
+  },
+  {
+   "slug": "dewas-grace-church-carol-songs-jesus-birth-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-grace-church-carol-songs-jesus-birth-prt-21307963",
+   "title": "Dewas News: द ग्रेस चर्च में गूंजे कैरोल गीत, सजी प्रभु यीशु के जन्म की झांकी",
+   "t": 1798214163000
+  },
+  {
+   "slug": "sagar-criminals-assault-fire-escape-car-prt",
+   "url": "https://www.patrika.com/sagar-news/sagar-criminals-assault-fire-escape-car-prt-21307979",
+   "title": "Sagar News: नाम पूछा, फिर बरसाईं लाठियां, कट्टे से फायर कर कार से भागे बदमाश",
+   "t": 1798214157000
+  },
+  {
+   "slug": "raisen-forest-guard-attacked-iron-rod-encroachment-prt",
+   "url": "https://www.patrika.com/raisen-news/raisen-forest-guard-attacked-iron-rod-encroachment-prt-21307985",
+   "title": "Raisen News: अतिक्रमण हटाने की रंजिश में वनरक्षक पर लोहे की रॉड से हमला",
+   "t": 1798214149000
+  },
+  {
+   "slug": "pakistan-cancels-al-jazeera-office-permits",
+   "url": "https://www.patrika.com/world-news/pakistan-cancels-al-jazeera-office-permits-21311959",
+   "title": "पाकिस्तान ने ‘अल जजीरा’ के ऑफिस पर लगाया ताला, आतंकी हमले की रिपोर्टिंग से नाराज होकर रद्द किए परमिट",
+   "t": 1798214029000
+  },
+  {
+   "slug": "sagar-locomotive-fault-detection-easier-maintenance-prt",
+   "url": "https://www.patrika.com/sagar-news/sagar-locomotive-fault-detection-easier-maintenance-prt-21307998",
+   "title": "Sagar News: अब लोकोमोटिव की खराबियों का पहले ही लगेगा पता, रखरखाव होगा आसान",
+   "t": 1798214022000
+  },
+  {
+   "slug": "rewa-swachh-survey-score-waste-separation-prt",
+   "url": "https://www.patrika.com/rewa-news/rewa-swachh-survey-score-waste-separation-prt-21308008",
+   "title": "Rewa News: स्वच्छ सर्वेक्षण में 93.5 प्रतिशत स्कोर, कचरा पृथक्करण में रीवा पिछड़ा",
+   "t": 1798213985000
+  },
+  {
+   "slug": "15-pg-seats-added-at-sp-medical-college",
+   "url": "https://www.patrika.com/bikaner-news/15-pg-seats-added-at-sp-medical-college-21311954",
+   "title": "एसपी मेडिकल कॉलेज में पीजी की 15 सीटें बढ़ीं, 18 करोड़ का बजट मिलेगा",
+   "t": 1798213982000
+  },
+  {
+   "slug": "sagar-christian-churches-different-beliefs-practices-prt",
+   "url": "https://www.patrika.com/sagar-news/sagar-christian-churches-different-beliefs-practices-prt-21308017",
+   "title": "Sagar News: शहर में ईसाई धर्म की तीन प्रमुख धाराओं के चर्च, मान्यताओं और पूजा पद्धति में है अंतर",
+   "t": 1798213975000
+  },
+  {
+   "slug": "dewas-children-win-silver-medal-rugby-pride-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-children-win-silver-medal-rugby-pride-prt-21308019",
+   "title": "Dewas News: देवास के बच्चों ने जीता रजत पदक, रग्बी में बढ़ाया जिले का गौरव",
+   "t": 1798213966000
+  },
+  {
+   "slug": "gwalior-champion-girls-transport-issues-wait-prt",
+   "url": "https://www.patrika.com/gwalior-news/gwalior-champion-girls-transport-issues-wait-prt-21308024",
+   "title": "Gwalior News: चैंपियन बेटियों को बस नसीब नहीं, टेंपों में बैठाया फिर उतारा, दो घंटे इंतजार",
+   "t": 1798213936000
+  },
+  {
+   "slug": "dewas-service-devotion-essential-divine-blessing-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-service-devotion-essential-divine-blessing-prt-21308033",
+   "title": "Dewas News: भगवान की कृपा प्राप्त करने के लिए सेवा और समर्पण आवश्यक- अरविंद महाराज",
+   "t": 1798213925000
+  },
+  {
+   "slug": "rewa-district-council-members-weakest-term-prt",
+   "url": "https://www.patrika.com/rewa-news/rewa-district-council-members-weakest-term-prt-21308038",
+   "title": "Rewa News: जिला पंचायत सदस्यों ने वर्तमान कार्यकाल को सबसे कमजोर बताया",
+   "t": 1798213901000
+  },
+  {
+   "slug": "shajapur-vaishya-community-social-welfare-role-prt",
+   "url": "https://www.patrika.com/shajapur-news/shajapur-vaishya-community-social-welfare-role-prt-21308040",
+   "title": "Shajapur News: वैश्य समाज लोकहित के कार्यों में निभाता है सक्रिय भूमिका : एसपी",
+   "t": 1798213878000
+  },
+  {
+   "slug": "shajapur-bjp-workers-active-sevadut-campaign-prt",
+   "url": "https://www.patrika.com/shajapur-news/shajapur-bjp-workers-active-sevadut-campaign-prt-21308043",
+   "title": "Shajapur News: सेवा कार्यों से लेकर जनसुनवाई तक, सेवादूत अभियान में दिनभर सक्रिय रहे भाजपाई",
+   "t": 1798213866000
+  },
+  {
+   "slug": "akhilesh-yadav-gujarat-visit-sp-will-defeat-bjp-in-up-with-pda-strategy",
+   "url": "https://www.patrika.com/lucknow-news/akhilesh-yadav-gujarat-visit-sp-will-defeat-bjp-in-up-with-pda-strategy-21311941",
+   "title": "‘यूपी और गुजरात दोनों जगह भाजपा को सत्ता से हटाने का लक्ष्य’, अखिलेश यादव बोले- पीडीए का संदेश लेकर आया हूं",
+   "t": 1798213865000
+  },
+  {
+   "slug": "dewas-giving-time-sign-good-citizen-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-giving-time-sign-good-citizen-prt-21308046",
+   "title": "Dewas News: समाज और राष्ट्र के लिए समय देना ही अच्छे नागरिक की पहचान: प्राचार्य",
+   "t": 1798213850000
+  },
+  {
+   "slug": "dewas-wrong-side-drivers-awareness-campaign-prt",
+   "url": "https://www.patrika.com/dewas-news/dewas-wrong-side-drivers-awareness-campaign-prt-21308049",
+   "title": "Dewas News: सड़क सुरक्षा जागरूकता अभियान, नागरिकों को यातायात नियमों के प्रति जागरूक किया",
+   "t": 1798213843000
+  },
+  {
+   "slug": "punjab-congress-first-candidate-list-51-candidates-2027",
+   "url": "https://www.patrika.com/national-news/punjab-congress-first-candidate-list-51-candidates-2027-21311935",
+   "title": "पंजाब चुनाव के लिए कांग्रेस की पहली लिस्ट जारी, 51 उम्मीदवारों का ऐलान, प्रताप सिंह बाजवा को कादियां से टिकट",
+   "t": 1798213518000
+  },
+  {
+   "slug": "cm-mohan-yadav-calls-rahul-gandhi-naadan-mughal-himanta-new-mughals",
+   "url": "https://www.patrika.com/neemuch-news/cm-mohan-yadav-calls-rahul-gandhi-naadan-mughal-himanta-new-mughals-21311915",
+   "title": "सीएम मोहन यादव ने राहुल गांधी को बताया ‘नादान मुगल’, हिमंता बिस्वा बोले-नए मुगलों को भी करेंगे पराजित",
+   "t": 1798213489000
+  },
+  {
+   "slug": "anand-mohan-surrender-saharsa-jail-g-krishnaiah-case",
+   "url": "https://www.patrika.com/national-news/anand-mohan-surrender-saharsa-jail-g-krishnaiah-case-21311836",
+   "title": "आनंद मोहन कल करेंगे सरेंडर, भावुक होकर बोले- मैं हार जाऊंगा, लेकिन मेरे जैसा दूसरा कोई पैदा नहीं होगा",
+   "t": 1798213225000
+  },
+  {
+   "slug": "rahul-gandhi-gaddar-remark-akhilesh-yadav-advice-bjp-attacks-congress-defends",
+   "url": "https://www.patrika.com/lucknow-news/rahul-gandhi-gaddar-remark-akhilesh-yadav-advice-bjp-attacks-congress-defends-21311884",
+   "title": "राहुल के ‘गद्दार’ बयान पर घमासान, अखिलेश की नसीहत पर भाजपा हमलावर",
+   "t": 1798213116000
+  },
+  {
+   "slug": "conclusion-of-the-bjp-sevadoot-campaign",
+   "url": "https://www.patrika.com/ratlam-news/conclusion-of-the-bjp-sevadoot-campaign-21311854",
+   "title": "अटल जी ने राष्ट्रभावना की सोच के साथ भाजपा को नई दिशा दी",
+   "t": 1798213114000
+  },
+  {
+   "slug": "shajapur-woman-poisoned-after-brother-dispute-serious-prt",
+   "url": "https://www.patrika.com/shajapur-news/shajapur-woman-poisoned-after-brother-dispute-serious-prt-21308055",
+   "title": "Shajapur News: भाई से विवाद के बाद महिला ने जहरीला पदार्थ खाया, हालत गंभीर",
+   "t": 1798213001000
+  },
+  {
+   "slug": "story-on-the-textbooks-of-the-rajasthan-board-of-secondary-education",
+   "url": "https://www.patrika.com/jodhpur-news/story-on-the-textbooks-of-the-rajasthan-board-of-secondary-education-21311851",
+   "title": "निगहबान : शिक्षा से खिलवाड़ आखिर कब तक?",
+   "t": 1798212127000
+  },
+  {
+   "slug": "raj-thackeray-visits-shivaji-park-after-amit-satam-challenge",
+   "url": "https://www.patrika.com/mumbai-news/raj-thackeray-visits-shivaji-park-after-amit-satam-challenge-21311781",
+   "title": "Raj Thackeray: अमित साटम की चुनौती के बाद शिवाजी पार्क पहुंचे राज ठाकरे, पुणे से लौटते ही लगाया चक्कर",
+   "t": 1798211605000
+  },
+  {
+   "slug": "14-people-injured-in-thar-scorpio-accident",
+   "url": "https://www.patrika.com/janjgir-champa-news/14-people-injured-in-thar-scorpio-accident-21311724",
+   "title": "Huge Road Accident: जांजगीर में थार और स्कॉर्पियो की आमने-सामने भिड़ंत, नाबालिग समेत 14 घायल, 12 रायगढ़ रेफर",
+   "t": 1798211468000
+  },
+  {
+   "slug": "bjp-leader-attacks-elected-bjp-representative-at-blanket-distribution-ceremony",
+   "url": "https://www.patrika.com/unnao-news/bjp-leader-attacks-elected-bjp-representative-at-blanket-distribution-ceremony-21311612",
+   "title": "उन्नाव में बीजेपी नगर पालिका अध्यक्षा के पति ने सदर विधायक का नाम लिए बिना कहा- भगवान के नाम पर वोट मांगा जा रहा",
+   "t": 1798211431000
+  },
+  {
+   "slug": "shafali-verma-9-runs-away-from-1000-wt20i-runs-in-2026-vs-south-africa",
+   "url": "https://www.patrika.com/cricket-news/shafali-verma-9-runs-away-from-1000-wt20i-runs-in-2026-vs-south-africa-21311758",
+   "title": "साउथ अफ्रीका के खिलाफ 9 रन बनाते ही शेफाली वर्मा करेंगी बड़ा कारनामा, बन जाएंगी पहली महिला खिलाड़ी",
+   "t": 1798211119000
+  },
   {
    "slug": "kharge-attacks-bjp-rss-reservation-constitutional-right",
    "url": "https://www.patrika.com/national-news/kharge-attacks-bjp-rss-reservation-constitutional-right-21311748",
@@ -11,7 +569,7 @@
   {
    "slug": "jaipur-chaumun-bus-car-accident-fire-deaths",
    "url": "https://www.patrika.com/jaipur-news/jaipur-chaumun-bus-car-accident-fire-deaths-21311773",
-   "title": "जयपुर के चौमूं में बड़ा हादसा: रोडवेज बस बनी आग का गोला, 3-4 लोगों के जिंदा जलने की आशंका",
+   "title": "जयपुर के चौमूं में बड़ा हादसा: रोडवेज बस और कार बनी आग का गोला, 4 लोगों की मौत,  दो महिलाएं व मासूम जिंदा जले",
    "t": 1798210814000
   },
   {
@@ -125,7 +683,7 @@
   {
    "slug": "indian-railways-cancelled-trains-list-26-december-2026",
    "url": "https://www.patrika.com/national-news/indian-railways-cancelled-trains-list-26-december-2026-21311659",
-   "title": "कोहरा और मरम्मत का डबल असर: 26 दिसंबर को कई ट्रेनें रद्द, सफर से पहले देखें लिस्ट",
+   "title": "Train Cancelled Today 26 Dec 2026: कोहरा और मरम्मत का डबल असर: 22 ट्रेनें रद्द, सफर से पहले देखें लिस्ट",
    "t": 1798209227000
   },
   {
@@ -383,7 +941,7 @@
   {
    "slug": "meghalaya-thangsko-illegal-coal-mine-explosion-workers-feared-trapped",
    "url": "https://www.patrika.com/national-news/meghalaya-thangsko-illegal-coal-mine-explosion-workers-feared-trapped-21311100",
-   "title": "आसनसोल के बाद अब मेघालय की अवैध कोयला खदान में विस्फोट की खबर, कई मजदूरों के फंसे होने की आशंका",
+   "title": "आसनसोल के बाद अब मेघालय की अवैध कोयला खदान में विस्फोट, 8 मजदूरों की मौत, कई के फंसे होने की आशंका",
    "t": 1798200252000
   },
   {
@@ -853,1962 +1411,6 @@
    "url": "https://www.patrika.com/jaipur-news/rajasthan-roadways-511-new-buses-cm-bhajan-lal-sharma-inauguration-ac-sleeper-bus-21310116",
    "title": "राजस्थान में अब सफर होगा आसान, रोडवेज को मिली 511 नई बसों की सौगात, तीन साल में बेड़े में जुड़ीं 2 हजार बसें",
    "t": 1798189227000
-  },
-  {
-   "slug": "drdo-heauv-deep-dive-trials-arabian-sea",
-   "url": "https://www.patrika.com/national-news/drdo-heauv-deep-dive-trials-arabian-sea-21310086",
-   "title": "समंदर की गहराई में भारत की नई ताकत, DRDO के अंडरवॉटर व्हीकल का परीक्षण सफल",
-   "t": 1798188551000
-  },
-  {
-   "slug": "gorakhpur-gorkha-war-memorial-modern-museum-7d-theatre",
-   "url": "https://www.patrika.com/lucknow-news/gorakhpur-gorkha-war-memorial-modern-museum-7d-theatre-21309928",
-   "title": "UP Tourism: अब पर्दे पर जीवंत होगी गोरखा वीरों की कहानी, गोरखपुर में बनेगा आधुनिक संग्रहालय",
-   "t": 1798188513000
-  },
-  {
-   "slug": "jalaun-road-accident-2-death",
-   "url": "https://www.patrika.com/jalaun-news/jalaun-road-accident-2-death-21310048",
-   "title": "जालौन में भीषण सड़क हादसा: दो बाइकों की आमने-सामने टक्कर, मासूम समेत 2 की मौत",
-   "t": 1798188423000
-  },
-  {
-   "slug": "mumbai-thane-metro-line-4-first-train-32-stations-39-driverless-trains",
-   "url": "https://www.patrika.com/mumbai-news/mumbai-thane-metro-line-4-first-train-32-stations-39-driverless-trains-21310049",
-   "title": "मुंबई-ठाणे मेट्रो लाइन-4 की पहली ट्रेन रवाना: 35 KM का रूट, 32 स्टेशन; 39 ड्राइवरलेस ट्रेनें बनेंगी",
-   "t": 1798188329000
-  },
-  {
-   "slug": "who-is-namrita-malla-dance-video-viral-with-govinda-know-all-details-here-about-bhojpuri-actress",
-   "url": "https://www.patrika.com/bhojpuri-cinema-news/who-is-namrita-malla-dance-video-viral-with-govinda-know-all-details-here-about-bhojpuri-actress-21309837",
-   "title": "कौन हैं नम्रता मल्ला? भोजपुरी अभिनेत्री के गोविंदा संग डांस वीडियो ने मचाया धमाल, इंटरनेट पर छाईं",
-   "t": 1798187823000
-  },
-  {
-   "slug": "rajasthan-jhunjhunu-narhad-dargah-fire-10-to-12-shops-gutted-loss-worth-lakhs",
-   "url": "https://www.patrika.com/jhunjhunu-news/rajasthan-jhunjhunu-narhad-dargah-fire-10-to-12-shops-gutted-loss-worth-lakhs-21310016",
-   "title": "झुंझुनूं में 10 से 12 दुकानें जलकर राख, मची अफरा-तफरी, तीन स्थानों से पहुंची दमकलें",
-   "t": 1798187563000
-  },
-  {
-   "slug": "op-rajbhar-targets-akhilesh-yadav-over-gaddar-remark-sp-congress-alliance",
-   "url": "https://www.patrika.com/lucknow-news/op-rajbhar-targets-akhilesh-yadav-over-gaddar-remark-sp-congress-alliance-21309915",
-   "title": "‘गद्दारों की लिस्ट में अगला नंबर आपका’, ओपी राजभर ने अखिलेश को दी नसीहत, बोले- अब सचेत हो जाइए",
-   "t": 1798187332000
-  },
-  {
-   "slug": "pm-surya-ghar-yojana-portal-closed-new-applications-stopped",
-   "url": "https://www.patrika.com/rajnandgaon-news/pm-surya-ghar-yojana-portal-closed-new-applications-stopped-21309696",
-   "title": "PM Surya Ghar Yojana: पीएम सूर्यघर योजना का पोर्टल बंद! नए आवेदन पर लगी रोक, जानें वजह",
-   "t": 1798187271000
-  },
-  {
-   "slug": "sanjay-nirupam-calls-raj-thackeray-the-new-lawrence-bishnoi",
-   "url": "https://www.patrika.com/mumbai-news/sanjay-nirupam-calls-raj-thackeray-the-new-lawrence-bishnoi-21309943",
-   "title": "भाजपा विधायक के कार्यालय पर पत्थरबाजी से भड़के संजय निरुपम, राज ठाकरे से पूछा- क्या आप नए ‘लॉरेंस बिश्नोई’ हैं?",
-   "t": 1798186951000
-  },
-  {
-   "slug": "lucknow-gomti-nagar-fortuner-accident-divider-breaking-car-flips",
-   "url": "https://www.patrika.com/lucknow-news/lucknow-gomti-nagar-fortuner-accident-divider-breaking-car-flips-21309748",
-   "title": "UP Road Accident: 300 मीटर तक डिवाइडर तोड़ती चली गई फॉर्च्यूनर, फिर हवा में पलटी कार; गोमती नगर में मचा हड़कंप",
-   "t": 1798186761000
-  },
-  {
-   "slug": "ind-vs-pak-odi-matches-full-schedule-for-2027-from-asia-cup-to-world-cup-know-details",
-   "url": "https://www.patrika.com/cricket-news/ind-vs-pak-odi-matches-full-schedule-for-2027-from-asia-cup-to-world-cup-know-details-21309686",
-   "title": "IND vs PAK in 2027: 6 बार भारत-पाकिस्तान की हो सकती है टक्कर, जानें वनडे मुकाबलों का पूरा शेड्यूल",
-   "t": 1798186371000
-  },
-  {
-   "slug": "cm-sai-statement-assembly-vandalism-adivasi-demands",
-   "url": "https://www.patrika.com/raipur-news/cm-sai-statement-assembly-vandalism-adivasi-demands-21309873",
-   "title": "‘कांग्रेस के पास अराजकता फैलाने के अलावा कुछ नहीं बचा’, विधानसभा हंगामे पर बरसे CM साय",
-   "t": 1798186203000
-  },
-  {
-   "slug": "delhi-madhu-vihar-11th-class-student-saksham-murder-thar-car",
-   "url": "https://www.patrika.com/new-delhi-news/delhi-madhu-vihar-11th-class-student-saksham-murder-thar-car-21309840",
-   "title": "GPS लोकेशन से थार तक पहुंची पुलिस, दिल्ली के मधु विहार में 11वीं के छात्र की हत्या मामले में बड़ा खुलासा",
-   "t": 1798185996000
-  },
-  {
-   "slug": "hathras-pravin-togadia-hindu-pariwar-shastra-teen-bachche-nara",
-   "url": "https://www.patrika.com/hathras-news/hathras-pravin-togadia-hindu-pariwar-shastra-teen-bachche-nara-21309854",
-   "title": "हाथरस में बोले प्रवीण तोगड़िया-जातिगत भेदभाव भूल एकजुट हों हिंदू,  तीन बच्चे-हिंदू सच्चे का दिया नारा",
-   "t": 1798185958000
-  },
-  {
-   "slug": "munabao-railway-station-electrification-complete-electric-train-pakistan-border-2027",
-   "url": "https://www.patrika.com/barmer-news/munabao-railway-station-electrification-complete-electric-train-pakistan-border-2027-21309846",
-   "title": "अब पाकिस्तान सीमा पर दौड़ेगी इलेक्ट्रिक ट्रेन, मुनाबाव तक पहुंची इलेक्ट्रिक लाइन; जानें कब से दौड़ेगी ट्रेन",
-   "t": 1798185958000
-  },
-  {
-   "slug": "shah-rukh-khan-king-durga-puja-fight-scene-social-media-users-reactions",
-   "url": "https://www.patrika.com/bollywood-news/shah-rukh-khan-king-durga-puja-fight-scene-social-media-users-reactions-21309614",
-   "title": "शाहरुख खान की ‘किंग’ के दुर्गा पूजा फाइट सीक्वंस वाले सीन पर हुआ विवाद, लोगों ने बताया- संस्कृति पर हमला",
-   "t": 1798185924000
-  },
-  {
-   "slug": "sanjay-nishad-statement-on-nishad-community-reservation",
-   "url": "https://www.patrika.com/lucknow-news/sanjay-nishad-statement-on-nishad-community-reservation-21309679",
-   "title": "आरक्षण विवाद पर संजय निषाद बोले- 5 साल तक सड़क से सदन तक आवाज उठाई, अब मंडल स्तर पर बताएंगे सच्चाई",
-   "t": 1798185735000
-  },
-  {
-   "slug": "pravin-togadia-latest-statement-give-three-children-slogan",
-   "url": "https://www.patrika.com/lucknow-news/pravin-togadia-latest-statement-give-three-children-slogan-21309826",
-   "title": "‘तीन बच्चे-हिंदू सच्चे’, प्रवीण तोगड़िया ने दिया नारा; बोले- हर हिंदू परिवार आत्मरक्षा की ट्रेनिंग ले",
-   "t": 1798185622000
-  },
-  {
-   "slug": "bilawal-bhutto-operation-sindoor-pakistan-terrorism-warning",
-   "url": "https://www.patrika.com/world-news/bilawal-bhutto-operation-sindoor-pakistan-terrorism-warning-21309834",
-   "title": "ऑपरेशन सिंदूर की बात करते हुए बिलावल भुट्टो ने कहा- 2007 जैसे हालात की ओर पाकिस्तान",
-   "t": 1798185517000
-  },
-  {
-   "slug": "maihar-school-bus-accident-overturns-children-injured-picnic-trip-nh30",
-   "url": "https://www.patrika.com/satna-news/maihar-school-bus-accident-overturns-children-injured-picnic-trip-nh30-21309829",
-   "title": "मैहर में बड़ा हादसा: पिकनिक मनाने निकले स्कूली बच्चों से भरी पस पलटी, मची चीख-पुकार",
-   "t": 1798185515000
-  },
-  {
-   "slug": "bjp-leader-shahnawaz-hussain-says-akhilesh-yadav-shown-congress-mirror",
-   "url": "https://www.patrika.com/national-news/bjp-leader-shahnawaz-hussain-says-akhilesh-yadav-shown-congress-mirror-21309723",
-   "title": "‘अखिलेश यादव ने कांग्रेस को दिखाया आईना’, गद्दार शब्द के इस्तेमाल पर छिड़े विवाद पर बीजेपी ने साधा निशाना",
-   "t": 1798185341000
-  },
-  {
-   "slug": "kanyakumari-man-beheaded-murder-tamil-nadu-six-attackers",
-   "url": "https://www.patrika.com/national-news/kanyakumari-man-beheaded-murder-tamil-nadu-six-attackers-21309795",
-   "title": "कमल के फूल गिन रहा था शख्स, तभी 6 लोग पहुंचे; हंसिए से काट दिया सिर",
-   "t": 1798185140000
-  },
-  {
-   "slug": "malaika-arora-christmas-eve-video-paparazzi-privacy-debate",
-   "url": "https://www.patrika.com/entertainment-news/malaika-arora-christmas-eve-video-paparazzi-privacy-debate-21309765",
-   "title": "क्रिसमस ईव पर मलाइका अरोड़ा हुईं Oops Moment का शिकार? वीडियो पर छिड़ी बहस, फैंस बोले- प्राइवेसी जरूरी है",
-   "t": 1798185023000
-  },
-  {
-   "slug": "cg-nikay-chunav-result-2026-13-nikayon-election-analysis",
-   "url": "https://www.patrika.com/raipur-news/cg-nikay-chunav-result-2026-13-nikayon-election-analysis-21309737",
-   "title": "CG Nikay Chunav Result 2026: कहीं BJP आगे तो कहीं कांग्रेस का पलड़ा भारी, 13 निकायों में सामने आया चुनावी आकलन",
-   "t": 1798185016000
-  },
-  {
-   "slug": "bjp-jan-ashirwad-yatra-yogi-ayodhya-fadnavis-kashi-up-election",
-   "url": "https://www.patrika.com/ayodhya-news/bjp-jan-ashirwad-yatra-yogi-ayodhya-fadnavis-kashi-up-election-21309794",
-   "title": "यूपी चुनाव से पहले भाजपा का अभियान, अयोध्या से सीएम योगी ने शुरू की जन आशीर्वाद यात्रा; 13 दिन में 170 सीटों तक पहुंचेगी",
-   "t": 1798184926000
-  },
-  {
-   "slug": "ujjain-seva-doot-campaign-ward-meetings-prt",
-   "url": "https://www.patrika.com/ujjain-news/ujjain-seva-doot-campaign-ward-meetings-prt-21308201",
-   "title": "Ujjain News: ‘सेवा दूत अभियान’ के तहत दक्षिण के सभी वार्डों की बैठक",
-   "t": 1798184907000
-  },
-  {
-   "slug": "protocol-based-darshan-at-mahakal-temple-will-remain-suspended-until-5-january",
-   "url": "https://www.patrika.com/ujjain-news/protocol-based-darshan-at-mahakal-temple-will-remain-suspended-until-5-january-21308199",
-   "title": "महाकाल मंदिर में 5 जनवरी तक बंद रहेंगे प्रोटोकॉल से दर्शन, श्रद्धालुओं के लिए नई व्यवस्था शुरू",
-   "t": 1798184773000
-  },
-  {
-   "slug": "bastar-police-crime-statistics-pending-cases-year-end-review",
-   "url": "https://www.patrika.com/jagdalpur-news/bastar-police-crime-statistics-pending-cases-year-end-review-21307692",
-   "title": "क्या साल के अंत में कम हो जाएंगे अपराध के आंकड़े? बस्तर पुलिस की कार्यप्रणाली चर्चा में, जानें वजह",
-   "t": 1798184710000
-  },
-  {
-   "slug": "lucknow-hazratganj-up-government-hoarding-yogi-modi-bulldozer-politics",
-   "url": "https://www.patrika.com/lucknow-news/lucknow-hazratganj-up-government-hoarding-yogi-modi-bulldozer-politics-21309566",
-   "title": "UP Politics: हजरतगंज में लगी यूपी सरकार की होर्डिंग, माफिया से बुलडोजर तक दिखाई 2017 के बाद की तस्वीर",
-   "t": 1798184708000
-  },
-  {
-   "slug": "rishikesh-karnaprayag-rail-project-37119-crore-28-tunnels-trial-2027-train-service-2029",
-   "url": "https://www.patrika.com/jaipur-news/rishikesh-karnaprayag-rail-project-37119-crore-28-tunnels-trial-2027-train-service-2029-21309762",
-   "title": "100 साल पुराना सपना होगा पूरा, उत्तराखंड में पहाड़ों के बीच दौड़ेगी ट्रेन; 125 किमी का सफर अब सिर्फ 2 घंटे में",
-   "t": 1798184691000
-  },
-  {
-   "slug": "24-22-18-carat-gold-rate-at-tanishq-joyalukkas-kalyan-jewellers-and-malabar-gold",
-   "url": "https://www.patrika.com/business-news/24-22-18-carat-gold-rate-at-tanishq-joyalukkas-kalyan-jewellers-and-malabar-gold-21309638",
-   "title": "Gold Rate Today: क्रिसमस पर खरीदने जा रहे जूलरी? जानिए तनिष्क और कल्याण ज्वैलर्स किस भाव बेच रहे 24, 22, 18 कैरेट गोल्ड",
-   "t": 1798184283000
-  },
-  {
-   "slug": "jan-ashirvad-yatra-bjp-varanasi-devendra-fadnavis-up-politics-2027",
-   "url": "https://www.patrika.com/varanasi-news/jan-ashirvad-yatra-bjp-varanasi-devendra-fadnavis-up-politics-2027-21308654",
-   "title": "महाराष्ट्र सीएम व केशव मौर्या समेत काशी में दिग्गजों का जमावड़ा, ‘सुशासन दिवस’ पर निकली ‘जन आशीर्वाद यात्रा’, जानें क्या है राजनीतिक मायने",
-   "t": 1798183868000
-  },
-  {
-   "slug": "nagda-minor-photo-viral-accused-arrested",
-   "url": "https://www.patrika.com/nagda-news/nagda-minor-photo-viral-accused-arrested-21306225",
-   "title": "नागदा में नाबालिग के फोटो इंस्टाग्राम पर वायरल करने वाला आरोपी गिरफ्तार, पॉक्सो एक्ट में केस दर्ज",
-   "t": 1798183782000
-  },
-  {
-   "slug": "dhruv-rathee-dig-bigg-boss-20-winner-yung-dsa-and-reality-show-said-dimag-mein-gobar-bharne-jaise-hai",
-   "url": "https://www.patrika.com/entertainment-news/dhruv-rathee-dig-bigg-boss-20-winner-yung-dsa-and-reality-show-said-dimag-mein-gobar-bharne-jaise-hai-21309473",
-   "title": "“दिमाग में गोबर भरने जैसा”, बिग बॉस 20 के विजेता पर उठे सवालों के बीच ध्रुव राठी ने कसा तंज, वीडियो किया शेयर",
-   "t": 1798183614000
-  },
-  {
-   "slug": "gauri-khan-torii-restaurant-reopens-after-fda-reinspection",
-   "url": "https://www.patrika.com/entertainment-news/gauri-khan-torii-restaurant-reopens-after-fda-reinspection-21309417",
-   "title": "दो हफ्ते तक बंद रहा गौरी खान का ‘TORII’ रेस्टोरेंट फिर खुला, मालिक ने FDA के आरोपों पर दिया करारा जवाब",
-   "t": 1798183596000
-  },
-  {
-   "slug": "tarique-rahman-india-visit-january-bnp-rally-ganges-water-treaty",
-   "url": "https://www.patrika.com/world-news/tarique-rahman-india-visit-january-bnp-rally-ganges-water-treaty-21309533",
-   "title": "Tarique Rahman India Visit: जनवरी में भारत आ सकते हैं तारिक रहमान, 14 से 21 तारीख के बीच दौरे पर विचार; ढाका में BNP का शक्ति प्रदर्शन",
-   "t": 1798183548000
-  },
-  {
-   "slug": "sagar-youth-dies-in-container-collision-prt",
-   "url": "https://www.patrika.com/sagar-news/sagar-youth-dies-in-container-collision-prt-21308174",
-   "title": "Sagar News: कंटेनर की टक्कर से युवक की मौत, परिवार में मातम",
-   "t": 1798183381000
-  },
-  {
-   "slug": "bhilai-election-voting-irregularities-8-employees-suspended",
-   "url": "https://www.patrika.com/bhilai-news/bhilai-election-voting-irregularities-8-employees-suspended-21309449",
-   "title": "वोटिंग में बड़ी गड़बड़ी! भिलाई के दो बूथों का मतदान रद्द, 8 कर्मचारियों पर गिरी निलंबन की गाज",
-   "t": 1798183262000
-  },
-  {
-   "slug": "bhilai-municipal-election-12-wards-mayor-seat-equation",
-   "url": "https://www.patrika.com/bhilai-news/bhilai-municipal-election-12-wards-mayor-seat-equation-21309277",
-   "title": "भिलाई में 12 वार्डों में कांटे की टक्कर, यहीं से तय होगा महापौर की कुर्सी का रास्ता; समझें पूरा गणित",
-   "t": 1798183232000
-  },
-  {
-   "slug": "china-accuses-us-of-weaponising-trade-as-donald-trump-to-sign-ai-chip-export-bill",
-   "url": "https://www.patrika.com/world-news/china-accuses-us-of-weaponising-trade-as-donald-trump-to-sign-ai-chip-export-bill-21309456",
-   "title": "चीन ने अमेरिका पर व्यापार को ‘हथियार’ की तरह इस्तेमाल करने का आरोप लगाया, जानिए AI चिप एक्सपोर्ट बिल से कितना होगा नुकसान",
-   "t": 1798183125000
-  },
-  {
-   "slug": "cm-kamal-yojana-first-installment-10000-rupees-not-received-check-verification-and-payment-status",
-   "url": "https://www.patrika.com/lucknow-news/cm-kamal-yojana-first-installment-10000-rupees-not-received-check-verification-and-payment-status-21309360",
-   "title": "यूपी में CM कमल योजना की 10 हजार की किस्त का इंतजार: 24 दिसंबर को 10 लाख महिलाओं को मिले पैसे, बाकी का सत्यापन जारी",
-   "t": 1798182599000
-  },
-  {
-   "slug": "akhilesh-yadav-krishna-sarathi-statement-gujarat-rahul-gandhi-gaddar-row",
-   "url": "https://www.patrika.com/lucknow-news/akhilesh-yadav-krishna-sarathi-statement-gujarat-rahul-gandhi-gaddar-row-21309521",
-   "title": "‘मित्र वही है जो कमी बता दे’, अखिलेश यादव ने गुजरात से दिया संदेश",
-   "t": 1798182378000
-  },
-  {
-   "slug": "delhi-17-year-old-student-murder-thar-gps-location",
-   "url": "https://www.patrika.com/new-delhi-news/delhi-17-year-old-student-murder-thar-gps-location-21309553",
-   "title": "दोस्तों के साथ निकला, फोन हुआ स्विच ऑफ; थार की लोकेशन से दिल्ली में मिला 17 साल के छात्र का शव",
-   "t": 1798182346000
-  },
-  {
-   "slug": "bjp-mns-dispute-sandeep-deshpande-corruption-allegations",
-   "url": "https://www.patrika.com/mumbai-news/bjp-mns-dispute-sandeep-deshpande-corruption-allegations-21309487",
-   "title": "BJP-MNS विवाद: मनसे-बीजेपी के बीच टकराव बढ़ा, संदीप देशपांडे ने भ्रष्टाचार का आरोप लगाकर किए बड़े दावे",
-   "t": 1798182126000
-  },
-  {
-   "slug": "rahul-gandhi-gaddar-statement-sp-leaders-reaction",
-   "url": "https://www.patrika.com/lucknow-news/rahul-gandhi-gaddar-statement-sp-leaders-reaction-21309349",
-   "title": "‘BJP से मुकाबला करना हो तो सभी को एकजुट रहना पड़ेगा’, राहुल गांधी की ‘गद्दार’ वाली टिप्पणी पर क्या बोले फखरूल हसन चांद",
-   "t": 1798182090000
-  },
-  {
-   "slug": "naresh-meena-surrenders-in-baran-after-50-days-nahargarh-forest-office-vandalism-case",
-   "url": "https://www.patrika.com/baran-news/naresh-meena-surrenders-in-baran-after-50-days-nahargarh-forest-office-vandalism-case-21309382",
-   "title": "Naresh Meena Arrest: नरेश मीणा की गिरफ्तारी के बाद थाने के बाहर हंगामा, धरने पर बैठे बसपा के नवनिर्वाचित प्रधान",
-   "t": 1798181912000
-  },
-  {
-   "slug": "mahadev-satta-anil-agarwal",
-   "url": "https://www.patrika.com/raipur-news/mahadev-satta-anil-agarwal-21309337",
-   "title": "महादेव सट्टा केस में बड़ा खुलासा! दुबई से भारत पहुंचा अनिल अग्रवाल, रायपुर की CBI कोर्ट में होगी पेशी",
-   "t": 1798181675000
-  },
-  {
-   "slug": "mc-stan-bigg-boss-16-trophy-controversy-toilet-to-carter-road-child-viral-photo-yung-dsa-reaction",
-   "url": "https://www.patrika.com/entertainment-news/mc-stan-bigg-boss-16-trophy-controversy-toilet-to-carter-road-child-viral-photo-yung-dsa-reaction-21309246",
-   "title": "पहले टॉयलेट में बहाई, फिर सड़क पर फेंकी, MC Stan कर रहे बिग बॉस की ट्रॉफी का ड्रामा? लोगों ने उठाए सवाल",
-   "t": 1798181526000
-  },
-  {
-   "slug": "rajsamand-chemical-tanker-accident-fire",
-   "url": "https://www.patrika.com/rajsamand-news/rajsamand-chemical-tanker-accident-fire-21309426",
-   "title": "राजसमंद में केमिकल से भरा टैंकर पुलिया पर पलटा, भीषण आग से मचा हड़कंप; आसमान में छाया काले धुएं का गुबार",
-   "t": 1798181468000
-  },
-  {
-   "slug": "lucknow-kathauta-lake-cleaning-no-tender-no-records-nagar-nigam",
-   "url": "https://www.patrika.com/lucknow-news/lucknow-kathauta-lake-cleaning-no-tender-no-records-nagar-nigam-21309027",
-   "title": "Lucknow News: कठौता झील में मिट्टी की खुदाई जारी, टेंडर और ठेकेदार की जानकारी पर नगर निगम मौन",
-   "t": 1798181009000
-  },
-  {
-   "slug": "maldives-restricts-public-christmas-celebrations-islamic-ministry",
-   "url": "https://www.patrika.com/world-news/maldives-restricts-public-christmas-celebrations-islamic-ministry-21309275",
-   "title": "मालदीव में क्रिसमस मनाने पर सख्त पाबंदी, टूरिस्ट रिजॉर्ट और होटलों में भी क्रिसमस ट्री और सांता बनने पर रोक",
-   "t": 1798180645000
-  },
-  {
-   "slug": "adivasi-samaj-jail-bharo-andolan",
-   "url": "https://www.patrika.com/jagdalpur-news/adivasi-samaj-jail-bharo-andolan-21308225",
-   "title": "Adivasi Samaj Protest: गिरफ्तारियों से बढ़ रहा आक्रोश, आदिवासी समाज ने दी जेल भरो आंदोलन की चेतावनी",
-   "t": 1798180525000
-  },
-  {
-   "slug": "alwar-rajgarh-acb-case-electricity-bill-bribe-demand-23000",
-   "url": "https://www.patrika.com/alwar-news/alwar-rajgarh-acb-case-electricity-bill-bribe-demand-23000-21309003",
-   "title": "अलवर के राजगढ़ में बिजली बिल के नाम पर 23 हजार की रिश्वत मांगने पर ACB ने दर्ज किया केस",
-   "t": 1798179697000
-  },
-  {
-   "slug": "new-rules-from-january-1-2027-banking-whatsapp-vehicle-transfer-e-commerce-rules",
-   "url": "https://www.patrika.com/business-news/new-rules-from-january-1-2027-banking-whatsapp-vehicle-transfer-e-commerce-rules-21309276",
-   "title": "New Rules 2027: 1 जनवरी से बदल जाएंगे ऑनलाइन शॉपिंग, वाट्सएप, मोबाइल नेटवर्क और गाड़ियों से जुड़े नियम, आम आदमी पर पड़ेगा असर",
-   "t": 1798179628000
-  },
-  {
-   "slug": "harry-potter-release-time-in-india-ott-jiohotstar-2-episode-stream-today-know-full-8-episode-schedule",
-   "url": "https://www.patrika.com/ott-news/harry-potter-release-time-in-india-ott-jiohotstar-2-episode-stream-today-know-full-8-episode-schedule-21308958",
-   "title": "25 साल बाद नया चेहरा: भारत में आज OTT पर होंगे ‘हैरी पॉटर’ सीरीज के दो एपिसोड रिलीज, जानें कब और कहां देखें",
-   "t": 1798178974000
-  },
-  {
-   "slug": "kabra-killer-elephant-rescue-centre-20-deaths-reasons-behind-aggression",
-   "url": "https://www.patrika.com/ambikapur-news/kabra-killer-elephant-rescue-centre-20-deaths-reasons-behind-aggression-21309214",
-   "title": "आखिर क्यों ‘किलर’ बन रहा है कबरा? 20 मौतों का गुनहगार अब जाएगा रेस्क्यू सेंटर, देश में पहले भी आए ऐसे मामले",
-   "t": 1798178740000
-  },
-  {
-   "slug": "cg-bhilai-voting-irregularities-3-employees-suspended",
-   "url": "https://www.patrika.com/bhilai-news/cg-bhilai-voting-irregularities-3-employees-suspended-21309104",
-   "title": "CG Suspend News: भिलाई में हटाए गए नामों पर भी डलवा दिए वोट! कलेक्टर ने 3 कर्मचारियों को किया सस्पेंड",
-   "t": 1798178546000
-  },
-  {
-   "slug": "winter-allergy-indoor-triggers-at-home-hindi",
-   "url": "https://www.patrika.com/health-news/winter-allergy-indoor-triggers-at-home-hindi-21309110",
-   "title": "सर्दियों में बार-बार छींक, नाक बहना और आंखों में खुजली? वेबएमडी ने बताया वजह हो सकती है Winter Allergy",
-   "t": 1798178527000
-  },
-  {
-   "slug": "sp-spokesperson-fakhrul-hasan-chand-reaction-bjp-jan-ashirwad-yatra",
-   "url": "https://www.patrika.com/lucknow-news/sp-spokesperson-fakhrul-hasan-chand-reaction-bjp-jan-ashirwad-yatra-21309123",
-   "title": "BJP की जन आशीर्वाद यात्रा पर सपा का निशाना, फखरुल हसन बोले- जनता 2027 में मथुरा और गोरखपुर में भी आशीर्वाद देगी",
-   "t": 1798178343000
-  },
-  {
-   "slug": "justice-girish-kathpalia-collegium-system-abhimanyu-vadh-statement",
-   "url": "https://www.patrika.com/new-delhi-news/justice-girish-kathpalia-collegium-system-abhimanyu-vadh-statement-21309139",
-   "title": "हमारी तपस्या पर डाका डाल दिया, ‘अभिमन्यु वध’ के गुनहगारों को करूंगा बेनकाब; आखिरी दिन दिल्ली हाई कोर्ट के जज की चेतावनी",
-   "t": 1798178191000
-  },
-  {
-   "slug": "rajasthan-weather-forecast-update-today-live-cold-wave-winter-temperature-kota-jaipur-udaipur-jodhpur-jaisalmer-aaj-ka-mausam",
-   "url": "https://www.patrika.com/live-blog/jaipur-news/rajasthan-weather-forecast-update-today-live-cold-wave-winter-temperature-kota-jaipur-udaipur-jodhpur-jaisalmer-aaj-ka-mausam-21309163",
-   "title": "Rajasthan Weather Today Live Updates: हनुमानगढ़ के भादरा में बारिश, 9 जिलों में बारिश-ओले का अलर्ट, जानें ताजा अपडेट",
-   "t": 1798178176000
-  },
-  {
-   "slug": "punjab-weather-update-rain-alert-amritsar-pathankot-ludhiana",
-   "url": "https://www.patrika.com/national-news/punjab-weather-update-rain-alert-amritsar-pathankot-ludhiana-21309016",
-   "title": "Punjab Weather Update: अमृतसर, पठानकोट, गुरदासपुर में बारिश के आसार, चंडीगढ़-लुधियाना में भी बदलेगा मौसम",
-   "t": 1798178160000
-  },
-  {
-   "slug": "mahadev-betting-app-accused-anil-agrawal-brought-back-from-dubai-cbi",
-   "url": "https://www.patrika.com/national-news/mahadev-betting-app-accused-anil-agrawal-brought-back-from-dubai-cbi-21309097",
-   "title": "महादेव सट्टेबाजी मामले में CBI को बड़ी कामयाबी, तकनीकी ऑपरेशन संभालने का आरोपी अनिल अग्रवाल दुबई से लाया गया",
-   "t": 1798178147000
-  },
-  {
-   "slug": "imran-masood-reaction-akhilesh-yadav-rahul-gandhi-gaddar-remark",
-   "url": "https://www.patrika.com/lucknow-news/imran-masood-reaction-akhilesh-yadav-rahul-gandhi-gaddar-remark-21309093",
-   "title": "राहुल गांधी पर टिप्पणी से भड़के इमरान मसूद, बोले- अखिलेश को इसका जवाब देना चाहिए; अगर मैं बोलना शुरू करूंगा, तो मेरे पास कहने के लिए बहुत कुछ होगा",
-   "t": 1798178082000
-  },
-  {
-   "slug": "sunil-gavaskar-on-shreyas-iyer-duck-in-cuttack-t20-india-vs-sri-lanka",
-   "url": "https://www.patrika.com/cricket-news/sunil-gavaskar-on-shreyas-iyer-duck-in-cuttack-t20-india-vs-sri-lanka-21309113",
-   "title": "IND vs SL: श्रेयस अय्यर के 0 पर आउट होने के बावजूद सुनील गावस्कर ने की तारीफ, बताया क्यों नहीं करनी चाहिए चिंता",
-   "t": 1798177962000
-  },
-  {
-   "slug": "amit-shah-to-visit-neemuch-today-will-unveil-a-statue-of-the-brave-lachit-borphukan-at-the-birthplace-of-the-crpf",
-   "url": "https://www.patrika.com/neemuch-news/amit-shah-to-visit-neemuch-today-will-unveil-a-statue-of-the-brave-lachit-borphukan-at-the-birthplace-of-the-crpf-21309114",
-   "title": "अमित शाह के दौरे से पहले हाई अलर्ट जारी, नीमच में होटल-ढाबों से लेकर सार्वजनिक स्थलों तक चेकिंग शुरु",
-   "t": 1798177961000
-  },
-  {
-   "slug": "central-railway-40-special-trains-christmas-new-year-2026-27",
-   "url": "https://www.patrika.com/national-news/central-railway-40-special-trains-christmas-new-year-2026-27-21309066",
-   "title": "Christmas Holiday Special Trains: क्रिसमस और नए साल पर रेलवे का बड़ा तोहफा, 8 रूटों पर चलेंगी 40 स्पेशल ट्रेनें; देखें पूरा शेड्यूल",
-   "t": 1798177867000
-  },
-  {
-   "slug": "qazi-touqeer-emailed-politicians-nobody-answered-omar-abdullah-tachaar-show",
-   "url": "https://www.patrika.com/entertainment-news/qazi-touqeer-emailed-politicians-nobody-answered-omar-abdullah-tachaar-show-21308282",
-   "title": "‘बिग बॉस 20’ में हार के चार दिन बाद काजी तौकीर का CM उमर अबदुल्ला पर फूटा गुस्सा? बोले- मैंने ईमेल किए, किसी ने जवाब नहीं दिया",
-   "t": 1798177850000
-  },
-  {
-   "slug": "ashoknagar-disaster-mitra-training-program-concludes-prt",
-   "url": "https://www.patrika.com/ashoknagar-news/ashoknagar-disaster-mitra-training-program-concludes-prt-21305811",
-   "title": "Ashoknagar News: सात दिवसीय आपदा मित्र प्रशिक्षण कार्यक्रम का समापन, 100 को प्रशिक्षण",
-   "t": 1798177554000
-  },
-  {
-   "slug": "jhabua-cold-chain-system-rated-satisfactory-prt",
-   "url": "https://www.patrika.com/jhabua-news/jhabua-cold-chain-system-rated-satisfactory-prt-21305819",
-   "title": "Jhabua News: झाबुआ की कोल्ड चेन व्यवस्था पर केंद्र की मुहर: मूल्यांकन में संतोषजनक मिले इंतजाम",
-   "t": 1798177544000
-  },
-  {
-   "slug": "shivpuri-sanitation-workers-strike-eight-demands-prt",
-   "url": "https://www.patrika.com/shivpuri-news/shivpuri-sanitation-workers-strike-eight-demands-prt-21305828",
-   "title": "Shivpuri News: 25 दिसंबर को सफाई कर्मचारी काम बंद करेंगे, 8 सूत्रीय मांगों का ज्ञापन सौंपा",
-   "t": 1798177479000
-  },
-  {
-   "slug": "neemuch-unknown-person-steals-cash-prt",
-   "url": "https://www.patrika.com/neemuch-news/neemuch-unknown-person-steals-cash-prt-21305833",
-   "title": "Neemuch News: 68 हजार की नकदी पर अज्ञात व्यक्ति ने किया हाथ साफ",
-   "t": 1798177464000
-  },
-  {
-   "slug": "gwalior-tabla-making-requires-music-understanding-prt",
-   "url": "https://www.patrika.com/gwalior-news/gwalior-tabla-making-requires-music-understanding-prt-21305854",
-   "title": "Gwalior News: संगीत की समझ के बिना अच्छा तबला निर्माण नहीं संभव… : सिद्धिविनायक पैठणकर",
-   "t": 1798177409000
-  },
-  {
-   "slug": "mandsaur-students-learn-about-plants-wildlife-prt",
-   "url": "https://www.patrika.com/mandsaur-news/mandsaur-students-learn-about-plants-wildlife-prt-21305863",
-   "title": "Mandsaur News: स्कूली विद्यार्थियों को पेड़ पौधों वन्य प्राणियों जड़ी बूटियो की जानकारी दी",
-   "t": 1798177378000
-  },
-  {
-   "slug": "guna-december-heatwave-night-temperature-rise-prt",
-   "url": "https://www.patrika.com/guna-news/guna-december-heatwave-night-temperature-rise-prt-21305870",
-   "title": "Guna News: कैलेंडर में दिसंबर, मौसम में गर्मी जैसा एहसास, सर्दी की रात का पारा 5.1 डिग्री चढ़ा",
-   "t": 1798177352000
-  },
-  {
-   "slug": "jhabua-grand-display-in-gothic-church-prt",
-   "url": "https://www.patrika.com/jhabua-news/jhabua-grand-display-in-gothic-church-prt-21305873",
-   "title": "Jhabua News: ऐतिहासिक चर्च में गोथिक वास्तुकला के बीच सजी भव्य झांकी",
-   "t": 1798177334000
-  },
-  {
-   "slug": "mandsaur-pilgrimage-brings-peace-of-mind-prt",
-   "url": "https://www.patrika.com/mandsaur-news/mandsaur-pilgrimage-brings-peace-of-mind-prt-21305882",
-   "title": "Mandsaur News: तीर्थ की स्पर्शना मात्र से मन को मिलती है शांति",
-   "t": 1798177261000
-  },
-  {
-   "slug": "jhabua-service-messengers-reach-assembly-centers-prt",
-   "url": "https://www.patrika.com/jhabua-news/jhabua-service-messengers-reach-assembly-centers-prt-21305900",
-   "title": "Jhabua News: झाबुआ विधानसभा के 40 से 45 शक्तिकेंद्रों तक पहुंचे सेवा दूत प्रभारी",
-   "t": 1798177247000
-  },
-  {
-   "slug": "petrapole-border-history-from-refugee-trains-of-1950-to-sheikh-hasina-plan-to-return-to-bangladesh",
-   "url": "https://www.patrika.com/national-news/petrapole-border-history-from-refugee-trains-of-1950-to-sheikh-hasina-plan-to-return-to-bangladesh-21308579",
-   "title": "पेट्रापोल बॉर्डर का इतिहास: 1950 की शरणार्थी ट्रेनों से लेकर शेख हसीना के बांग्लादेश लौटने तक का प्लान",
-   "t": 1798177238000
-  },
-  {
-   "slug": "datia-college-girls-pink-driving-license-camp-prt",
-   "url": "https://www.patrika.com/datia-news/datia-college-girls-pink-driving-license-camp-prt-21305916",
-   "title": "Datia News: कॉलेज की छात्राएं भी बनेंगी आत्मनिर्भर, पीजी कॉलेज में लगा पिंक ड्राइविंग लाइसेंस शिविर",
-   "t": 1798177135000
-  },
-  {
-   "slug": "jhabua-sanatan-values-school-new-generation-prt",
-   "url": "https://www.patrika.com/jhabua-news/jhabua-sanatan-values-school-new-generation-prt-21305921",
-   "title": "Jhabua News: सनातन संस्कारों की पाठशाला से होगा नई पीढ़ी का निर्माण: डॉ. केके त्रिवेदी",
-   "t": 1798177127000
-  },
-  {
-   "slug": "jhabua-oath-transparency-accountability-duties-prt",
-   "url": "https://www.patrika.com/jhabua-news/jhabua-oath-transparency-accountability-duties-prt-21305928",
-   "title": "Jhabua News: पारदर्शिता और जवाबदेही के साथ कर्तव्यों के निर्वहन की शपथ",
-   "t": 1798177121000
-  },
-  {
-   "slug": "datia-e-service-center-launched-village-online-prt",
-   "url": "https://www.patrika.com/datia-news/datia-e-service-center-launched-village-online-prt-21305930",
-   "title": "Datia News: बसई में ई-सेवा केंद्र शुरू, ग्रामीणों को गांव में ही मिलेंगी ऑनलाइन सेवाएं",
-   "t": 1798177114000
-  },
-  {
-   "slug": "ajay-rai-supports-rahul-gandhi-gaddar-remark-delimitation-bill-controversy",
-   "url": "https://www.patrika.com/lucknow-news/ajay-rai-supports-rahul-gandhi-gaddar-remark-delimitation-bill-controversy-21309014",
-   "title": "अजय राय ने किया ‘गद्दार’ वाले बयान का समर्थन, कहा- जनता की बात कह रहे हैं राहुल गांधी",
-   "t": 1798177108000
-  },
-  {
-   "slug": "jhabua-three-major-irrigation-projects-bjp-government-prt",
-   "url": "https://www.patrika.com/jhabua-news/jhabua-three-major-irrigation-projects-bjp-government-prt-21305948",
-   "title": "Jhabua News: जिले की तीन बड़ी सिंचाई परियोजनाएं भाजपा सरकार की देन",
-   "t": 1798177105000
-  },
-  {
-   "slug": "rajasthan-kota-bundi-sri-ganganagar-karauli-panchayat-samiti-up-pradhan-election-2026-result-samiti-chunav-parinam-live-update",
-   "url": "https://www.patrika.com/live-blog/jaipur-news/rajasthan-kota-bundi-sri-ganganagar-karauli-panchayat-samiti-up-pradhan-election-2026-result-samiti-chunav-parinam-live-update-21308999",
-   "title": "Rajsthan Panchayat Samiti Up Pradhan Election Result Live: करौली जिले की 11 में से 7 पंचायत समितियों में उपप्रधान निर्विरोध निर्वाचित",
-   "t": 1798177002000
-  },
-  {
-   "slug": "up-uttarakhand-weather-forecast-showers-alert-26-27-28-december-2026",
-   "url": "https://www.patrika.com/noida-news/up-uttarakhand-weather-forecast-showers-alert-26-27-28-december-2026-21308120",
-   "title": "UP Weather Update: 26, 27 और 28 दिसंबर को बौछारें पड़ने से बढ़ेगी ठंड! जानिए, यूपी और उत्तराखंड में मौसम का हाल",
-   "t": 1798176815000
-  },
-  {
-   "slug": "damoh-government-land-house-construction-attempt-prt",
-   "url": "https://www.patrika.com/damoh-news/damoh-government-land-house-construction-attempt-prt-21305973",
-   "title": "Damoh News: राजस्व की रोक भी बेअसर, सरकारी जमीन पर मकान निर्माण के प्रयास",
-   "t": 1798176728000
-  },
-  {
-   "slug": "damoh-electricity-department-repairs-damaged-poles-wires-prt",
-   "url": "https://www.patrika.com/damoh-news/damoh-electricity-department-repairs-damaged-poles-wires-prt-21305979",
-   "title": "Damoh News: नींद से जागा बिजली विभाग, क्षतिग्रस्त पोल और झुके तार दुरुस्त",
-   "t": 1798176684000
-  },
-  {
-   "slug": "tikamgarh-hanuman-temple-road-dug-villagers-angry-prt",
-   "url": "https://www.patrika.com/tikamgarh-news/tikamgarh-hanuman-temple-road-dug-villagers-angry-prt-21305987",
-   "title": "Tikamgarh News: जेसीबी से खोदा हनुमान मंदिर का रास्ता, ग्रामीण आक्रोशित",
-   "t": 1798176643000
-  },
-  {
-   "slug": "cg-nikay-chunav-voting-analysis",
-   "url": "https://www.patrika.com/raipur-news/cg-nikay-chunav-voting-analysis-21307250",
-   "title": "CG Nikay Chunav: 85.51% मतदान के बाद किसकी बनेगी सरकार? BJP-कांग्रेस ने शुरू किया जीत-हार का आकलन",
-   "t": 1798176642000
-  },
-  {
-   "slug": "tikamgarh-vehicles-must-have-reflectors-prt",
-   "url": "https://www.patrika.com/tikamgarh-news/tikamgarh-vehicles-must-have-reflectors-prt-21306079",
-   "title": "Tikamgarh News: बिना रिफ्लेक्टर सड़क पर नहीं चलेंगे वाहन, 10 दिन में सभी वाहनों पर लगाए जाएं : डीएम",
-   "t": 1798176532000
-  },
-  {
-   "slug": "india-vs-sri-lanka-pune-t20-match-story-axar-patel-failed-to-finish-game-in-last-over",
-   "url": "https://www.patrika.com/cricket-news/india-vs-sri-lanka-pune-t20-match-story-axar-patel-failed-to-finish-game-in-last-over-21308715",
-   "title": "IND vs SL: 7वें नंबर पर आकर अक्षर पटेल ने मारे थे 6 छक्के, लेकिन श्रीलंका ने आखिरी ओवर में पलट दिया था मैच",
-   "t": 1798176336000
-  },
-  {
-   "slug": "andhra-pradesh-tribal-areas-4g-network-solar-power-backup-demand",
-   "url": "https://www.patrika.com/national-news/andhra-pradesh-tribal-areas-4g-network-solar-power-backup-demand-21308841",
-   "title": "आदिवासी गांवों में अब नहीं गायब होगा मोबाइल नेटवर्क, राज्यसभा में सांसद लिंगमनेनी रमेश ने उठाई 4G और सौर ऊर्जा की मांग",
-   "t": 1798176111000
-  },
-  {
-   "slug": "damoh-students-fighting-chandi-temple-school-dismissal-prt",
-   "url": "https://www.patrika.com/damoh-news/damoh-students-fighting-chandi-temple-school-dismissal-prt-21305996",
-   "title": "Damoh News: स्कूलों की छुट्टी होते ही चंडी जी मंदिर के सामने भिड़ रहे छात्र, दो दिन से लगातार विवाद",
-   "t": 1798175924000
-  },
-  {
-   "slug": "tikamgarh-hostel-tank-construction-resumes-prt",
-   "url": "https://www.patrika.com/tikamgarh-news/tikamgarh-hostel-tank-construction-resumes-prt-21306024",
-   "title": "Tikamgarh News: कॉलेज आपत्ति के बाद भी छात्रावास परिसर में टंकी निर्माण फिर शुरू",
-   "t": 1798175806000
-  },
-  {
-   "slug": "damoh-double-charging-paddy-center-extra-weighing-prt",
-   "url": "https://www.patrika.com/damoh-news/damoh-double-charging-paddy-center-extra-weighing-prt-21306017",
-   "title": "Damoh News: पुरा धान खरीदी केंद्र में दोहरी वसूली का आरोप, 600 ग्राम अतिरिक्त तुलाई की शिकायत",
-   "t": 1798175756000
-  },
-  {
-   "slug": "nishikant-dubey-jawaharlal-nehru-1957-letter-british-statue-mughal-heritage",
-   "url": "https://www.patrika.com/national-news/nishikant-dubey-jawaharlal-nehru-1957-letter-british-statue-mughal-heritage-21308515",
-   "title": "नेहरू की 69 साल पुरानी चिट्ठी शेयर कर निशिकांत दुबे ने छेड़ी नई बहस, पूछा- अंग्रेजों की निशानी हटाई तो अब मुगलों की क्यों नहीं?",
-   "t": 1798175727000
-  },
-  {
-   "slug": "dhar-taniya-success-tv-web-series-films-prt",
-   "url": "https://www.patrika.com/dhar-news/dhar-taniya-success-tv-web-series-films-prt-21306045",
-   "title": "Dhar News: धार की बेटी तानीया ने टीवी सीरियल, वेब सीरीज और फिल्मों में सफलता के झंडे गाड़े",
-   "t": 1798175705000
-  },
-  {
-   "slug": "damoh-six-family-members-fall-ill-after-prt",
-   "url": "https://www.patrika.com/damoh-news/damoh-six-family-members-fall-ill-after-prt-21306056",
-   "title": "Damoh News: कोदो की रोटी खाने से एक ही परिवार के छह लोग बीमार, अस्पताल में भर्ती",
-   "t": 1798175686000
-  },
-  {
-   "slug": "modern-intermodal-stations-will-be-built-in-18-districts-of-mp",
-   "url": "https://www.patrika.com/bhopal-news/modern-intermodal-stations-will-be-built-in-18-districts-of-mp-21308819",
-   "title": "MP में 18 जिलों में बनेंगे आधुनिक इंटर मॉडल स्टेशन, यात्रियों को 1 जगह पर मिलेंगी सारी सुविधाएं",
-   "t": 1798175667000
-  },
-  {
-   "slug": "sheikh-hasina-bangladesh-return-live-kolkata-dhaka-flight-awami-league-protests-updates",
-   "url": "https://www.patrika.com/live-blog/national-news/sheikh-hasina-bangladesh-return-live-kolkata-dhaka-flight-awami-league-protests-updates-21308285",
-   "title": "Sheikh Hasina Bangladesh Return LIVE: अगर हसीना अवैध रूप से बांग्लादेश में प्रवेश करती हैं तो कार्रवाई होगी, नई दिल्ली में बांग्लादेशी दूतावास का बयान",
-   "t": 1798175617000
-  },
-  {
-   "slug": "gwalior-three-arrested-selling-cannabis-prt",
-   "url": "https://www.patrika.com/gwalior-news/gwalior-three-arrested-selling-cannabis-prt-21306223",
-   "title": "Gwalior News: ओडिशा से 6500 में खरीदा गांजा, ग्वालियर में बेचने आए तीन तस्कर गिरफ्तार",
-   "t": 1798175532000
-  },
-  {
-   "slug": "neemuch-anubhuti-camp-hosts-i-am-tiger-prt",
-   "url": "https://www.patrika.com/neemuch-news/neemuch-anubhuti-camp-hosts-i-am-tiger-prt-21306179",
-   "title": "Neemuch News: ‘मैं भी बाघ’ थीम को लेकर अनुभूति केम्प सिंगोली में आयोजित",
-   "t": 1798175458000
-  },
-  {
-   "slug": "jhabua-naturopathy-camp-health-benefits-prt",
-   "url": "https://www.patrika.com/jhabua-news/jhabua-naturopathy-camp-health-benefits-prt-21306184",
-   "title": "Jhabua News: प्राकृतिक चिकित्सा शिविर में सैकड़ों लोगों ने पाया स्वास्थ्य लाभ",
-   "t": 1798175439000
-  },
-  {
-   "slug": "dhar-marwari-women-gita-seminar-prt",
-   "url": "https://www.patrika.com/dhar-news/dhar-marwari-women-gita-seminar-prt-21306189",
-   "title": "Dhar News: मारवाड़ी महिला मंडल ने गीता संगोष्ठी का आयोजन किया",
-   "t": 1798175420000
-  },
-  {
-   "slug": "tikamgarh-warm-december-adverse-crop-impact-prt",
-   "url": "https://www.patrika.com/tikamgarh-news/tikamgarh-warm-december-adverse-crop-impact-prt-21306201",
-   "title": "Tikamgarh News: दिसंबर का आखिरी सप्ताह : न कोहरा, न सर्दी, फसलों पर पड़ रहा प्रतिकूल प्रभाव",
-   "t": 1798175406000
-  },
-  {
-   "slug": "tikamgarh-digital-marketing-awareness-consumer-empowerment-prt",
-   "url": "https://www.patrika.com/tikamgarh-news/tikamgarh-digital-marketing-awareness-consumer-empowerment-prt-21306213",
-   "title": "Tikamgarh News: डिजिटल मार्केटिंग के प्रति सजगता जरूरी, जागरूक उपभोक्ता ही सशक्त उपभोक्ता",
-   "t": 1798175388000
-  },
-  {
-   "slug": "kangana-ranaut-praises-eatha-said-your-time-is-here-shraddha-kapoor-react-on-actress-comment",
-   "url": "https://www.patrika.com/bollywood-news/kangana-ranaut-praises-eatha-said-your-time-is-here-shraddha-kapoor-react-on-actress-comment-21308441",
-   "title": "कंगना रनौत ने की ‘ईठा’ की तारीफ, श्रद्धा कपूर के पोस्ट ने खींचा लोगों का ध्यान, जानें जवाब में क्या कहा?",
-   "t": 1798175233000
-  },
-  {
-   "slug": "congress-core-committee-meeting-dehradun-seat-wise-election-strategy",
-   "url": "https://www.patrika.com/dehradun-2/congress-core-committee-meeting-dehradun-seat-wise-election-strategy-21308156",
-   "title": "हर सीट के लिए बनेगी अलग चुनावी रणनीति, ‘जिताऊ क्षमता’ होगा टिकट का आधार",
-   "t": 1798175200000
-  },
-  {
-   "slug": "ajmer-court-shootout-sanjay-meena-murder-case-shocking-revelation",
-   "url": "https://www.patrika.com/ajmer-news/ajmer-court-shootout-sanjay-meena-murder-case-shocking-revelation-21308658",
-   "title": "Ajmer Court Firing: खुद की जिंदगी के लिए गुहार लगाता रहा हिस्ट्रीशीटर संजय मीणा, शूटर्स ने बेरहमी से सिर में उतार दी 4 गोलियां",
-   "t": 1798175033000
-  },
-  {
-   "slug": "damoh-tree-falls-on-power-lines-road-prt",
-   "url": "https://www.patrika.com/damoh-news/damoh-tree-falls-on-power-lines-road-prt-21306304",
-   "title": "Damoh News: बिजली के तारों पर गिरा पेड़, रास्ता बंद; हादसे का खतरा",
-   "t": 1798175031000
-  },
-  {
-   "slug": "vidisha-deepika-chikhalia-life-as-sita-prt",
-   "url": "https://www.patrika.com/vidisha-news/vidisha-deepika-chikhalia-life-as-sita-prt-21306343",
-   "title": "चार साल तक निभाया सीता का किरदार, रामायण ही बन गई थी मेरी जिंदगी – दीपिका चिखलिया",
-   "t": 1798174969000
-  },
-  {
-   "slug": "bhilai-dial-112-vehicle-falls-from-power-house-overbridge",
-   "url": "https://www.patrika.com/bhilai-news/bhilai-dial-112-vehicle-falls-from-power-house-overbridge-21308627",
-   "title": "Police Constable Injured: पुलिस की डायल 112 गाड़ी का भयानक एक्सीडेंट, भिलाई में ओवरब्रिज से नीचे गिरी कार",
-   "t": 1798174949000
-  },
-  {
-   "slug": "shajapur-students-career-guidance-expert-talk-prt",
-   "url": "https://www.patrika.com/shajapur-news/shajapur-students-career-guidance-expert-talk-prt-21306314",
-   "title": "Shajapur News: करियर चयन को लेकर विद्यार्थियों ने विशेषज्ञों से किया संवाद",
-   "t": 1798174706000
-  },
-  {
-   "slug": "dhar-chinese-manja-sale-bird-danger-prt",
-   "url": "https://www.patrika.com/dhar-news/dhar-chinese-manja-sale-bird-danger-prt-21306335",
-   "title": "Dhar News: पुलिस सख्ती के बाद भी चाइनिज मांझे की बिक्री जारी, पक्षियों को खतरा",
-   "t": 1798174692000
-  },
-  {
-   "slug": "ujjain-census-2027-staff-training-questionnaire-prt",
-   "url": "https://www.patrika.com/ujjain-news/ujjain-census-2027-staff-training-questionnaire-prt-21308209",
-   "title": "Ujjain News: जनगणना-2027 के लिए निगमकर्मियों को प्रशिक्षण, 40 सवालों के जवाब दर्ज करना सिखाया",
-   "t": 1798174533000
-  },
-  {
-   "slug": "shajapur-shujalpur-jumps-to-31st-cleanliness-rank-prt",
-   "url": "https://www.patrika.com/shajapur-news/shajapur-shujalpur-jumps-to-31st-cleanliness-rank-prt-21306415",
-   "title": "Shajapur News: स्वच्छता के मामले में शुजालपुर ने लगाई लंबी छलांग, प्रदेश में 31वां स्थान हासिल",
-   "t": 1798174523000
-  },
-  {
-   "slug": "atal-bihari-vajpayee-to-nitin-nabin-bjp-president-history",
-   "url": "https://www.patrika.com/national-news/atal-bihari-vajpayee-to-nitin-nabin-bjp-president-history-21308534",
-   "title": "अटल से नितिन नबीन तक कैसे कितनी बदली भाजपा? कभी चुनकर आए थे सिर्फ दो सांसद, आज 17 राज्यों में हैं पार्टी के CM",
-   "t": 1798174479000
-  },
-  {
-   "slug": "ujjain-sant-ravidas-message-yatra-welcome-prt",
-   "url": "https://www.patrika.com/ujjain-news/ujjain-sant-ravidas-message-yatra-welcome-prt-21308215",
-   "title": "Ujjain News: संत रविदास समरसता संदेश यात्रा का स्वागत, रविदास घाट पर समापन",
-   "t": 1798174450000
-  },
-  {
-   "slug": "neemuch-car-stolen-in-seven-minutes-by-prt",
-   "url": "https://www.patrika.com/neemuch-news/neemuch-car-stolen-in-seven-minutes-by-prt-21306426",
-   "title": "Neemuch News: घर के बाहर खड़ी कार 7 मिनट में चोरी, तीन बदमाशों ने दिया वारदात को अंजाम",
-   "t": 1798174408000
-  },
-  {
-   "slug": "ujjain-sahibzada-sacrifice-remembered-open-sky-prt",
-   "url": "https://www.patrika.com/ujjain-news/ujjain-sahibzada-sacrifice-remembered-open-sky-prt-21308217",
-   "title": "Ujjain News: संगत ने सर्द हवा के बीच खुले आकाश तले महसूस किया साहिबजादों का वो बलिदान",
-   "t": 1798174361000
-  },
-  {
-   "slug": "shajapur-cloudy-weather-rain-benefits-rabi-crops-prt",
-   "url": "https://www.patrika.com/shajapur-news/shajapur-cloudy-weather-rain-benefits-rabi-crops-prt-21306536",
-   "title": "Shajapur News: बड़ागांव में दो दिन से बादल छाए, बारिश से रबी फसलों को फायदा",
-   "t": 1798174326000
-  },
-  {
-   "slug": "shajapur-mihir-bhoj-school-drug-free-campaign-prt",
-   "url": "https://www.patrika.com/shajapur-news/shajapur-mihir-bhoj-school-drug-free-campaign-prt-21306546",
-   "title": "Shajapur News: मिहिर भोज सांदीपनि विद्यालय में नशा मुक्ति अभियान का समापन",
-   "t": 1798174275000
-  },
-  {
-   "slug": "ujjain-road-widening-delay-salary-cut-warning-prt",
-   "url": "https://www.patrika.com/ujjain-news/ujjain-road-widening-delay-salary-cut-warning-prt-21308221",
-   "title": "Ujjain News: मार्ग चौड़ीकरण में सुस्ती पर एई का वेतन काटा, ईई को नोटिस, एजेंसी को चेतावनी",
-   "t": 1798174262000
-  },
-  {
-   "slug": "dhar-mandu-festival-cultural-showcase-adventure-prt",
-   "url": "https://www.patrika.com/dhar-news/dhar-mandu-festival-cultural-showcase-adventure-prt-21306582",
-   "title": "Dhar News: मांडू उत्सव में दिखेगी संस्कृति की झलक, आसमान पर रोमांच का सफर",
-   "t": 1798174225000
-  },
-  {
-   "slug": "shivpuri-municipality-cleanliness-ranking-improves-prt",
-   "url": "https://www.patrika.com/shivpuri-news/shivpuri-municipality-cleanliness-ranking-improves-prt-21306601",
-   "title": "Shivpuri News: प्रदेश की स्वच्छता रैकिंग में शिवपुरी नगर पालिका में पिछले साल की तुलना में हुआ सुधार",
-   "t": 1798174172000
-  },
-  {
-   "slug": "ujjain-elevated-bridge-construction-water-supply-affected-prt",
-   "url": "https://www.patrika.com/ujjain-news/ujjain-elevated-bridge-construction-water-supply-affected-prt-21308228",
-   "title": "Ujjain News: एलिवेटेड बि्रज निर्माण में फिर फूटी पेयजल लाइन, पांच वार्डों की सप्लाई प्रभावित",
-   "t": 1798174160000
-  },
-  {
-   "slug": "sheikh-hasina-return-india-bangladesh-border-tension",
-   "url": "https://www.patrika.com/national-news/sheikh-hasina-return-india-bangladesh-border-tension-21307338",
-   "title": "बांग्लादेश सीमा पर अगले 48-72 घंटे बेहद संवेदनशील: शेख हसीना की वापसी से बढ़ सकता है तनाव, पूर्व राजनयिक ने जताई चिंता",
-   "t": 1798174000000
-  },
-  {
-   "slug": "mahakal-temple-qr-code-slot-booking-crowd-management-system-simhastha-2028",
-   "url": "https://www.patrika.com/ujjain-news/mahakal-temple-qr-code-slot-booking-crowd-management-system-simhastha-2028-21308238",
-   "title": "महाकाल मंदिर में QR कोड से मिलेगी एंट्री, स्लॉट बुकिंग से होंगे दर्शन",
-   "t": 1798173904000
-  },
-  {
-   "slug": "truck-driver-rubel-sheikh-who-got-arrested-over-west-bengal-school-van-crash-shot-dead-in-encounter-while-trying-to-escape",
-   "url": "https://www.patrika.com/national-news/truck-driver-rubel-sheikh-who-got-arrested-over-west-bengal-school-van-crash-shot-dead-in-encounter-while-trying-to-escape-21308023",
-   "title": "पश्चिम बंगाल में स्कूल वैन को टक्कर मारने वाला ट्रक ड्राइवर रुबेल शेख एनकाउंटर में ढेर, पुलिस की बंदूक छीनकर भागने की कर रहा था कोशिश",
-   "t": 1798173775000
-  },
-  {
-   "slug": "jodhpur-grand-kalash-procession-bhagwat-katha-begins-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-grand-kalash-procession-bhagwat-katha-begins-prt-21302644",
-   "title": "बोरुन्दा: गाजे-बाजे के साथ निकली भव्य कलश शोभायात्रा, आज से गूंजेंगे भागवत कथा के अमृत वचन",
-   "t": 1798173566000
-  },
-  {
-   "slug": "sirohi-roads-drains-approved-manpur-housing-board-prt",
-   "url": "https://www.patrika.com/sirohi-news/sirohi-roads-drains-approved-manpur-housing-board-prt-21302650",
-   "title": "आबूरोड: मानपुर हाउसिंग बोर्ड कॉलोनी में बनेंगी सड़कें-नालियां, 2.51 करोड़ स्वीकृत",
-   "t": 1798173548000
-  },
-  {
-   "slug": "ashoknagar-industrialists-demand-uninterrupted-power-supply-prt",
-   "url": "https://www.patrika.com/ashoknagar-news/ashoknagar-industrialists-demand-uninterrupted-power-supply-prt-21306651",
-   "title": "Ashoknagar News: कोलुआ रोड औद्योगिक क्षेत्र में उद्योगपतियों ने निर्बाध बिजली आपूर्ति की मांग",
-   "t": 1798173527000
-  },
-  {
-   "slug": "alwar-stage-unprivileged-children-confidence-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-stage-unprivileged-children-confidence-prt-21302679",
-   "title": "खैरथल: रंगमंच पर निखर रही वंचित बच्चों की प्रतिभा, अभिनय से भर रहे आत्मविश्वास की उड़ान",
-   "t": 1798173527000
-  },
-  {
-   "slug": "udaipur-atal-path-construction-trouble-travelers-prt",
-   "url": "https://www.patrika.com/udaipur-news/udaipur-atal-path-construction-trouble-travelers-prt-21302686",
-   "title": "झाड़ोल: अटल पथ अधूरा छोड़ गया ठेकेदार, राहगीरों के लिए मुसीबत बना निर्माण कार्य",
-   "t": 1798173518000
-  },
-  {
-   "slug": "barmer-officials-treat-visitors-with-sensitivity-prt",
-   "url": "https://www.patrika.com/barmer-news/barmer-officials-treat-visitors-with-sensitivity-prt-21302690",
-   "title": "बालोतरा: दफ्तरों में समस्याएं लेकर आने वालों से संवेदनशीलता से पेश आएं अधिकारी",
-   "t": 1798173506000
-  },
-  {
-   "slug": "jabalpur-residents-demand-removal-of-meat-shops-prt",
-   "url": "https://www.patrika.com/jabalpur-news/jabalpur-residents-demand-removal-of-meat-shops-prt-21306655",
-   "title": "Jabalpur News: आरआई कार्यालय के सामने से मटन की दुकानें हटाने की मांग, रहवासी परेशान",
-   "t": 1798173496000
-  },
-  {
-   "slug": "bharatpur-villagers-protest-industries-on-fertile-land-prt",
-   "url": "https://www.patrika.com/bharatpur-news/bharatpur-villagers-protest-industries-on-fertile-land-prt-21302695",
-   "title": "नदबई: ग्रामीणों ने उपजाऊ जमीन पर रीको इंडस्ट्रीज के विरोध में सौंपा ज्ञापन",
-   "t": 1798173496000
-  },
-  {
-   "slug": "jodhpur-polythene-ban-ignored-plastic-everywhere-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-polythene-ban-ignored-plastic-everywhere-prt-21302710",
-   "title": "प्रतिबंध के बावजूद बिलाड़ा में पॉलिथीन का ‘राज’, बाजार से घर तक प्लास्टिक का जाल",
-   "t": 1798173483000
-  },
-  {
-   "slug": "sehore-encroachment-on-revenue-department-land-prt",
-   "url": "https://www.patrika.com/sehore-news/sehore-encroachment-on-revenue-department-land-prt-21306672",
-   "title": "Sehore News: राजस्व विभाग की जमीन पर कब्जा, 5 में से 3 हेक्टेयर पर अतिक्रमण",
-   "t": 1798173480000
-  },
-  {
-   "slug": "alwar-teachers-union-conference-demands-resolution-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-teachers-union-conference-demands-resolution-prt-21302724",
-   "title": "खैरथल: शिक्षक संघ के राज्य स्तरीय सम्मेलन का समापन, लंबित मांगों के निराकरण का उठाया मुद्दा",
-   "t": 1798173468000
-  },
-  {
-   "slug": "bhind-municipality-drops-348-points-ranking-prt",
-   "url": "https://www.patrika.com/bhind-news/bhind-municipality-drops-348-points-ranking-prt-21306677",
-   "title": "Bhind News: सुधार की जगह 348 अंक नीचे गिरी भिण्ड नगरपालिका",
-   "t": 1798173462000
-  },
-  {
-   "slug": "churu-demand-full-tehsil-independent-assembly-prt",
-   "url": "https://www.patrika.com/churu-news/churu-demand-full-tehsil-independent-assembly-prt-21302734",
-   "title": "हमीरवास को पूर्ण तहसील और स्वतंत्र विधानसभा क्षेत्र बनाने की मांग",
-   "t": 1798173457000
-  },
-  {
-   "slug": "jhalawar-swachhata-ranking-eleventh-position-prt",
-   "url": "https://www.patrika.com/jhalawar-news/jhalawar-swachhata-ranking-eleventh-position-prt-21302919",
-   "title": "Jhalawar News: स्वच्छता की रैंकिंग में झालावाड़ का दम, प्रदेश में 11वां स्थान",
-   "t": 1798173371000
-  },
-  {
-   "slug": "jalore-ambulance-stopped-patients-risk-prt",
-   "url": "https://www.patrika.com/jalore-news/jalore-ambulance-stopped-patients-risk-prt-21302927",
-   "title": "भाद्राजून: एम्बुलेंस के पहिए थमे, आपातकाल में मरीजों की जान जोखिम में",
-   "t": 1798173361000
-  },
-  {
-   "slug": "jalore-election-promise-free-ambulance-service-five-prt",
-   "url": "https://www.patrika.com/jalore-news/jalore-election-promise-free-ambulance-service-five-prt-21302932",
-   "title": "Jalore News: चुनावी वादे को धरातल पर उतारा, पांच साल तक मुफ्त मिलेगी एंबुलेंस सेवा",
-   "t": 1798173352000
-  },
-  {
-   "slug": "churu-government-cattle-fodder-depot-demand-prt",
-   "url": "https://www.patrika.com/churu-news/churu-government-cattle-fodder-depot-demand-prt-21302943",
-   "title": "Churu News: साहवा में सरकारी पशु चारा डिपो खोलने की मांग",
-   "t": 1798173346000
-  },
-  {
-   "slug": "alwar-crores-spent-city-cleanliness-unchanged-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-crores-spent-city-cleanliness-unchanged-prt-21302993",
-   "title": "बहरोड़: करोड़ों खर्च, 280 सफाईकर्मी और संसाधन भी नहीं सुधार पाए शहर की सूरत",
-   "t": 1798173338000
-  },
-  {
-   "slug": "jodhpur-district-hospital-lacks-specialist-doctors-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-district-hospital-lacks-specialist-doctors-prt-21302995",
-   "title": "फलोदी जिला अस्पताल में विशेषज्ञ चिकित्सकों की कमी, मरीजों को मिलता है रैफरल टैग",
-   "t": 1798173325000
-  },
-  {
-   "slug": "jhalawar-eye-camp-patients-registered-selected-surgeries-prt",
-   "url": "https://www.patrika.com/jhalawar-news/jhalawar-eye-camp-patients-registered-selected-surgeries-prt-21303123",
-   "title": "Jhalawar News: नेत्र शिविर में 850 रोगियों का पंजीयन, 330 ऑपरेशन के लिए चयनित",
-   "t": 1798173296000
-  },
-  {
-   "slug": "alwar-eye-checkup-advice-given-patients-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-eye-checkup-advice-given-patients-prt-21303258",
-   "title": "खेरली: 110 मरीजों की नेत्र जांच कर दिया परामर्श",
-   "t": 1798173239000
-  },
-  {
-   "slug": "bharatpur-maharaja-surajmal-visionary-leader-prt",
-   "url": "https://www.patrika.com/bharatpur-news/bharatpur-maharaja-surajmal-visionary-leader-prt-21303261",
-   "title": "महाराजा सूरजमल: जिनकी ताकत तलवार से आगे थी, फैसलों में दिखती थी दूरदर्शिता",
-   "t": 1798173228000
-  },
-  {
-   "slug": "alwar-thieves-steal-scorpio-caught-on-cctv-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-thieves-steal-scorpio-caught-on-cctv-prt-21303317",
-   "title": "Alwar News: सफेद कार में आए बदमाशों ने घर के बाहर से स्कॉर्पियो चुराई, वारदात सीसीटीवी में कैद",
-   "t": 1798173197000
-  },
-  {
-   "slug": "jhunjhunu-importance-of-balance-in-life-prt",
-   "url": "https://www.patrika.com/jhunjhunu-news/jhunjhunu-importance-of-balance-in-life-prt-21303330",
-   "title": "बगड़: जीवन में संतुलन बनाए रखना जरूरी : पं. मेहता",
-   "t": 1798173189000
-  },
-  {
-   "slug": "sawai-madhopur-village-gets-panchayat-status-mla-prt",
-   "url": "https://www.patrika.com/sawai-madhopur-news/sawai-madhopur-village-gets-panchayat-status-mla-prt-21303342",
-   "title": "चौथकाबरवाड़ा: बगीना को मिला पंचायत का दर्जा, ग्रामीणों ने विधायक का किया अभिनंदन",
-   "t": 1798173179000
-  },
-  {
-   "slug": "jalore-hiraji-maharaj-fair-livestock-conservation-prt",
-   "url": "https://www.patrika.com/jalore-news/jalore-hiraji-maharaj-fair-livestock-conservation-prt-21303359",
-   "title": "रामसीन: हिराजी महाराज का वार्षिक मेला श्रद्धा और उत्साह से मनाया, पशुधन संरक्षण पर हुई चर्चा",
-   "t": 1798173167000
-  },
-  {
-   "slug": "jodhpur-dense-fog-highway-safety-measures-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-dense-fog-highway-safety-measures-prt-21303367",
-   "title": "Jodhpur News: कोहरा घना तो रफ्तार धीमी, हाईवे पर सुरक्षा की नई तैयारी",
-   "t": 1798173150000
-  },
-  {
-   "slug": "jodhpur-cc-road-construction-administration-action-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-cc-road-construction-administration-action-prt-21303373",
-   "title": "Jodhpur News: एक साल से अटकी 6 करोड़ की सीसी रोड के लिए चला प्रशासन का पीला पंजा",
-   "t": 1798173136000
-  },
-  {
-   "slug": "bank-of-india-suspends-digital-banking-after-suspected-cyber-attack",
-   "url": "https://www.patrika.com/national-news/bank-of-india-suspends-digital-banking-after-suspected-cyber-attack-21307984",
-   "title": "बैंक ऑफ इंडिया पर साइबर अटैक का शक! फंड ट्रांसफर समेत कई डिजिटल सेवाएं बंद, जांच जारी",
-   "t": 1798173080000
-  },
-  {
-   "slug": "churu-market-revamp-relief-from-encroachment-prt",
-   "url": "https://www.patrika.com/churu-news/churu-market-revamp-relief-from-encroachment-prt-21303475",
-   "title": "राजलदेसर कस्बे के बाजारों की बदलेगी सूरत, अतिक्रमण से मिलेगी मुक्ति",
-   "t": 1798173032000
-  },
-  {
-   "slug": "jodhpur-water-supply-tubewell-after-eight-years-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-water-supply-tubewell-after-eight-years-prt-21303487",
-   "title": "Jodhpur News: 8 वर्षों बाद जादू खां की ढाणी में ट्यूबवेल से पानी मिलेगा",
-   "t": 1798173019000
-  },
-  {
-   "slug": "neemuch-kabaddi-festival-begins-sports-tradition-prt",
-   "url": "https://www.patrika.com/neemuch-news/neemuch-kabaddi-festival-begins-sports-tradition-prt-21306821",
-   "title": "Neemuch News: भाटखेड़ी में कबड्डी का महाकुंभ प्रारंभ, 26 वर्षों की खेल परंपरा का दिखा उत्साह",
-   "t": 1798173015000
-  },
-  {
-   "slug": "ajmer-bisalpur-water-spill-villagers-upset-prt",
-   "url": "https://www.patrika.com/ajmer-news/ajmer-bisalpur-water-spill-villagers-upset-prt-21303502",
-   "title": "Ajmer News: सड़क पर बहा बीसलपुर का हजारों गैलन पानी, ग्रामीणों में नाराजगी",
-   "t": 1798173014000
-  },
-  {
-   "slug": "alwar-martyr-bhawani-singh-parents-five-lakh-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-martyr-bhawani-singh-parents-five-lakh-prt-21303526",
-   "title": "बहरोड़: शहीद भवानी सिंह चौहान के माता-पिता को मिलेंगे 5 लाख रुपए",
-   "t": 1798173007000
-  },
-  {
-   "slug": "baran-vandana-elected-pradhan-second-time-prt",
-   "url": "https://www.patrika.com/baran-news/baran-vandana-elected-pradhan-second-time-prt-21303529",
-   "title": "Baran News: अटरू में वंदना दूसरी बार प्रधान की कुर्सी पर",
-   "t": 1798173001000
-  },
-  {
-   "slug": "shajapur-encroachment-revenue-department-land-prt",
-   "url": "https://www.patrika.com/shajapur-news/shajapur-encroachment-revenue-department-land-prt-21306699",
-   "title": "Shajapur News: राजस्व विभाग की जमीन पर ही कब्जा, 5 में से 3 हेक्टेयर पर अतिक्रमण",
-   "t": 1798172999000
-  },
-  {
-   "slug": "churu-teachers-assistants-submit-regularization-demand-prt",
-   "url": "https://www.patrika.com/churu-news/churu-teachers-assistants-submit-regularization-demand-prt-21303538",
-   "title": "Churu News: नियमितीकरण की मांग को लेकर पंचायत शिक्षक व विद्यालय सहायकों ने सौंपा ज्ञापन",
-   "t": 1798172996000
-  },
-  {
-   "slug": "shajapur-students-pledge-good-governance-atal-ideas-prt",
-   "url": "https://www.patrika.com/shajapur-news/shajapur-students-pledge-good-governance-atal-ideas-prt-21306711",
-   "title": "Shajapur News: अटलजी के विचारों से रूबरू हुए विद्यार्थी, सुशासन के संकल्प के साथ दिलाई शपथ",
-   "t": 1798172981000
-  },
-  {
-   "slug": "atal-bihari-vajpayee-lucknow-election-history-five-consecutive-wins",
-   "url": "https://www.patrika.com/lucknow-news/atal-bihari-vajpayee-lucknow-election-history-five-consecutive-wins-21307430",
-   "title": "प्रचारक से प्रधानमंत्री तक; लखनऊ में दो बार हार के बाद अटल ने कहा था- देखता हूं कब तक मुझे सांसद नहीं बनाओगे, फिर लगातार 5 बार जीते चुनाव",
-   "t": 1798172977000
-  },
-  {
-   "slug": "sagar-habitual-offenders-exiled-one-arrested-prt",
-   "url": "https://www.patrika.com/sagar-news/sagar-habitual-offenders-exiled-one-arrested-prt-21306718",
-   "title": "Sagar News: चार आदतन अपराधियों को छह महीने के लिए जिला बदर किया, आदेश तोड़कर घूम रहा बदमाश गिरफ्तार",
-   "t": 1798172957000
-  },
-  {
-   "slug": "vidisha-jewelry-store-theft-two-women-arrested-prt",
-   "url": "https://www.patrika.com/vidisha-news/vidisha-jewelry-store-theft-two-women-arrested-prt-21306734",
-   "title": "Vidisha News: सांई ज्वेलर्स में चोरी मामले में ग्वालियर की दो महिलाएं गिरफ्तार",
-   "t": 1798172927000
-  },
-  {
-   "slug": "jaisalmer-kshar-sutra-surgery-camp-poster-launch-prt",
-   "url": "https://www.patrika.com/jaisalmer-news/jaisalmer-kshar-sutra-surgery-camp-poster-launch-prt-21303951",
-   "title": "Jaisalmer News: क्षारसूत्र शल्य चिकित्सा शिविर के पोस्टर का विमोचन",
-   "t": 1798172922000
-  },
-  {
-   "slug": "jalore-panchayat-teachers-school-assistants-protest-regularization-prt",
-   "url": "https://www.patrika.com/jalore-news/jalore-panchayat-teachers-school-assistants-protest-regularization-prt-21303960",
-   "title": "Jalore News: नियमितीकरण की मांग पर पंचायत शिक्षकों और विद्यालय सहायकों का प्रदर्शन",
-   "t": 1798172917000
-  },
-  {
-   "slug": "chhattisgarh-western-disturbance-temperature-rise-4-degree",
-   "url": "https://www.patrika.com/raipur-news/chhattisgarh-western-disturbance-temperature-rise-4-degree-21308273",
-   "title": "साल के अंत में मौसम का यू-टर्न! छत्तीसगढ़ में वेस्टर्न डिस्टर्बेंस से 4 डिग्री तक चढ़ेगा पारा",
-   "t": 1798172912000
-  },
-  {
-   "slug": "alwar-swachh-survey-neemrana-low-ranking-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-swachh-survey-neemrana-low-ranking-prt-21303991",
-   "title": "Alwar News: स्वच्छता सर्वेक्षण में नीमराणा की स्थिति कमजोर, राजस्थान की सूची में 191वीं रैंक",
-   "t": 1798172897000
-  },
-  {
-   "slug": "jabalpur-encroachment-potholes-cause-road-bottleneck-prt",
-   "url": "https://www.patrika.com/jabalpur-news/jabalpur-encroachment-potholes-cause-road-bottleneck-prt-21306742",
-   "title": "Jabalpur News: अतिक्रमण और गड्ढों ने अधारताल-शोभापुर मार्ग को बनाया बॉटलनेक",
-   "t": 1798172895000
-  },
-  {
-   "slug": "jhalawar-stray-cattle-vegetable-market-issues-prt",
-   "url": "https://www.patrika.com/jhalawar-news/jhalawar-stray-cattle-vegetable-market-issues-prt-21303997",
-   "title": "Jhalawar News: डग की सब्जी मंडी में बेसहारा पशुओं का जमावड़ा, खरीदारी करने वाले परेशान",
-   "t": 1798172865000
-  },
-  {
-   "slug": "dungarpur-court-security-discussion-after-shooting-prt",
-   "url": "https://www.patrika.com/dungarpur-news/dungarpur-court-security-discussion-after-shooting-prt-21304016",
-   "title": "Dungarpur News: अजमेर गोलीबारी के बाद डूंगरपुर न्यायालय में सुरक्षा बढ़ाने पर चर्चा",
-   "t": 1798172857000
-  },
-  {
-   "slug": "udaipur-reservoir-reality-improvement-awaits-administration-prt",
-   "url": "https://www.patrika.com/udaipur-news/udaipur-reservoir-reality-improvement-awaits-administration-prt-21304028",
-   "title": "Udaipur News: जलस्तर घटा तो खुला जलाशयों की हकीकत सुधारने का रास्ता, अब प्रशासन की पहल का इंतजार",
-   "t": 1798172838000
-  },
-  {
-   "slug": "baran-chhabra-panchayat-political-equation-changed-prt",
-   "url": "https://www.patrika.com/baran-news/baran-chhabra-panchayat-political-equation-changed-prt-21304037",
-   "title": "Baran News: 16-3 के नतीजे से बदले छबड़ा पंचायत समिति के सियासी समीकरण",
-   "t": 1798172810000
-  },
-  {
-   "slug": "alwar-teachers-issues-fourteen-demands-transfer-dpc-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-teachers-issues-fourteen-demands-transfer-dpc-prt-21304050",
-   "title": "खैरथल: शिक्षकों की समस्याओं पर उठाई आवाज, तबादलों से लेकर डीपीसी तक 14 मांगें रखीं",
-   "t": 1798172762000
-  },
-  {
-   "slug": "dhar-cleanliness-ranking-improves-prt",
-   "url": "https://www.patrika.com/dhar-news/dhar-cleanliness-ranking-improves-prt-21306779",
-   "title": "Dhar News: धार सफाई रैंकिंग में 47 से 24वें स्थान पर, संभाग में दूसरा स्थान",
-   "t": 1798172750000
-  },
-  {
-   "slug": "alwar-blindfolded-abducted-driven-for-hours-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-blindfolded-abducted-driven-for-hours-prt-21304059",
-   "title": "Alwar News: मेरी आंखों पर पट्टी बांध दी, डेढ़ घंटे तक कार में घुमाते रहे",
-   "t": 1798172748000
-  },
-  {
-   "slug": "gold-silver-price-rise-today-know-rates-in-delhi-jaipur-mumbai",
-   "url": "https://www.patrika.com/business-news/gold-silver-price-rise-today-know-rates-in-delhi-jaipur-mumbai-21307744",
-   "title": "Gold Silver Price Today: सोने-चांदी की हाजिर कीमतों में आज भी तेजी, जानिए दिल्ली, मुंबई और कोलकाता समेत बड़े शहरों में भाव",
-   "t": 1798172721000
-  },
-  {
-   "slug": "gonda-mankapur-muskanwa-road-accident-two-youths-death-bolero",
-   "url": "https://www.patrika.com/gonda-news/gonda-mankapur-muskanwa-road-accident-two-youths-death-bolero-21307864",
-   "title": "गोंडा में बोलेरो की टक्कर से दो युवकों की मौत, एक ने मौके पर तोड़ा दम, दूसरे की अस्पताल में गई जान",
-   "t": 1798172667000
-  },
-  {
-   "slug": "jhunjhunu-food-poisoning-accusation-carrot-dessert-prt",
-   "url": "https://www.patrika.com/jhunjhunu-news/jhunjhunu-food-poisoning-accusation-carrot-dessert-prt-21304120",
-   "title": "Jhunjhunu News: गाजर का हलवा खाने से फूड पॉइजनिंग होने का आरोप, दो परिवारों ने एसडीएम से की शिकायत",
-   "t": 1798172662000
-  },
-  {
-   "slug": "karauli-congress-nitesh-nagarwal-elected-head-prt",
-   "url": "https://www.patrika.com/karauli-news/karauli-congress-nitesh-nagarwal-elected-head-prt-21304143",
-   "title": "Karauli News: शेरपुर-सूरौठ पंचायत समिति में कांग्रेस के नीतेश नागरवाल बने प्रधान",
-   "t": 1798172655000
-  },
-  {
-   "slug": "barmer-four-modern-labs-balotra-college-prt",
-   "url": "https://www.patrika.com/barmer-news/barmer-four-modern-labs-balotra-college-prt-21304148",
-   "title": "चार साल का इंतजार खत्म, बालोतरा कॉलेज में बनेंगी चार आधुनिक प्रयोगशालाएं",
-   "t": 1798172650000
-  },
-  {
-   "slug": "bharatpur-kp-drain-soil-mining-mafia-control-prt",
-   "url": "https://www.patrika.com/bharatpur-news/bharatpur-kp-drain-soil-mining-mafia-control-prt-21304186",
-   "title": "Bharatpur News: केपी ड्रेन पर मिट्टी खनन माफियाओं का कब्जा,बेखबर जल संसाधन विभाग!",
-   "t": 1798172636000
-  },
-  {
-   "slug": "rajsamand-sanskrit-language-proper-place-in-census-prt",
-   "url": "https://www.patrika.com/rajsamand-news/rajsamand-sanskrit-language-proper-place-in-census-prt-21304714",
-   "title": "Rajsamand News: जनगणना में संस्कृत भाषा को भी मिले समुचित स्थानः नीरज शर्मा",
-   "t": 1798172496000
-  },
-  {
-   "slug": "jhalawar-old-lifts-condemned-new-installation-approved-prt",
-   "url": "https://www.patrika.com/jhalawar-news/jhalawar-old-lifts-condemned-new-installation-approved-prt-21304825",
-   "title": "Jhalawar News: 18 साल पुरानी लिफ्टें कंडम, कंपनी ने मरम्मत से किया इनकार, 70 लाख में लगेंगी नई",
-   "t": 1798172462000
-  },
-  {
-   "slug": "chittorgarh-third-cleanliness-ranking-prt",
-   "url": "https://www.patrika.com/chittorgarh-news/chittorgarh-third-cleanliness-ranking-prt-21304863",
-   "title": "Chittorgarh News: स्वच्छता रैकिंग में चित्तौडगढ़ तीसरे स्थान पर, प्रदेश में 9वीं रैंक",
-   "t": 1798172455000
-  },
-  {
-   "slug": "nagaur-udaan-2026-talent-honour-education-arts-prt",
-   "url": "https://www.patrika.com/nagaur-news/nagaur-udaan-2026-talent-honour-education-arts-prt-21304877",
-   "title": "Nagaur News: ‘उड़ान-2026’ में शिक्षा, कला, खेल और समाजसेवा की प्रतिभाओं का सम्मान",
-   "t": 1798172445000
-  },
-  {
-   "slug": "jodhpur-digital-monitoring-mineral-transport-records-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-digital-monitoring-mineral-transport-records-prt-21304831",
-   "title": "Jodhpur News: खनिज परिवहन पर डिजिटल पहरा, अब हर गतिविधि का रहेगा रिकॉर्ड",
-   "t": 1798172401000
-  },
-  {
-   "slug": "kota-shop-vandalism-clothing-theft-arrests-prt",
-   "url": "https://www.patrika.com/kota-news/kota-shop-vandalism-clothing-theft-arrests-prt-21304839",
-   "title": "रामगंजमंडी में दुकान में तोड़फोड़ कर कपड़े लूटने वाले दो आरोपी 24 घंटे में गिरफ्तार",
-   "t": 1798172396000
-  },
-  {
-   "slug": "pali-anganwadi-dangerous-staircase-journey-prt",
-   "url": "https://www.patrika.com/pali-news/pali-anganwadi-dangerous-staircase-journey-prt-21304845",
-   "title": "मारवाड़ जंक्शन: आंगनबाड़ी में जोखिम भरी सीढ़ियों का सफर!",
-   "t": 1798172386000
-  },
-  {
-   "slug": "alwar-demand-civil-court-narayanpur-memorandum-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-demand-civil-court-narayanpur-memorandum-prt-21304850",
-   "title": "Alwar News: नारायणपुर में सिविल कोर्ट खुलवाने की मांग, वकीलों ने विधायक को सौंपा ज्ञापन",
-   "t": 1798172374000
-  },
-  {
-   "slug": "ajmer-demand-kekri-district-black-day-prt",
-   "url": "https://www.patrika.com/ajmer-news/ajmer-demand-kekri-district-black-day-prt-21304858",
-   "title": "Ajmer News: केकड़ी जिला बहाली की मांग, अधिवक्ताओं ने मनाया ब्लैक डे",
-   "t": 1798172368000
-  },
-  {
-   "slug": "gandhi-sagar-dam-gate-opened-for-rabi-crop-irrigation-mandsaur",
-   "url": "https://www.patrika.com/mandsaur-news/gandhi-sagar-dam-gate-opened-for-rabi-crop-irrigation-mandsaur-21308114",
-   "title": "रबी फसलों की सिंचाई के लिए आधी रात को खोला गया गांधीसागर बांध का गेट, मंदसौर के किसानों को राहत",
-   "t": 1798172365000
-  },
-  {
-   "slug": "chittorgarh-krishna-birth-celebration-vishnu-avatars-prt",
-   "url": "https://www.patrika.com/chittorgarh-news/chittorgarh-krishna-birth-celebration-vishnu-avatars-prt-21304932",
-   "title": "Chittorgarh News: भागवत कथा में मनाया कृष्ण जन्मोत्सव, सुनाए विष्णु के 24 अवतार",
-   "t": 1798172286000
-  },
-  {
-   "slug": "manoj-jarange-patil-hunger-strike-seventh-day-parbhani-bandh-maratha-reservation",
-   "url": "https://www.patrika.com/mumbai-news/manoj-jarange-patil-hunger-strike-seventh-day-parbhani-bandh-maratha-reservation-21308062",
-   "title": "मनोज जरांगे पाटिल की भूख हड़ताल सातवें दिन भी जारी, तबीयत बिगड़ी; आज परभणी बंद का ऐलान",
-   "t": 1798172260000
-  },
-  {
-   "slug": "alwar-players-shine-state-cross-country-championship-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-players-shine-state-cross-country-championship-prt-21305077",
-   "title": "Alwar News: स्टेट क्रॉस कंट्री चैंपियनशिप में खिलाड़ियों ने दिखाया दम-खम",
-   "t": 1798172212000
-  },
-  {
-   "slug": "sri-ganganagar-police-seize-drug-money-hawala-prt",
-   "url": "https://www.patrika.com/sri-ganganagar-news/sri-ganganagar-police-seize-drug-money-hawala-prt-21305080",
-   "title": "Sri Ganganagar News: पुलिस ने 33.70 लाख की ड्रग मनी पकड़ी, पाकिस्तान हवाला नेटवर्क का खुलासा",
-   "t": 1798172206000
-  },
-  {
-   "slug": "jhalawar-bareda-demand-full-submergence-protest-prt",
-   "url": "https://www.patrika.com/jhalawar-news/jhalawar-bareda-demand-full-submergence-protest-prt-21304869",
-   "title": "Jhalawar News: बरेड़ा को पूर्ण डूब क्षेत्र में शामिल करने की मांग, पांच घंटे किया प्रदर्शन",
-   "t": 1798172143000
-  },
-  {
-   "slug": "baran-water-pipeline-damage-frequent-leaks-prt",
-   "url": "https://www.patrika.com/baran-news/baran-water-pipeline-damage-frequent-leaks-prt-21304871",
-   "title": "Baran News: जगह-जगह खुदाई से टूट रही पेयजल लाइनें, मरम्मत के बाद फिर रिसाव",
-   "t": 1798172102000
-  },
-  {
-   "slug": "barmer-consumer-rights-neglect-awareness-needed-prt",
-   "url": "https://www.patrika.com/barmer-news/barmer-consumer-rights-neglect-awareness-needed-prt-21304881",
-   "title": "बालोतरा: उपभोक्ता अधिकारों की अनदेखी पड़ेगी भारी, जागरूक रहने की जरूरत",
-   "t": 1798172088000
-  },
-  {
-   "slug": "bharatpur-drain-construction-quality-questions-prt",
-   "url": "https://www.patrika.com/bharatpur-news/bharatpur-drain-construction-quality-questions-prt-21304898",
-   "title": "Bharatpur News: विमल कुण्ड परिक्रमा मार्ग पर नाली निर्माण की गुणवत्ता पर सवाल",
-   "t": 1798172074000
-  },
-  {
-   "slug": "mitchell-marsh-first-reaction-on-psl-deal-after-leaving-ipl-2027-know-full-story",
-   "url": "https://www.patrika.com/cricket-news/mitchell-marsh-first-reaction-on-psl-deal-after-leaving-ipl-2027-know-full-story-21307843",
-   "title": "अचानक IPL छोड़ने वाले मिचेल मार्श ने पहली बार तोड़ी चुप्पी, बताया किस वजह से लिया इतना बड़ा फैसला",
-   "t": 1798172054000
-  },
-  {
-   "slug": "jalore-lawyers-protection-act-demanded-prt",
-   "url": "https://www.patrika.com/jalore-news/jalore-lawyers-protection-act-demanded-prt-21304934",
-   "title": "Jalore News: अधिवक्ताओं की सुरक्षा के लिए प्रोटेक्शन एक्ट लागू करने की मांग",
-   "t": 1798172036000
-  },
-  {
-   "slug": "banswara-job-fair-1125-youth-registered-310-selected-1400-vacancies",
-   "url": "https://www.patrika.com/banswara-news/banswara-job-fair-1125-youth-registered-310-selected-1400-vacancies-21304947",
-   "title": "आठवीं पास से पोस्ट ग्रेजुएट तक को नौकरी का मौका, बांसवाड़ा रोजगार मेले में 310 युवाओं का चयन",
-   "t": 1798171920000
-  },
-  {
-   "slug": "matnar-hills-sunrise-view-bastar-tourism",
-   "url": "https://www.patrika.com/jagdalpur-news/matnar-hills-sunrise-view-bastar-tourism-21307697",
-   "title": "Bastar Tourism: मटनार की पहाड़ियों पर सूर्योदय से पहले पर्यटकों की भीड़, दिखता है अद्भुत नजारा",
-   "t": 1798171707000
-  },
-  {
-   "slug": "jhabua-lalit-shah-elected-president-dasha-neema-prt",
-   "url": "https://www.patrika.com/jhabua-news/jhabua-lalit-shah-elected-president-dasha-neema-prt-21306481",
-   "title": "Jhabua News: दशा नीमा समाज झाबुआ के अध्यक्ष बने ललित शाह, कार्तिक नीमा सचिव नियुक्त",
-   "t": 1798171684000
-  },
-  {
-   "slug": "neemuch-student-scientists-exhibition-pmshri-school-prt",
-   "url": "https://www.patrika.com/neemuch-news/neemuch-student-scientists-exhibition-pmshri-school-prt-21306488",
-   "title": "Neemuch News: बाल वैज्ञानिकों की प्रतिभा से सजी पीएमश्री कन्या उमावि कुकड़ेश्वर की प्रदर्शनी",
-   "t": 1798171669000
-  },
-  {
-   "slug": "sehore-jabalpur-defeats-sanchi-warriors-seven-zero-prt",
-   "url": "https://www.patrika.com/sehore-news/sehore-jabalpur-defeats-sanchi-warriors-seven-zero-prt-21306500",
-   "title": "Sehore News: एकतरफा मुकाबले में जबलपुर ने सांची वारियर्स को 7-0 से दी करारी शिकस्त",
-   "t": 1798171653000
-  },
-  {
-   "slug": "tikamgarh-public-grievance-camp-collector-dialogue-prt",
-   "url": "https://www.patrika.com/tikamgarh-news/tikamgarh-public-grievance-camp-collector-dialogue-prt-21306524",
-   "title": "Tikamgarh News: गिदखिनी में जन समस्या निवारण शिविर, कलेक्टर ने ग्रामीणों से किया सीधा संवाद",
-   "t": 1798171637000
-  },
-  {
-   "slug": "jodhpur-core-commander-tests-drone-anti-drone-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-core-commander-tests-drone-anti-drone-prt-21304944",
-   "title": "Jodhpur News: कोर कमाण्डर ने पोकरण में परखी ड्रोन और एंटी-ड्रोन तकनीक",
-   "t": 1798171610000
-  },
-  {
-   "slug": "churu-hospital-mismanagement-workers-protest-prt",
-   "url": "https://www.patrika.com/churu-news/churu-hospital-mismanagement-workers-protest-prt-21304956",
-   "title": "Churu News: छापर अस्पताल की अव्यवस्थाओं पर कार्यकर्ताओं ने जताई नाराजगी",
-   "t": 1798171521000
-  },
-  {
-   "slug": "churu-collision-two-dumpers-two-tractors-pickup-prt",
-   "url": "https://www.patrika.com/churu-news/churu-collision-two-dumpers-two-tractors-pickup-prt-21304985",
-   "title": "सादुलपुर: रामपुरा मोड़ पर दो डंपर और दो ट्रैक्टरों में भिड़ंत, पिकअप भी क्षतिग्रस्त",
-   "t": 1798171486000
-  },
-  {
-   "slug": "baran-neelam-chaudhary-wins-pradhan-election-prt",
-   "url": "https://www.patrika.com/baran-news/baran-neelam-chaudhary-wins-pradhan-election-prt-21304989",
-   "title": "Baran News: किशनगंज प्रधान चुनाव में नीलम चौधरी ने मारी बाजी",
-   "t": 1798171476000
-  },
-  {
-   "slug": "mc-stan-bigg-boss-16-trophy-carter-road-giveaway-footpath-video-replica-rumours",
-   "url": "https://www.patrika.com/entertainment-news/mc-stan-bigg-boss-16-trophy-carter-road-giveaway-footpath-video-replica-rumours-21307242",
-   "title": "टॉयलेट के बाद अब MC Stan ने सड़क पर फेंकी ‘बिग बॉस’ की जीती हुई ट्रॉफी, बढ़ा विवाद",
-   "t": 1798171450000
-  },
-  {
-   "slug": "ashoknagar-arjun-cup-cricket-new-format-six-prt",
-   "url": "https://www.patrika.com/ashoknagar-news/ashoknagar-arjun-cup-cricket-new-format-six-prt-21306389",
-   "title": "Ashoknagar News: नए अंदाज में होगा अर्जुन कप क्रिकेट का रोमांच, छह मंडलों में होंगे मुकाबले",
-   "t": 1798171450000
-  },
-  {
-   "slug": "ratlam-143-connections-cut-residents-reach-corporation-prt",
-   "url": "https://www.patrika.com/ratlam-news/ratlam-143-connections-cut-residents-reach-corporation-prt-21306376",
-   "title": "Ratlam News: अब तक 143 कनेक्शन काटे, बोहरा बाखल के रहवासी पहुंचे निगम",
-   "t": 1798171438000
-  },
-  {
-   "slug": "bikaner-dense-fog-disrupts-daily-life-prt",
-   "url": "https://www.patrika.com/bikaner-news/bikaner-dense-fog-disrupts-daily-life-prt-21305009",
-   "title": "महाजन: दिनभर घने कोहरे से जनजीवन अस्त व्यस्त",
-   "t": 1798171418000
-  },
-  {
-   "slug": "alwar-swami-shraddhanand-centenary-celebration-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-swami-shraddhanand-centenary-celebration-prt-21305028",
-   "title": "तिजारा: स्वामी श्रद्धानन्द की बलिदान शताब्दी तिजारा में मनाई",
-   "t": 1798171398000
-  },
-  {
-   "slug": "ashoknagar-bmc-center-to-boost-milk-production-prt",
-   "url": "https://www.patrika.com/ashoknagar-news/ashoknagar-bmc-center-to-boost-milk-production-prt-21306373",
-   "title": "Ashoknagar News: दूध उत्पादन को बढ़ावा देने नईसराय में स्थापित होगा बीएमसी केंद्र",
-   "t": 1798171380000
-  },
-  {
-   "slug": "chittorgarh-free-eye-camp-inspection-today-prt",
-   "url": "https://www.patrika.com/chittorgarh-news/chittorgarh-free-eye-camp-inspection-today-prt-21305054",
-   "title": "निम्बाहेड़ा में आज लगेगा निःशुल्क नेत्र चिकित्सा शिविर, तैयारियों का लिया जायजा",
-   "t": 1798171359000
-  },
-  {
-   "slug": "udaipur-conversion-suspected-at-christmas-event-prt",
-   "url": "https://www.patrika.com/udaipur-news/udaipur-conversion-suspected-at-christmas-event-prt-21305065",
-   "title": "सलूम्बर: क्रिसमस व नववर्ष मिलन समारोह की आड़ में धर्मांतरण की आशंका, जांच की मांग",
-   "t": 1798171349000
-  },
-  {
-   "slug": "sagar-school-teachers-home-tuition-girls-prt",
-   "url": "https://www.patrika.com/sagar-news/sagar-school-teachers-home-tuition-girls-prt-21307180",
-   "title": "Sagar News: रविशंकर स्कूल की पहल, शिक्षक घर जाकर बेटियों को पढ़ा रहे",
-   "t": 1798171349000
-  },
-  {
-   "slug": "jhunjhunu-dense-fog-morning-low-visibility-cold-prt",
-   "url": "https://www.patrika.com/jhunjhunu-news/jhunjhunu-dense-fog-morning-low-visibility-cold-prt-21305069",
-   "title": "Jhunjhunu weather News: सुबह दस बजे तक छाया घना कोहरा, दृश्यता महज 50 मीटर…छूटी कंपकंपी",
-   "t": 1798171338000
-  },
-  {
-   "slug": "ratlam-water-theft-from-sanawada-lake-prt",
-   "url": "https://www.patrika.com/ratlam-news/ratlam-water-theft-from-sanawada-lake-prt-21306363",
-   "title": "Ratlam News: प्रतिबंध के बावजूद सनावदा तालाब से हो रहा पानी चोरी",
-   "t": 1798171327000
-  },
-  {
-   "slug": "rajsamand-speeding-tractor-hits-boy-death-prt",
-   "url": "https://www.patrika.com/rajsamand-news/rajsamand-speeding-tractor-hits-boy-death-prt-21305089",
-   "title": "आमेट: तेज रफ्तार ट्रैक्टर की टक्कर से 16 वर्षीय बालक की मौत, सात घंटे बाद उठाया शव",
-   "t": 1798171300000
-  },
-  {
-   "slug": "barmer-new-committee-oath-religious-event-prt",
-   "url": "https://www.patrika.com/barmer-news/barmer-new-committee-oath-religious-event-prt-21305094",
-   "title": "Barmer News: नवगठित कार्यकारिणी ने ली शपथ, गो भगवन संकीर्तन आयोजित",
-   "t": 1798171273000
-  },
-  {
-   "slug": "sehore-students-oath-transparent-accountable-system-prt",
-   "url": "https://www.patrika.com/sehore-news/sehore-students-oath-transparent-accountable-system-prt-21307208",
-   "title": "Sehore News: आष्टा में विद्यार्थियों ने ली पारदर्शी और जवाबदेह व्यवस्था की शपथ",
-   "t": 1798171260000
-  },
-  {
-   "slug": "jaisalmer-cattle-on-highway-cause-accidents-bull-prt",
-   "url": "https://www.patrika.com/jaisalmer-news/jaisalmer-cattle-on-highway-cause-accidents-bull-prt-21305102",
-   "title": "हाईवे पर गोवंश की मौजूदगी बनी हादसों की वजह, पर्यटकों को कार से टकराकर बैल की मौत",
-   "t": 1798171238000
-  },
-  {
-   "slug": "jodhpur-festival-welcome-city-decorated-lights-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-festival-welcome-city-decorated-lights-prt-21305110",
-   "title": "फलोदी: कुरजां महोत्सव के स्वागत में सजा फलोदी, रोशनी से जगमगाए चौराहे",
-   "t": 1798171229000
-  },
-  {
-   "slug": "ashoknagar-children-gave-message-of-patriotism-respect-prt",
-   "url": "https://www.patrika.com/ashoknagar-news/ashoknagar-children-gave-message-of-patriotism-respect-prt-21307215",
-   "title": "Ashoknagar News: वार्षिकोत्सव में बच्चों ने देशभक्ति और बुजुर्ग सम्मान का संदेश दिया",
-   "t": 1798171148000
-  },
-  {
-   "slug": "bharatpur-lawyers-submit-memorandum-over-incident-prt",
-   "url": "https://www.patrika.com/bharatpur-news/bharatpur-lawyers-submit-memorandum-over-incident-prt-21305122",
-   "title": "रूपवास: अजमेर की घटना से आक्रोशित वकीलों ने एसडीएम को सौपा ज्ञापन",
-   "t": 1798171148000
-  },
-  {
-   "slug": "jaisalmer-gps-collared-desert-fox-hunting-arrest-prt",
-   "url": "https://www.patrika.com/jaisalmer-news/jaisalmer-gps-collared-desert-fox-hunting-arrest-prt-21305126",
-   "title": "Jaisalmer News: जीपीएस कॉलर वाली मरु लोमड़ी के शिकार मामले में चौथा आरोपी गिरफ्तार",
-   "t": 1798171138000
-  },
-  {
-   "slug": "bikaner-stray-dogs-attack-eleven-sheep-prt",
-   "url": "https://www.patrika.com/bikaner-news/bikaner-stray-dogs-attack-eleven-sheep-prt-21305128",
-   "title": "छत्तरगढ़: सादोलाई में बेसहारा कुत्तों का आतंक, बाड़े में घुसकर 11 भेड़ों को बनाया शिकार",
-   "t": 1798171109000
-  },
-  {
-   "slug": "jhunjhunu-students-experience-temple-carvings-ancient-science-prt",
-   "url": "https://www.patrika.com/jhunjhunu-news/jhunjhunu-students-experience-temple-carvings-ancient-science-prt-21305136",
-   "title": "Jhunjhunu News: विद्यार्थियों ने मंदिरों की नक्काशी और प्राचीन विज्ञान का अनुभव किया",
-   "t": 1798171098000
-  },
-  {
-   "slug": "chittorgarh-mahadev-family-unity-in-adversity-message-prt",
-   "url": "https://www.patrika.com/chittorgarh-news/chittorgarh-mahadev-family-unity-in-adversity-message-prt-21305142",
-   "title": "Chittorgarh News: महादेव का परिवार प्रतिकूलता में साथ रहने का बड़ा दर्शन: संत दिग्विजय राम",
-   "t": 1798171092000
-  },
-  {
-   "slug": "banswara-potholes-obstruct-faith-journey-prt",
-   "url": "https://www.patrika.com/banswara-news/banswara-potholes-obstruct-faith-journey-prt-21305155",
-   "title": "कुशलगढ़: बामनिया में आस्था की राह में गड्ढों का ‘ग्रहण’",
-   "t": 1798171087000
-  },
-  {
-   "slug": "churu-declare-district-drought-farmers-protest-prt",
-   "url": "https://www.patrika.com/churu-news/churu-declare-district-drought-farmers-protest-prt-21305157",
-   "title": "Churu News: जिले को घोषित करें अकालग्रस्त, भारतीय किसान संघ ने किया प्रदर्शन",
-   "t": 1798171078000
-  },
-  {
-   "slug": "ajmer-acharya-welcomed-with-monks-procession-prt",
-   "url": "https://www.patrika.com/ajmer-news/ajmer-acharya-welcomed-with-monks-procession-prt-21305163",
-   "title": "Ajmer News: 50 से अधिक मुनियों के संघ के संग कादेड़ा पहुंचे आचार्य, पुष्पवर्षा से किया स्वागत",
-   "t": 1798171072000
-  },
-  {
-   "slug": "rajsamand-car-accident-social-welfare-deputy-director-deependra-singh-shekhawat-dies",
-   "url": "https://www.patrika.com/rajsamand-news/rajsamand-car-accident-social-welfare-deputy-director-deependra-singh-shekhawat-dies-21307683",
-   "title": "राजसमंद में दर्दनाक हादसा: 30 फीट गहरे गड्ढे में गिरी कार, समाज कल्याण विभाग के उपनिदेशक की मौत",
-   "t": 1798171060000
-  },
-  {
-   "slug": "bassi-car-robbery-gang-busted-arrests-prt",
-   "url": "https://www.patrika.com/bassi-news/bassi-car-robbery-gang-busted-arrests-prt-21305171",
-   "title": "Bassi News: कार से लूट करने वाली गैंग का पर्दाफाश, दो बदमाश गिरफ्तार",
-   "t": 1798171035000
-  },
-  {
-   "slug": "indore-tb-screening-through-cough-sound-prt",
-   "url": "https://www.patrika.com/indore-news/indore-tb-screening-through-cough-sound-prt-21307217",
-   "title": "Indore News: खांसी की आवाज से होगी टीबी की स्क्रीनिंग",
-   "t": 1798171029000
-  },
-  {
-   "slug": "bharatpur-medical-camp-eye-disease-diagnosis-prt",
-   "url": "https://www.patrika.com/bharatpur-news/bharatpur-medical-camp-eye-disease-diagnosis-prt-21305178",
-   "title": "भुसावर: शिविर में 145 रोगियों ने कराई जांच, 70 रोगी पाए गए मोतियाबिन्दग्रस्त",
-   "t": 1798170977000
-  },
-  {
-   "slug": "udaipur-sixty-day-action-plan-goals-prt",
-   "url": "https://www.patrika.com/udaipur-news/udaipur-sixty-day-action-plan-goals-prt-21305183",
-   "title": "Udaipur News: 60 दिवसीय कार्ययोजना के लक्ष्यों को समय पर करें पूरा",
-   "t": 1798170967000
-  },
-  {
-   "slug": "hawala-network-rajasthan-haryana-punjab-prt",
-   "url": "https://www.patrika.com/sri-ganganagar-news/hawala-network-rajasthan-haryana-punjab-prt-21305204",
-   "title": "पाकिस्तान से चल रहा राजस्थान, हरियाणा और पंजाब में हवाला का कारोबार",
-   "t": 1798170870000
-  },
-  {
-   "slug": "sirohi-mount-abu-sharad-festival-begins-prt",
-   "url": "https://www.patrika.com/sirohi-news/sirohi-mount-abu-sharad-festival-begins-prt-21305201",
-   "title": "Sirohi News: सात दिन तक उत्सव के रंगों में रंगेगा माउंट आबू, आज से शरद महोत्सव का आगाज",
-   "t": 1798170834000
-  },
-  {
-   "slug": "alwar-aryika-purnamati-visit-jain-temple-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-aryika-purnamati-visit-jain-temple-prt-21305212",
-   "title": "तिजारा: देहरा जैन तीर्थ में पहली बार आर्यिका पूर्णमति आएंगी, 105 फीट ध्वज स्थापित होगा",
-   "t": 1798170772000
-  },
-  {
-   "slug": "sawai-madhopur-sixty-thousand-pray-peace-unity-prt",
-   "url": "https://www.patrika.com/sawai-madhopur-news/sawai-madhopur-sixty-thousand-pray-peace-unity-prt-21305217",
-   "title": "मलारना डूंगर: 60 हजार लोगों के हाथ उठे दुआ में, अमन-चैन और भाईचारे का दिया पैगाम",
-   "t": 1798170763000
-  },
-  {
-   "slug": "alwar-trucks-trailers-no-entry-accident-risk-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-trucks-trailers-no-entry-accident-risk-prt-21305222",
-   "title": "बहरोड़: नो एंट्री में ट्रक-ट्रेलर दौड़ रहे, प्रशासन नहीं चेता, हादसों का खतरा",
-   "t": 1798170753000
-  },
-  {
-   "slug": "chittorgarh-csr-units-participate-fort-festival-prt",
-   "url": "https://www.patrika.com/chittorgarh-news/chittorgarh-csr-units-participate-fort-festival-prt-21305237",
-   "title": "Chittorgarh News: फोर्ट फेस्टिवल और स्वदेशी महोत्सव में भागीदार बनेंगी सीएसआर इकाइयां",
-   "t": 1798170667000
-  },
-  {
-   "slug": "jodhpur-wanted-opium-supplier-arrested-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-wanted-opium-supplier-arrested-prt-21305242",
-   "title": "Jodhpur News: तीन साल से फरार 10 हजार रुपए का इनामी डोडा पोस्त सप्लायर गिरफ्तार",
-   "t": 1798170657000
-  },
-  {
-   "slug": "jhunjhunu-cmho-surprise-inspection-chc-phc-prt",
-   "url": "https://www.patrika.com/jhunjhunu-news/jhunjhunu-cmho-surprise-inspection-chc-phc-prt-21305245",
-   "title": "Jhunjhunu News: सीएमएचओ ने सीएचसी जाखल व पीएचसी सोंथली का किया औचक निरीक्षण",
-   "t": 1798170649000
-  },
-  {
-   "slug": "ajmer-cyber-attack-registration-department-website-prt",
-   "url": "https://www.patrika.com/ajmer-news/ajmer-cyber-attack-registration-department-website-prt-21305254",
-   "title": "पंजीयन एवं मुद्रांक विभाग की वेबसाइट पर साइबर अटैक, 1 अरब से ज्यादा की आय प्रभावित",
-   "t": 1798170617000
-  },
-  {
-   "slug": "karauli-cold-winds-increase-chill-rain-forecast-prt",
-   "url": "https://www.patrika.com/karauli-news/karauli-cold-winds-increase-chill-rain-forecast-prt-21305261",
-   "title": "Karauli weather News: सर्द हवाओं से बढ़ी ठिठुरन, आज व कल मावठ के आसार",
-   "t": 1798170604000
-  },
-  {
-   "slug": "jaisalmer-experts-discuss-consumer-safety-digital-market-prt",
-   "url": "https://www.patrika.com/jaisalmer-news/jaisalmer-experts-discuss-consumer-safety-digital-market-prt-21305269",
-   "title": "Jaisalmer News: डिजिटल बाजार में उपभोक्ता सुरक्षा की नई चुनौतियों पर विशेषज्ञों ने किया मंथन",
-   "t": 1798170593000
-  },
-  {
-   "slug": "banswara-street-play-promotes-road-safety-prt",
-   "url": "https://www.patrika.com/banswara-news/banswara-street-play-promotes-road-safety-prt-21305274",
-   "title": "Banswara News: सड़कों पर घूमे यमराज, गांधी मूर्ति तिराहे पर नुक्कड़ नाटक से सड़क सुरक्षा का संदेश",
-   "t": 1798170587000
-  },
-  {
-   "slug": "churu-medical-college-hospital-construction-complete-prt",
-   "url": "https://www.patrika.com/churu-news/churu-medical-college-hospital-construction-complete-prt-21305278",
-   "title": "Churu News: जनवरी तक पूरे होंगे मेडिकल कॉलेज और नए अस्पताल के अधूरे काम, विधायक ने दिए निर्देश",
-   "t": 1798170579000
-  },
-  {
-   "slug": "ajmer-sdm-prepares-camp-action-plan-prt",
-   "url": "https://www.patrika.com/ajmer-news/ajmer-sdm-prepares-camp-action-plan-prt-21305292",
-   "title": "सरवाड़: शिविरों की तैयारी में जुटे, एसडीएम ने तय की 60 दिवसीय कार्ययोजना",
-   "t": 1798170569000
-  },
-  {
-   "slug": "bharatpur-panchparameshti-significance-in-jainism-prt",
-   "url": "https://www.patrika.com/bharatpur-news/bharatpur-panchparameshti-significance-in-jainism-prt-21305331",
-   "title": "कामवन: जैन धर्म में पंचपरमेष्ठी का विशेष महत्व है – जैनाचार्य विनीत सागर",
-   "t": 1798170558000
-  },
-  {
-   "slug": "jaipur-illegal-soil-mining-grazing-land-pipeline-prt",
-   "url": "https://www.patrika.com/jaipur-news/jaipur-illegal-soil-mining-grazing-land-pipeline-prt-21305361",
-   "title": "Jaipur News: चरागाह भूमि में फिर मिट्टी का खनन, पाइपलाइन तोड़ी",
-   "t": 1798170547000
-  },
-  {
-   "slug": "barmer-sant-ravidas-message-equality-humanity-prt",
-   "url": "https://www.patrika.com/barmer-news/barmer-sant-ravidas-message-equality-humanity-prt-21305301",
-   "title": "Barmer News: संत रविदास ने समाज को समरसता, समानता, सद्भाव एवं मानवीय मूल्यों का संदेश दिया",
-   "t": 1798170475000
-  },
-  {
-   "slug": "sawai-madhopur-medical-college-construction-to-resume-prt",
-   "url": "https://www.patrika.com/sawai-madhopur-news/sawai-madhopur-medical-college-construction-to-resume-prt-21305306",
-   "title": "Sawai Madhopur News: मेडिकल कॉलेज का अटका निर्माण जल्द शुरू कराने के निर्देश",
-   "t": 1798170471000
-  },
-  {
-   "slug": "udaipur-youth-excel-in-batting-bowling-fielding-prt",
-   "url": "https://www.patrika.com/udaipur-news/udaipur-youth-excel-in-batting-bowling-fielding-prt-21305308",
-   "title": "सलूम्बर: खेल मैदान पर युवाओं ने दिखाया बल्लेबाजी, गेंदबाजी और क्षेत्ररक्षण में दम",
-   "t": 1798170462000
-  },
-  {
-   "slug": "bikaner-directorate-monitoring-skill-assessment-control-room-prt",
-   "url": "https://www.patrika.com/bikaner-news/bikaner-directorate-monitoring-skill-assessment-control-room-prt-21305338",
-   "title": "बीकानेर: दक्षता आकलन पर निदेशालय से ब्लॉक तक रहेगी नजर, कंट्रोल रूम गठित",
-   "t": 1798170455000
-  },
-  {
-   "slug": "jodhpur-bhutan-team-big-win-five-goals-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-bhutan-team-big-win-five-goals-prt-21305343",
-   "title": "Jodhpur News: बारगालो के पांच गोल से भूटानी टीम की बड़ी जीत",
-   "t": 1798170445000
-  },
-  {
-   "slug": "jodhpur-farmers-protest-power-cuts-disccom-office-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-farmers-protest-power-cuts-disccom-office-prt-21305350",
-   "title": "भोपालगढ़: बिजली कटौती से परेशान किसानों ने डिस्कॉम कार्यालय घेरा, अधिकारियों को सुनाई समस्याएं",
-   "t": 1798170441000
-  },
-  {
-   "slug": "rajasthan-teachers-transfer-promotion-27-demands-husband-wife-posting-in-same-district",
-   "url": "https://www.patrika.com/sawai-madhopur-news/rajasthan-teachers-transfer-promotion-27-demands-husband-wife-posting-in-same-district-21303555",
-   "title": "राजस्थान में शिक्षकों के तबादले और प्रमोशन का मुद्दा फिर गरमाया, पति-पत्नी की एक ही जिले में पोस्टिंग समेत रखीं 27 मांगें",
-   "t": 1798170342000
-  },
-  {
-   "slug": "rewa-office-hours-extension-not-right-employees-prt",
-   "url": "https://www.patrika.com/rewa-news/rewa-office-hours-extension-not-right-employees-prt-21307229",
-   "title": "Rewa News: कर्मचारी भी सरकार के ही अंग, आफिस का समय बढ़ाना ठीक नहीं",
-   "t": 1798170336000
-  },
-  {
-   "slug": "barmer-supermoon-seen-people-take-selfies-prt",
-   "url": "https://www.patrika.com/barmer-news/barmer-supermoon-seen-people-take-selfies-prt-21305366",
-   "title": "गडरारोड में नजर आया सुपर मून, कस्बेवासियों ने कैद किया मोबाइल में, ली सेल्फी",
-   "t": 1798170328000
-  },
-  {
-   "slug": "jodhpur-bhagwat-katha-procession-concludes-devotees-gather-prt",
-   "url": "https://www.patrika.com/jodhpur-news/jodhpur-bhagwat-katha-procession-concludes-devotees-gather-prt-21305369",
-   "title": "बालेसर: संतोड़ा में श्रीमद् भागवत कथा शोभायात्रा के साथ समापन,उमड़े श्रद्धालु",
-   "t": 1798170320000
-  },
-  {
-   "slug": "bharatpur-atal-job-fair-youths-selected-prt",
-   "url": "https://www.patrika.com/bharatpur-news/bharatpur-atal-job-fair-youths-selected-prt-21305383",
-   "title": "Bharatpur News: अटल रोजगार मेले में 856 युवाओं का प्रारंभिक चयन",
-   "t": 1798170309000
-  },
-  {
-   "slug": "jaisalmer-teachers-convention-government-demands-prt",
-   "url": "https://www.patrika.com/jaisalmer-news/jaisalmer-teachers-convention-government-demands-prt-21305390",
-   "title": "रामदेवरा में शिक्षक अधिवेशन संपन्न, चौदह सूत्रीय मांगों पर सरकार से मांगा समाधान",
-   "t": 1798170299000
-  },
-  {
-   "slug": "bharatpur-artists-perform-children-show-talent-prt",
-   "url": "https://www.patrika.com/bharatpur-news/bharatpur-artists-perform-children-show-talent-prt-21305407",
-   "title": "Bharatpur News: कलाकारों ने दी प्रस्तुति, बच्चों ने दिखाया हुनर",
-   "t": 1798170288000
-  },
-  {
-   "slug": "jaisalmer-free-legal-aid-military-families-prt",
-   "url": "https://www.patrika.com/jaisalmer-news/jaisalmer-free-legal-aid-military-families-prt-21305412",
-   "title": "Jaisalmer News: सैन्य कर्मियों और परिजनों को निःशुल्क विधिक सहायता की दी जानकारी",
-   "t": 1798170281000
-  },
-  {
-   "slug": "rajsamand-mp-demands-railway-facilities-projects-prt",
-   "url": "https://www.patrika.com/rajsamand-news/rajsamand-mp-demands-railway-facilities-projects-prt-21305418",
-   "title": "सांसद ने रेल मंत्री से मुलाकात कर रेल सुविधाओं और नई परियोजनाओं की मांग रखी",
-   "t": 1798170246000
-  },
-  {
-   "slug": "sawai-madhopur-gangapur-municipality-jumps-49-places-prt",
-   "url": "https://www.patrika.com/sawai-madhopur-news/sawai-madhopur-gangapur-municipality-jumps-49-places-prt-21305420",
-   "title": "गंगापुर नगरपरिषद स्वच्छता रैंकिंग में 32वें स्थान पर, 49 पायदान की छलांग",
-   "t": 1798170238000
-  },
-  {
-   "slug": "sawai-madhopur-shop-dispute-alleged-women-assault-prt",
-   "url": "https://www.patrika.com/sawai-madhopur-news/sawai-madhopur-shop-dispute-alleged-women-assault-prt-21305426",
-   "title": "चौथकाबरवाड़ा: दुकानों को लेकर दो पक्ष आमने-सामने, महिलाओं से मारपीट का भी आरोप",
-   "t": 1798170205000
-  },
-  {
-   "slug": "bhind-administration-solves-public-issues-directly-prt",
-   "url": "https://www.patrika.com/bhind-news/bhind-administration-solves-public-issues-directly-prt-21307265",
-   "title": "Bhind News: प्रशासन स्वयं जनता के बीच पहुंचकर समस्याओं का समाधान करे",
-   "t": 1798170166000
-  },
-  {
-   "slug": "alwar-two-accidents-toll-five-car-survive-prt",
-   "url": "https://www.patrika.com/alwar-news/alwar-two-accidents-toll-five-car-survive-prt-21305432",
-   "title": "शाहजहांपुर टोल पर तीन घंटे में दो हादसे, कार के पांच लोग सुरक्षित बचे",
-   "t": 1798170133000
-  },
-  {
-   "slug": "sikar-fog-slows-trains-delays-expected-prt",
-   "url": "https://www.patrika.com/sikar-news/sikar-fog-slows-trains-delays-expected-prt-21305445",
-   "title": "Sikar weather News: कोहरे ने थामी रफ्तार, देरी से पहुंची ट्रेनें, कल मावठ के आसार",
-   "t": 1798170122000
-  },
-  {
-   "slug": "bassi-no-work-on-holidays-for-staff-prt",
-   "url": "https://www.patrika.com/bassi-news/bassi-no-work-on-holidays-for-staff-prt-21305454",
-   "title": "Bassi News: ‘अवकाश के दिन कामकाज नहीं करेंगे कार्मिक’",
-   "t": 1798170111000
-  },
-  {
-   "slug": "sri-ganganagar-congress-second-win-pallavi-meghwal-prt",
-   "url": "https://www.patrika.com/sri-ganganagar-news/sri-ganganagar-congress-second-win-pallavi-meghwal-prt-21305461",
-   "title": "Sri Ganganagar News: 17 साल बाद कांग्रेस की दूसरी जीत, पल्लवी मेघवाल बनीं प्रधान",
-   "t": 1798170103000
-  },
-  {
-   "slug": "indore-cleanliness-race-second-place-cantonment-prt",
-   "url": "https://www.patrika.com/indore-news/indore-cleanliness-race-second-place-cantonment-prt-21307275",
-   "title": "Indore News: स्वच्छता की दौड़ में मारी छलांग… देश की सबसे स्वच्छ छावनियों में पाया दूसरा स्थान",
-   "t": 1798170058000
-  },
-  {
-   "slug": "jhunjhunu-teachers-assistants-rally-regularization-prt",
-   "url": "https://www.patrika.com/jhunjhunu-news/jhunjhunu-teachers-assistants-rally-regularization-prt-21305465",
-   "title": "Jhunjhunu News: नियमितीकरण की मांग को लेकर पंचायत शिक्षक और विद्यालय सहायकों ने निकाली रैली",
-   "t": 1798170047000
-  },
-  {
-   "slug": "barmer-teachers-demand-fulfillment-education-conference-prt",
-   "url": "https://www.patrika.com/barmer-news/barmer-teachers-demand-fulfillment-education-conference-prt-21305519",
-   "title": "Barmer News: शैक्षिक सम्मेलन में शिक्षकों की 18 सूत्री मांगें पूरी करने की उठी मांग",
-   "t": 1798170042000
-  },
-  {
-   "slug": "bhilwara-medical-college-gets-pg-course-approval-prt",
-   "url": "https://www.patrika.com/bhilwara-news/bhilwara-medical-college-gets-pg-course-approval-prt-21305531",
-   "title": "Bhilwara News: मेडिकल कॉलेज को 8 पीजी कोर्स की 30 सीटों की मंजूरी, पहले मिला था कारण बताओ नोटिस",
-   "t": 1798170037000
-  },
-  {
-   "slug": "dholpur-jain-temple-kundalpur-ritual-event-prt",
-   "url": "https://www.patrika.com/dholpur-news/dholpur-jain-temple-kundalpur-ritual-event-prt-21305545",
-   "title": "Dholpur News: जैन मंदिर में बड़े बाबा कुंडलपुर विधान का आयोजन",
-   "t": 1798170002000
-  },
-  {
-   "slug": "churu-rub-construction-vehicle-movement-closed-prt",
-   "url": "https://www.patrika.com/churu-news/churu-rub-construction-vehicle-movement-closed-prt-21305552",
-   "title": "सुजानगढ़: फाटक पर बनेगा आरयूबी, 28 से वाहनों की आवाजाही होगी बंद",
-   "t": 1798169997000
-  },
-  {
-   "slug": "sikar-councilors-question-cleanliness-sewerage-prt",
-   "url": "https://www.patrika.com/sikar-news/sikar-councilors-question-cleanliness-sewerage-prt-21305563",
-   "title": "श्रीमाधोपुर: सफाई और सीवरेज पर पार्षदों ने उठाए सवाल, शिविर में समाधान की मांग",
-   "t": 1798169986000
-  },
-  {
-   "slug": "baran-hanging-smart-meters-accident-fear-prt",
-   "url": "https://www.patrika.com/baran-news/baran-hanging-smart-meters-accident-fear-prt-21305565",
-   "title": "Baran News: खंभों पर लटके नजर आए स्मार्ट मीटरों से हादसे का डर, उपभोक्ताओं में रोष",
-   "t": 1798169975000
-  },
-  {
-   "slug": "vidisha-farmers-day-organic-farming-seminar-prt",
-   "url": "https://www.patrika.com/vidisha-news/vidisha-farmers-day-organic-farming-seminar-prt-21307278",
-   "title": "Vidisha News: किसान दिवस पर संगोष्ठी, जैविक खेती पर जोर",
-   "t": 1798169973000
-  },
-  {
-   "slug": "ratlam-remote-city-property-registration-possible-prt",
-   "url": "https://www.patrika.com/ratlam-news/ratlam-remote-city-property-registration-possible-prt-21306399",
-   "title": "Ratlam News: रतलाम में बैठकर किसी भी शहर की करा सकेंगे रजिस्ट्री",
-   "t": 1798169964000
-  },
-  {
-   "slug": "bhilwara-open-international-chess-tournament-prt",
-   "url": "https://www.patrika.com/bhilwara-news/bhilwara-open-international-chess-tournament-prt-21305579",
-   "title": "Bhilwara News: तृतीय भीलवाड़ा ओपन अंतरराष्ट्रीय रेटिंग शतरंज कल से, देशभर से जुटेंगे 500 खिलाड़ी",
-   "t": 1798169945000
-  },
-  {
-   "slug": "banswara-cold-wave-night-temperature-drops-prt",
-   "url": "https://www.patrika.com/banswara-news/banswara-cold-wave-night-temperature-drops-prt-21305582",
-   "title": "Banswara Weather: बांसवाड़ा में मावठ ने बढाई ठिठुरन, दिन की तुलना में रात का पारा आधा",
-   "t": 1798169939000
-  },
-  {
-   "slug": "jalore-cyber-crime-safe-shopping-awareness-prt",
-   "url": "https://www.patrika.com/jalore-news/jalore-cyber-crime-safe-shopping-awareness-prt-21305586",
-   "title": "Jalore News: उपभोक्ताओं को साइबर अपराध और सुरक्षित खरीदारी को लेकर दी जानकारी",
-   "t": 1798169925000
-  },
-  {
-   "slug": "jabalpur-revenue-records-kiosk-closed-prt",
-   "url": "https://www.patrika.com/jabalpur-news/jabalpur-revenue-records-kiosk-closed-prt-21307285",
-   "title": "Jabalpur News: कलेक्ट्रेट में राजस्व अभिलेखागार कियोस्क मशीन बंद, भटक रहे लोग",
-   "t": 1798169870000
-  },
-  {
-   "slug": "shajapur-consumer-rights-advice-on-national-day-prt",
-   "url": "https://www.patrika.com/shajapur-news/shajapur-consumer-rights-advice-on-national-day-prt-21306423",
-   "title": "Shajapur News: राष्ट्रीय उपभोक्ता दिवस पर उपभोक्ताओं को अधिकार और बिल लेने की सलाह",
-   "t": 1798169860000
-  },
-  {
-   "slug": "guna-high-cleaning-costs-municipality-lags-prt",
-   "url": "https://www.patrika.com/guna-news/guna-high-cleaning-costs-municipality-lags-prt-21306436",
-   "title": "Guna News: सफाई पर हर साल 9.72 करोड़ खर्च, फिर भी स्वच्छता में आरोन से पिछड़ी गुना नपा",
-   "t": 1798169729000
-  },
-  {
-   "slug": "kota-gayatri-meena-elected-congress-chief-prt",
-   "url": "https://www.patrika.com/kota-news/kota-gayatri-meena-elected-congress-chief-prt-21304264",
-   "title": "Kota News: सुल्तानपुर में कांग्रेस की गायत्री मीणा बनीं प्रधान, भाजपा की मोनिका मीणा को 8 वोट",
-   "t": 1798169643000
-  },
-  {
-   "slug": "ncp-election-strategy-goa-up-punjab-sunetra-parth-pawar",
-   "url": "https://www.patrika.com/mumbai-news/ncp-election-strategy-goa-up-punjab-sunetra-parth-pawar-21307112",
-   "title": "NCP की राष्ट्रीय राजनीति में वापसी की तैयारी, गोवा-UP-पंजाब विधानसभा चुनाव लड़ने पर मंथन; सुनेत्रा और पार्थ पवार संभालेंगे कमान",
-   "t": 1798169594000
-  },
-  {
-   "slug": "fake-cm-house-officer-arrested-fraud-case-recovery-after-patrika-news",
-   "url": "https://www.patrika.com/rajgarh-news/fake-cm-house-officer-arrested-fraud-case-recovery-after-patrika-news-21307028",
-   "title": "पत्रिका में खबर छपते ही राजगढ़ में आरोपी गिरफ्तार, खुद को CM हाउस का अधिकारी बताकर युवक से ठगे 2.20 लाख",
-   "t": 1798169574000
-  },
-  {
-   "slug": "ajmer-court-double-murder-mastermind-sandeep-arrested-hanumangarh",
-   "url": "https://www.patrika.com/hanumangarh-news/ajmer-court-double-murder-mastermind-sandeep-arrested-hanumangarh-21306820",
-   "title": "हिस्ट्रीशीटर संजय मीणा हत्याकांड का मास्टरमाइंड दबोचा, एक लाख का था इनाम; पुलिस से पिस्तौल छीनने की कोशिश में पैर में लगी गोली",
-   "t": 1798169521000
-  },
-  {
-   "slug": "dholpur-government-files-review-petition-supreme-court-prt",
-   "url": "https://www.patrika.com/dholpur-news/dholpur-government-files-review-petition-supreme-court-prt-21303561",
-   "title": "Dholpur News: सरकार सुप्रीम कोर्ट में रिव्यू याचिका करे दायर",
-   "t": 1798169439000
-  },
-  {
-   "slug": "sehore-pradeep-mishra-among-top-youtube-streamers-prt",
-   "url": "https://www.patrika.com/sehore-news/sehore-pradeep-mishra-among-top-youtube-streamers-prt-21306418",
-   "title": "दुनिया भर में 3.84 करोड़ घंटे देखी पंडित प्रदीप मिश्रा की शिव महा पुराण, टॉप-10 यूट्यूब लाइव स्ट्रीमर्स में हुए शामिल",
-   "t": 1798169436000
-  },
-  {
-   "slug": "iron-deficiency-normal-hemoglobin-ferritin-test",
-   "url": "https://www.patrika.com/health-news/iron-deficiency-normal-hemoglobin-ferritin-test-21286147",
-   "title": "Ferritin Test: हीमोग्लोबिन सामान्य होने पर भी शरीर में आयरन की कमी? फेरिटिन टेस्ट क्यों हो सकता है जरूरी",
-   "t": 1798169400000
-  },
-  {
-   "slug": "donald-trump-100-percent-tariff-anthracite-coal-imports",
-   "url": "https://www.patrika.com/world-news/donald-trump-100-percent-tariff-anthracite-coal-imports-21306447",
-   "title": "ट्रंप ने कोयला आयात पर लगाया 100% टैरिफ, बोले- राष्ट्रीय सुरक्षा के लिए जरूरी, अमेरिकी खदानों में आएगा बूम",
-   "t": 1798169370000
-  },
-  {
-   "slug": "24-year-old-it-company-employee-found-murdered-in-coimbatore-police-suspects-her-boyfriend",
-   "url": "https://www.patrika.com/national-news/24-year-old-it-company-employee-found-murdered-in-coimbatore-police-suspects-her-boyfriend-21306432",
-   "title": "कोयंबटूर की आईटी कंपनी में काम करने वाली महिला का सिर मिला धड़ से अलग, बर्थडे से एक दिन पहले हत्या",
-   "t": 1798169343000
-  },
-  {
-   "slug": "siang-dam-project-backup-options-arunachal-protests",
-   "url": "https://www.patrika.com/national-news/siang-dam-project-backup-options-arunachal-protests-21306623",
-   "title": "चीन के बांध से टेंशन में भारत! अरुणाचल के सियांग बांध की बदल सकती है जगह? सरकार ने खोला बैकअप प्लान",
-   "t": 1798169278000
-  },
-  {
-   "slug": "rajasthan-jaisalmer-lathi-series-60-km-long-freshwater-reserve-and-jurassic-period-history",
-   "url": "https://www.patrika.com/jaisalmer-news/rajasthan-jaisalmer-lathi-series-60-km-long-freshwater-reserve-and-jurassic-period-history-21303588",
-   "title": "राजस्थान के रेगिस्तान में मीठे पानी का भंडार, 60 KM लंबी भूगर्भीय पट्टी में छिपा करोड़ों साल पुराना इतिहास",
-   "t": 1798169219000
-  },
-  {
-   "slug": "cg-year-end-business-boom",
-   "url": "https://www.patrika.com/raipur-news/cg-year-end-business-boom-21306541",
-   "title": "साल के आखिरी 5 दिन छत्तीसगढ़ कारोबार के लिए खास, बाजार से ऑटोमोबाइल सेक्टर तक ऑफर्स की बहार",
-   "t": 1798169099000
-  },
-  {
-   "slug": "ind-vs-sl-2nd-t20-shreyas-iyer-reveals-team-india-strategy-on-arshdeep-singh-bowling",
-   "url": "https://www.patrika.com/cricket-news/ind-vs-sl-2nd-t20-shreyas-iyer-reveals-team-india-strategy-on-arshdeep-singh-bowling-21306561",
-   "title": "IND vs SL: टीम इंडिया की बैटिंग देख बॉलर्स ने उठाया इस चीज का फायदा, मैच के बाद श्रेयस अय्यर ने किया खुलासा",
-   "t": 1798168943000
-  },
-  {
-   "slug": "sheikh-hasina-return-bangladesh-awami-league-48-hour-lockdown-tarique-rahman",
-   "url": "https://www.patrika.com/world-news/sheikh-hasina-return-bangladesh-awami-league-48-hour-lockdown-tarique-rahman-21306937",
-   "title": "शेख हसीना की एंट्री से पहले बांग्लादेश में हिल गई तारिक रहमान की सरकार, 48 घंटे का लॉकडाउन, सड़क पर उतरी सेना",
-   "t": 1798168873000
-  },
-  {
-   "slug": "tonk-youth-drug-abuse-awareness-street-play-prt",
-   "url": "https://www.patrika.com/tonk-news/tonk-youth-drug-abuse-awareness-street-play-prt-21303591",
-   "title": "Tonk News: नशे की दलदल में फंसते युवा, नुक्कड़ नाटक से किया सचेत",
-   "t": 1798168792000
-  },
-  {
-   "slug": "sawai-madhopur-digital-age-consumer-awareness-protection-prt",
-   "url": "https://www.patrika.com/sawai-madhopur-news/sawai-madhopur-digital-age-consumer-awareness-protection-prt-21303595",
-   "title": "Sawai Madhopur News: डिजिटल युग में उपभोक्ता जागरूकता सबसे बड़ा सुरक्षा कवच",
-   "t": 1798168783000
-  },
-  {
-   "slug": "sikar-questions-on-gas-agency-functioning-prt",
-   "url": "https://www.patrika.com/sikar-news/sikar-questions-on-gas-agency-functioning-prt-21303610",
-   "title": "Sikar News: गैस एजेंसी की कार्यप्रणाली पर उठे सवाल",
-   "t": 1798168772000
-  },
-  {
-   "slug": "anupam-kher-hits-back-youth-congress-gaddar-slogans-rahul-gandhi-remark",
-   "url": "https://www.patrika.com/bollywood-news/anupam-kher-hits-back-youth-congress-gaddar-slogans-rahul-gandhi-remark-21305887",
-   "title": "दफ्तर की दीवारों पर ‘गद्दार’ लिखे जाने पर अनुपम खेर ने बोला हमला, बोले- मुझे डराने या चुप कराने का अधिकार किसने दिया?",
-   "t": 1798168757000
-  },
-  {
-   "slug": "karauli-modern-farming-tips-increase-production-prt",
-   "url": "https://www.patrika.com/karauli-news/karauli-modern-farming-tips-increase-production-prt-21303651",
-   "title": "Karauli News: उत्पादन बढ़ाने के सिखाए गुर, आधुनिक खेती की जानकारी",
-   "t": 1798168562000
-  },
-  {
-   "slug": "bundi-pipeline-damaged-roads-public-trouble-prt",
-   "url": "https://www.patrika.com/bundi-news/bundi-pipeline-damaged-roads-public-trouble-prt-21303639",
-   "title": "Bundi News: शहर डाली जा रही पाइप लाइन से क्षतिग्रस्त हुई सड़के, आमजन परेशान",
-   "t": 1798168557000
-  },
-  {
-   "slug": "jaisalmer-old-age-home-found-empty-inspection-prt",
-   "url": "https://www.patrika.com/jaisalmer-news/jaisalmer-old-age-home-found-empty-inspection-prt-21303620",
-   "title": "Jaisalmer News: कागजों में वर्षों से संचालित वृद्धाश्रम, औचक निरीक्षण में मिला खाली",
-   "t": 1798168549000
-  },
-  {
-   "slug": "karauli-bjp-returns-panchayat-committee-after-decades-prt",
-   "url": "https://www.patrika.com/karauli-news/karauli-bjp-returns-panchayat-committee-after-decades-prt-21303671",
-   "title": "Karauli News: तीन दशक बाद हिण्डौन पंचायत समिति में भाजपा की वापसी, वीरवती निर्विरोध प्रधान",
-   "t": 1798168504000
   }
  ]
 }
