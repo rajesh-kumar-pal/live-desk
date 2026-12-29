@@ -1,46 +1,46 @@
 {
- "lastRunAt": 1798481622783,
+ "lastRunAt": 1798530180052,
  "method": "GitHub Actions",
  "windowHours": 3.0,
  "kept": 80,
- "gaps": 76,
+ "gaps": 77,
  "sources": {
   "pat": {
    "name": "Patrika",
    "ok": true,
-   "count": 1000,
+   "count": 991,
    "sitemaps": [
     "https://www.patrika.com/google-news-sitemap-v1.xml"
    ],
-   "newest": 1798479485000
+   "newest": 1798529888000
   },
   "au": {
    "name": "Amar Ujala",
    "ok": true,
-   "count": 700,
+   "count": 698,
    "sitemaps": [
     "https://www.amarujala.com/sitemap-news-v1.xml"
    ],
-   "newest": 1798481421000
+   "newest": 1798529876000
   },
   "at": {
    "name": "Aaj Tak",
    "ok": true,
-   "count": 927,
+   "count": 804,
    "sitemaps": [
     "https://www.aajtak.in/rssfeeds/news-sitemap.xml"
    ],
-   "newest": 1798481529000
+   "newest": 1798530079000
   },
   "zee": {
    "name": "Zee News Hindi",
-   "ok": false,
-   "count": 0,
+   "ok": true,
+   "count": 1500,
    "sitemaps": [
     "https://zeenews.india.com/hindi/sitemaps/news-sitemap.xml",
     "https://zeenews.india.com/hindi/india/rajasthan/news-sitemap.xml"
    ],
-   "note": "news-sitemap.xml: HTTPError; news-sitemap.xml: HTTPError"
+   "newest": 1794285579000
   },
   "bh": {
    "name": "Bhaskar",
@@ -49,17 +49,17 @@
    "sitemaps": [
     "https://www.bhaskar.com/sitemaps-v1--sitemap-google-news-index.xml"
    ],
-   "newest": 1798501365000
+   "newest": 1798549947000
   },
   "abp": {
    "name": "ABP Live",
    "ok": true,
-   "count": 741,
+   "count": 614,
    "sitemaps": [
     "https://www.abplive.com/news-sitemap.xml",
     "https://www.abplive.com/google-news-sitemap.xml"
    ],
-   "newest": 1798481060000
+   "newest": 1798529993000
   },
   "ndtv": {
    "name": "NDTV Hindi",
@@ -69,13 +69,13 @@
   "nbt": {
    "name": "Navbharat Times",
    "ok": true,
-   "count": 20101,
+   "count": 20273,
    "sitemaps": [
     "https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-48hours.xml",
     "https://navbharattimes.indiatimes.com/news-sitemap.xml",
     "https://navbharattimes.indiatimes.com/staticsitemap/nbt/news/sitemap-index.xml"
    ],
-   "newest": 1798481273000
+   "newest": 1798530107000
   }
  }
 }
